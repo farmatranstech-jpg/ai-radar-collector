@@ -1,145 +1,940 @@
 {
   "run": {
-    "id": 2,
-    "started": "2026-12-27T12:14:15+00:00",
-    "finished": "2026-12-27T12:14:18+00:00"
+    "id": 3,
+    "started": "2026-12-27T18:05:19+00:00",
+    "finished": "2026-12-27T18:05:22+00:00"
   },
   "coverage": [
     {
-      "run": 2,
+      "run": 3,
       "source": "hf-deepseek",
       "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-27T12:14:18+00:00",
-      "http": 304,
-      "status": "not_modified",
-      "count": 100,
-      "sha256": null,
-      "elapsed_ms": 41,
-      "headers": "{\"ETag\":\"W/\\\"a472-aQkddOqoTJp0kiHeqbx2K26p1uU\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTzZ3L3dFYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=495;t=297\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
-      "error": null
-    },
-    {
-      "run": 2,
-      "source": "hf-qwen",
-      "url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-27T12:14:18+00:00",
-      "http": 304,
-      "status": "not_modified",
-      "count": 100,
-      "sha256": null,
-      "elapsed_ms": 46,
-      "headers": "{\"ETag\":\"W/\\\"baaf-w1DsVvIQArKbSLcrcgpYXdcIZ9Y\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTlNicWdJYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=496;t=297\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
-      "error": null
-    },
-    {
-      "run": 2,
-      "source": "hf-recent",
-      "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-27T12:14:18+00:00",
+      "at": "2026-12-27T18:05:22+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "cbf6c2c52934141532498c7b6c06aab8b7631af59f771d332e821ca7704858af",
-      "elapsed_ms": 40,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"9991-woCHM48zU0L+D5oZhE7Txk270aU\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzMGY1MDI4YjY4NDIwOWIyYmI3NDgzIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=494;t=297\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "7145df6edfa67fc058b77a6575343eaec07c9ec5d50429e0e57c5ad7fd46c4a2",
+      "elapsed_ms": 100,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a472-mSznemchwOB0iWPjbsW7ibqwjVw\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSU9xZ3dJYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=497;t=61\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 2,
+      "run": 3,
+      "source": "hf-qwen",
+      "url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100",
+      "at": "2026-12-27T18:05:22+00:00",
+      "http": 200,
+      "status": "ok_window",
+      "count": 100,
+      "sha256": "0bd83280e7606394116f234a23cd64abef84540f46cef8f2e145b318997b3026",
+      "elapsed_ms": 102,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"baaf-RDbIQkCyH7GCQXfrwEiIMzfQ2bE\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTlhUdlFJYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=498;t=61\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "error": null
+    },
+    {
+      "run": 3,
+      "source": "hf-recent",
+      "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100",
+      "at": "2026-12-27T18:05:22+00:00",
+      "http": 200,
+      "status": "ok_window_gap",
+      "count": 100,
+      "sha256": "5eda6cd3dab8e3d8cc5589116542223c93e7899b0a9a7a27b417326c82c4f05b",
+      "elapsed_ms": 91,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"dd42-jtINU0QW6V1s9w99hTEsyl4kWWg\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzMTRiMTQzNDE4MmU1MWZhNWU0Mjg1In19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=499;t=61\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "error": null
+    },
+    {
+      "run": 3,
       "source": "llamacpp",
       "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
-      "at": "2026-12-27T12:14:18+00:00",
-      "http": 304,
-      "status": "not_modified",
+      "at": "2026-12-27T18:05:22+00:00",
+      "http": 200,
+      "status": "ok_window",
       "count": 10,
-      "sha256": null,
-      "elapsed_ms": 677,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"1291fb5af722fd6036007ece5298c59a\\\"\"}",
+      "sha256": "d885bab13e741ae4a69df0ed3d56de10f690fa02495c0391adc016d274af3054",
+      "elapsed_ms": 795,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"d885bab13e741ae4a69df0ed3d56de10\\\"\"}",
       "error": null
     },
     {
-      "run": 2,
+      "run": 3,
       "source": "ollama",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "at": "2026-12-27T12:14:18+00:00",
+      "at": "2026-12-27T18:05:22+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 394,
+      "elapsed_ms": 365,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"1ab8d9b7e5d9a59f4dbd2a987c7854bb\\\"\"}",
       "error": null
     },
     {
-      "run": 2,
+      "run": 3,
       "source": "openrouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "at": "2026-12-27T12:14:18+00:00",
+      "at": "2026-12-27T18:05:22+00:00",
       "http": 200,
       "status": "ok_full",
       "count": 496,
-      "sha256": "c450abee125f729f640d577791f85b4d3d854c0b937fffb5e036e600fb39d3ba",
-      "elapsed_ms": 38,
+      "sha256": "187a16cb5687bc7c2a4aad00e39f61f53c798b42de78513c98772bcc0ab567b4",
+      "elapsed_ms": 165,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 2,
+      "run": 3,
       "source": "sglang",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "at": "2026-12-27T12:14:18+00:00",
+      "at": "2026-12-27T18:05:22+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 2986,
+      "elapsed_ms": 2963,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"87fca00194ed61b30cda9b352deb9e9a\\\"\"}",
       "error": null
     },
     {
-      "run": 2,
+      "run": 3,
       "source": "transformers",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "at": "2026-12-27T12:14:18+00:00",
+      "at": "2026-12-27T18:05:22+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 10,
-      "sha256": "fc1832c074085abda8f8905825656906bf5a448b8320375de18e258f85602149",
-      "elapsed_ms": 980,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"fc1832c074085abda8f8905825656906\\\"\"}",
+      "sha256": "704242496bdb4961a4edc3dd13277d45452210f0606e340ea26fa438d13516ae",
+      "elapsed_ms": 989,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"704242496bdb4961a4edc3dd13277d45\\\"\"}",
       "error": null
     },
     {
-      "run": 2,
+      "run": 3,
       "source": "vercel",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "at": "2026-12-27T12:14:18+00:00",
+      "at": "2026-12-27T18:05:22+00:00",
       "http": 200,
       "status": "ok_full",
       "count": 574,
       "sha256": "0621863228acc0bce18578c137262bde7049875a28a472a33fdf8539fe77eaec",
-      "elapsed_ms": 47,
+      "elapsed_ms": 262,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 2,
+      "run": 3,
       "source": "vllm",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
-      "at": "2026-12-27T12:14:18+00:00",
+      "at": "2026-12-27T18:05:22+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 816,
+      "elapsed_ms": 889,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"03e6931f582d193eb902c7501ebb6d75\\\"\"}",
       "error": null
     }
   ],
   "window_hours": 48,
-  "total_events": 6,
+  "total_events": 120,
   "omitted_events": 0,
   "candidate_events": [
+    {
+      "id": 119,
+      "run": 3,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13732",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "28b41983eaa35c30e2260dffd1167bd1b6976aa64a52bb74f4b3937adfef3edf",
+        "event_time": "2026-12-27T14:39:30+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13732",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13732"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 118,
+      "run": 3,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13733",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "0fe220bf3d4f4eb7faace1c956d015ea1913281852ed52bd3a882872caa8c57e",
+        "event_time": "2026-12-27T15:01:05+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13733",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 117,
+      "run": 3,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13734",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "5fe6724d5052e685b26976c687dc36cc4e60f0c3871d2854148537bfb7d3ab6b",
+        "event_time": "2026-12-27T17:45:11+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13734",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 116,
+      "run": 3,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13735",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "61a32baa20ec9e61f6bfcac8bc7a8ba301e5ff5640b808081f7c0b6b32ac0e19",
+        "event_time": "2026-12-27T18:05:19+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13735",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 10,
+      "run": 3,
+      "source": "openrouter",
+      "raw_id": "~deepseek/deepseek-flash-latest",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "canonical_slug": "~deepseek/deepseek-flash-latest",
+        "context": 1048576,
+        "event_time": "2026-09-14T15:19:10+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": false,
+        "pricing": {
+          "completion": "0.0000006",
+          "input_cache_read": "0.000000003",
+          "overrides": [
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003",
+              "prompt": "0.00000015",
+              "utc_days": [
+                "saturday",
+                "sunday"
+              ]
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003",
+              "prompt": "0.00000015",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 100,
+              "utc_start": 0
+            },
+            {
+              "completion": "0.0000012",
+              "input_cache_read": "0.000000006",
+              "prompt": "0.0000003",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 400,
+              "utc_start": 100
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003",
+              "prompt": "0.00000015",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 600,
+              "utc_start": 400
+            },
+            {
+              "completion": "0.0000012",
+              "input_cache_read": "0.000000006",
+              "prompt": "0.0000003",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 1000,
+              "utc_start": 600
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003",
+              "prompt": "0.00000015",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 0,
+              "utc_start": 1000
+            }
+          ],
+          "prompt": "0.00000015"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "DeepSeek: DeepSeek Flash Latest",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018",
+        "prompt": "0.00000002"
+      },
+      "after": {
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "overrides": [
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "prompt": "0.00000015",
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ]
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "prompt": "0.00000015",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 100,
+            "utc_start": 0
+          },
+          {
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006",
+            "prompt": "0.0000003",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 400,
+            "utc_start": 100
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "prompt": "0.00000015",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 600,
+            "utc_start": 400
+          },
+          {
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006",
+            "prompt": "0.0000003",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 1000,
+            "utc_start": 600
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "prompt": "0.00000015",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 0,
+            "utc_start": 1000
+          }
+        ],
+        "prompt": "0.00000015"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 9,
+      "run": 3,
+      "source": "openrouter",
+      "raw_id": "minimax/minimax-m3.1-flash",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
+        "context": 1048576,
+        "event_time": "2026-10-19T03:12:49+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.0000003",
+          "input_cache_read": "0.0000000075",
+          "overrides": [
+            {
+              "completion": "0.0000003",
+              "input_cache_read": "0.0000000075",
+              "prompt": "0.000000075",
+              "utc_end": 100,
+              "utc_start": 1500
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000015",
+              "prompt": "0.00000015",
+              "utc_end": 1500,
+              "utc_start": 100
+            }
+          ],
+          "prompt": "0.000000075"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "MiniMax: MiniMax M3.1 Flash",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
+        "overrides": [
+          {
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000075",
+            "prompt": "0.000000075",
+            "utc_end": 100,
+            "utc_start": 1500
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000015",
+            "prompt": "0.00000015",
+            "utc_end": 1500,
+            "utc_start": 100
+          }
+        ],
+        "prompt": "0.00000015"
+      },
+      "after": {
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
+        "overrides": [
+          {
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000075",
+            "prompt": "0.000000075",
+            "utc_end": 100,
+            "utc_start": 1500
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000015",
+            "prompt": "0.00000015",
+            "utc_end": 1500,
+            "utc_start": 100
+          }
+        ],
+        "prompt": "0.000000075"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 8,
+      "run": 3,
+      "source": "openrouter",
+      "raw_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
+        "context": 1048576,
+        "event_time": "2026-12-14T12:23:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.000000086",
+          "input_cache_read": "0.000000001",
+          "prompt": "0.000000015"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.000000115",
+        "input_cache_read": "0.000000001",
+        "prompt": "0.00000002"
+      },
+      "after": {
+        "completion": "0.000000086",
+        "input_cache_read": "0.000000001",
+        "prompt": "0.000000015"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 7,
+      "run": 3,
+      "source": "openrouter",
+      "raw_id": "deepseek/deepseek-v4.1-flash-1214",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
+        "context": 1048576,
+        "event_time": "2026-12-14T12:23:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.0000006",
+          "input_cache_read": "0.000000003",
+          "overrides": [
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003",
+              "prompt": "0.00000015",
+              "utc_days": [
+                "saturday",
+                "sunday"
+              ]
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003",
+              "prompt": "0.00000015",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 100,
+              "utc_start": 0
+            },
+            {
+              "completion": "0.0000012",
+              "input_cache_read": "0.000000006",
+              "prompt": "0.0000003",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 400,
+              "utc_start": 100
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003",
+              "prompt": "0.00000015",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 600,
+              "utc_start": 400
+            },
+            {
+              "completion": "0.0000012",
+              "input_cache_read": "0.000000006",
+              "prompt": "0.0000003",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 1000,
+              "utc_start": 600
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003",
+              "prompt": "0.00000015",
+              "utc_days": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday"
+              ],
+              "utc_end": 0,
+              "utc_start": 1000
+            }
+          ],
+          "prompt": "0.00000015"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018",
+        "prompt": "0.00000002"
+      },
+      "after": {
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "overrides": [
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "prompt": "0.00000015",
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ]
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "prompt": "0.00000015",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 100,
+            "utc_start": 0
+          },
+          {
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006",
+            "prompt": "0.0000003",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 400,
+            "utc_start": 100
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "prompt": "0.00000015",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 600,
+            "utc_start": 400
+          },
+          {
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006",
+            "prompt": "0.0000003",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 1000,
+            "utc_start": 600
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "prompt": "0.00000015",
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_end": 0,
+            "utc_start": 1000
+          }
+        ],
+        "prompt": "0.00000015"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 120,
+      "run": 3,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13731",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "7ba33c3e7dcc63b7a57c7513081ab8f1c8357d811ab8f1ab1c8b7b497e5266ab",
+        "event_time": "2026-12-27T12:30:24+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13731",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13731"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "7ba33c3e7dcc63b7a57c7513081ab8f1c8357d811ab8f1ab1c8b7b497e5266ab",
+          "before": "1bf2781a568fd192601e232873e2cdf9538bc6c728fb6ca48d6505c99c8e1db1"
+        },
+        "event_time": {
+          "after": "2026-12-27T12:30:24+00:00",
+          "before": "2026-12-27T11:39:48+00:00"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 115,
+      "run": 3,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.23.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "d6f08b32e54ccb487730fa8b1646d88519752eb6f93e795fc2b3d789b2f0debd",
+        "event_time": "2026-11-13T14:10:57+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.23.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "d6f08b32e54ccb487730fa8b1646d88519752eb6f93e795fc2b3d789b2f0debd",
+          "before": "52fd68befcbe3e4836e2d4ecc9956dbca7cd341b39b77dafe070705c039c27bc"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 114,
+      "run": 3,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.24.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "c9ffb189aeeb117e55a14ac6cad97616240e569e46ad2126c4e735f6a1f649a1",
+        "event_time": "2026-11-21T12:43:39+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.24.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "c9ffb189aeeb117e55a14ac6cad97616240e569e46ad2126c4e735f6a1f649a1",
+          "before": "c2892b3e8a0480c274b4be7de9267f4061e1bbe47b1e894a2a364d91f4f6751a"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 113,
+      "run": 3,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.25.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "c50d87ea8e62ad6a2a2fd03d8c7f3c290312bebc086035bf3ec5a0d18a307099",
+        "event_time": "2026-12-01T18:05:19+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.25.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "c50d87ea8e62ad6a2a2fd03d8c7f3c290312bebc086035bf3ec5a0d18a307099",
+          "before": "d88086e2dca04b313ffed5eac832c7ff3aa463b72a11f85ef9192db7e7650ad2"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 112,
+      "run": 3,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.26.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "9d022e9fb6c3d1927ed46452e610e2bf39fade34765c58637e64bae8935f832e",
+        "event_time": "2026-12-04T12:19:57+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.26.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "9d022e9fb6c3d1927ed46452e610e2bf39fade34765c58637e64bae8935f832e",
+          "before": "cb6ea2d9f3020551cb73204479d526a1489b84a6ac932a5cd4e39617babbdc5a"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 111,
+      "run": 3,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.27.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "content_hash": "094d6e7b6d87632b6209566ecdb07e69119f63f2a9b7dab1f44ed35a05874da8",
+        "event_time": "2026-12-07T17:05:26+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.27.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "094d6e7b6d87632b6209566ecdb07e69119f63f2a9b7dab1f44ed35a05874da8",
+          "before": "17e1e6598e5780f59488da5321c765b26acaef5ab6e2fbc5c66ea88c4c1c2d88"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
     {
       "id": 6,
       "run": 2,
@@ -163,7 +958,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-27T12:14:18+00:00"
+      "last_seen": "2026-12-27T18:05:22+00:00"
     },
     {
       "id": 5,
@@ -188,7 +983,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-27T12:14:18+00:00"
+      "last_seen": "2026-12-27T18:05:22+00:00"
     },
     {
       "id": 4,
@@ -213,7 +1008,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-27T12:14:18+00:00"
+      "last_seen": "2026-12-27T18:05:22+00:00"
     },
     {
       "id": 3,
@@ -238,7 +1033,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-27T12:14:18+00:00"
+      "last_seen": "2026-12-27T18:05:22+00:00"
     },
     {
       "id": 2,
@@ -263,7 +1058,3511 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-27T12:14:18+00:00"
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 110,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "cyttic/optionb-crnn-lc-augpre-hhdft-aug-human10bi-llmgen-50k-n500-o43-s42",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:29:56+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "cyttic/optionb-crnn-lc-augpre-hhdft-aug-human10bi-llmgen-50k-n500-o43-s42",
+        "url": "https://huggingface.co/cyttic/optionb-crnn-lc-augpre-hhdft-aug-human10bi-llmgen-50k-n500-o43-s42"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 109,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "dell-streich/mossy-bert-base-uncased",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:30:17+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:google-bert/bert-base-uncased",
+          "base_model:quantized:google-bert/bert-base-uncased",
+          "bert",
+          "coreml",
+          "jax",
+          "license:apache-2.0",
+          "onnx",
+          "pytorch",
+          "region:us",
+          "rust",
+          "safetensors",
+          "tf"
+        ],
+        "title": "dell-streich/mossy-bert-base-uncased",
+        "url": "https://huggingface.co/dell-streich/mossy-bert-base-uncased"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 108,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Neeraj-889/laya-two-games",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:30:41+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:convaiinnovations/laya",
+          "base_model:finetune:convaiinnovations/laya",
+          "cartpole",
+          "decision-model",
+          "flappy-bird",
+          "imitation-learning",
+          "license:apache-2.0",
+          "mixture-of-experts",
+          "multi-task",
+          "region:us"
+        ],
+        "title": "Neeraj-889/laya-two-games",
+        "url": "https://huggingface.co/Neeraj-889/laya-two-games"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 107,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "jeff-bogisich/mossy-distilbert-base-uncased",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:30:57+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:distilbert/distilbert-base-uncased",
+          "base_model:finetune:distilbert/distilbert-base-uncased",
+          "distilbert",
+          "jax",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "rust",
+          "safetensors",
+          "tf"
+        ],
+        "title": "jeff-bogisich/mossy-distilbert-base-uncased",
+        "url": "https://huggingface.co/jeff-bogisich/mossy-distilbert-base-uncased"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 106,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Abhayn01/ARKA-v3-CPT-v2",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:32:08+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "Abhayn01/ARKA-v3-CPT-v2",
+        "url": "https://huggingface.co/Abhayn01/ARKA-v3-CPT-v2"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 105,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "mradermacher/XORTRON-RICO-UNIFIED-i1-GGUF",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:32:51+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "conversational",
+          "endpoints_compatible",
+          "gguf",
+          "imatrix",
+          "region:us"
+        ],
+        "title": "mradermacher/XORTRON-RICO-UNIFIED-i1-GGUF",
+        "url": "https://huggingface.co/mradermacher/XORTRON-RICO-UNIFIED-i1-GGUF"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 104,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Rita34434/anonbara-model",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:33:09+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "conversational",
+          "endpoints_compatible",
+          "gguf",
+          "region:us"
+        ],
+        "title": "Rita34434/anonbara-model",
+        "url": "https://huggingface.co/Rita34434/anonbara-model"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 103,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "birjubhai3/Real-ESRGAN",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:33:22+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "PyTorch",
+          "arxiv:2107.10833",
+          "en",
+          "region:us",
+          "ru"
+        ],
+        "title": "birjubhai3/Real-ESRGAN",
+        "url": "https://huggingface.co/birjubhai3/Real-ESRGAN"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 102,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianUCB_global_forced_k1-1af7e64caf9d",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:33:47+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianUCB_global_forced_k1-1af7e64caf9d",
+        "url": "https://huggingface.co/richrast/AML-verl_agent_webshop_qwen25_15b-gaussianUCB_global_forced_k1-1af7e64caf9d"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 101,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "cyttic/optionb-crnn-lc-hhdonly-aug-n100-o43-s43",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:33:50+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "cyttic/optionb-crnn-lc-hhdonly-aug-n100-o43-s43",
+        "url": "https://huggingface.co/cyttic/optionb-crnn-lc-hhdonly-aug-n100-o43-s43"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 100,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "usemil/ppo-LunarLander-v3",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:34:15+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "reinforcement-learning",
+        "private": false,
+        "tags": [
+          "LunarLander-v3",
+          "deep-reinforcement-learning",
+          "model-index",
+          "region:us",
+          "reinforcement-learning",
+          "stable-baselines3"
+        ],
+        "title": "usemil/ppo-LunarLander-v3",
+        "url": "https://huggingface.co/usemil/ppo-LunarLander-v3"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 99,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "pandakingpunc/megazeka-base-ters",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:34:29+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "arrow-of-time",
+          "backward-language-model",
+          "dataset:HuggingFaceFW/fineweb-2",
+          "gpt1",
+          "language-model",
+          "license:cc-by-nc-sa-4.0",
+          "megazeka",
+          "pretraining",
+          "pytorch",
+          "region:us",
+          "right-to-left",
+          "safetensors",
+          "tr",
+          "turkish"
+        ],
+        "title": "pandakingpunc/megazeka-base-ters",
+        "url": "https://huggingface.co/pandakingpunc/megazeka-base-ters"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 98,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "doooodaaaahhhh/UrduBot-V6",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:34:42+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "base_model:Qwen/Qwen2.5-0.5B",
+          "base_model:adapter:Qwen/Qwen2.5-0.5B",
+          "bilingual",
+          "continual-pretraining",
+          "en",
+          "instruction-tuning",
+          "lora",
+          "peft",
+          "qwen2",
+          "region:us",
+          "safetensors",
+          "text-generation",
+          "translation",
+          "ur"
+        ],
+        "title": "doooodaaaahhhh/UrduBot-V6",
+        "url": "https://huggingface.co/doooodaaaahhhh/UrduBot-V6"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 97,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "mandy-bogisich/bright-albert-base-v2",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:34:59+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "albert",
+          "base_model:albert/albert-base-v2",
+          "base_model:finetune:albert/albert-base-v2",
+          "jax",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "rust",
+          "safetensors",
+          "tf"
+        ],
+        "title": "mandy-bogisich/bright-albert-base-v2",
+        "url": "https://huggingface.co/mandy-bogisich/bright-albert-base-v2"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 96,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "extraplus/TinyASR",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:35:00+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "automatic-speech-recognition",
+        "private": false,
+        "tags": [
+          "af",
+          "am",
+          "ar",
+          "as",
+          "asr",
+          "automatic-speech-recognition",
+          "az",
+          "ba",
+          "be",
+          "bg",
+          "bn",
+          "bs",
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "et",
+          "fa",
+          "fi",
+          "fr",
+          "gu",
+          "he",
+          "hi",
+          "hr",
+          "hu",
+          "hy",
+          "id",
+          "int4",
+          "is",
+          "it",
+          "ja",
+          "ka",
+          "kk",
+          "km",
+          "kn",
+          "ko",
+          "ku",
+          "ky",
+          "license:gpl-3.0",
+          "lo",
+          "lt",
+          "lv",
+          "mk",
+          "ml",
+          "mn",
+          "mr",
+          "ms",
+          "multilingual",
+          "my",
+          "nb",
+          "nl",
+          "nn",
+          "on-device",
+          "or",
+          "pa",
+          "pl",
+          "pt",
+          "quantized",
+          "region:us",
+          "ro",
+          "ru",
+          "safetensors",
+          "si",
+          "sk",
+          "sl",
+          "speech-recognition",
+          "sq",
+          "sr",
+          "streaming",
+          "sv",
+          "ta",
+          "te",
+          "tg",
+          "th",
+          "tinyasr",
+          "tk",
+          "tr",
+          "tt",
+          "uk",
+          "ur",
+          "uz",
+          "vi",
+          "yue",
+          "zapformer",
+          "zh",
+          "zipformer"
+        ],
+        "title": "extraplus/TinyASR",
+        "url": "https://huggingface.co/extraplus/TinyASR"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 95,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "jamierytlewski/microduck-sprint-warm1",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:35:07+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "robotics",
+        "private": false,
+        "tags": [
+          "microduck",
+          "onnx",
+          "region:us",
+          "reinforcement-learning",
+          "robotics"
+        ],
+        "title": "jamierytlewski/microduck-sprint-warm1",
+        "url": "https://huggingface.co/jamierytlewski/microduck-sprint-warm1"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 94,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-20shot-ours-step008000",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:35:18+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors"
+        ],
+        "title": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-20shot-ours-step008000",
+        "url": "https://huggingface.co/ShaoqiDong/molmoact2-realrobot-piper-sim2real-20shot-ours-step008000"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 93,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "akumaburn/Muse-Glimmer-1.5-30B-LiberShift-MACaQ-GGUF",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:35:26+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "akumaburn/Muse-Glimmer-1.5-30B-LiberShift-MACaQ-GGUF",
+        "url": "https://huggingface.co/akumaburn/Muse-Glimmer-1.5-30B-LiberShift-MACaQ-GGUF"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 92,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "noahoksuz/tuk-cua-4B",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:35:37+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "agent",
+          "base_model:Hcompany/Holo-3.1-4B",
+          "base_model:adapter:Hcompany/Holo-3.1-4B",
+          "computer-use",
+          "conversational",
+          "en",
+          "gui-agent",
+          "gui-automation",
+          "holo",
+          "image-text-to-text",
+          "license:apache-2.0",
+          "lora",
+          "osworld",
+          "peft",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "noahoksuz/tuk-cua-4B",
+        "url": "https://huggingface.co/noahoksuz/tuk-cua-4B"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 91,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "noahoksuz/tuk-cua-9B",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:35:38+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "agent",
+          "base_model:Hcompany/Holo-3.1-9B",
+          "base_model:adapter:Hcompany/Holo-3.1-9B",
+          "computer-use",
+          "conversational",
+          "en",
+          "gui-agent",
+          "gui-automation",
+          "holo",
+          "image-text-to-text",
+          "license:apache-2.0",
+          "lora",
+          "osworld",
+          "peft",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "noahoksuz/tuk-cua-9B",
+        "url": "https://huggingface.co/noahoksuz/tuk-cua-9B"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 90,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "mcschin75/MarineSparkLM-14Bv1",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:36:47+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "base_model:adapter:zjunlp/OceanGPT-basic-14B-v0.1",
+          "base_model:zjunlp/OceanGPT-basic-14B-v0.1",
+          "conversational",
+          "domain-adaptation",
+          "en",
+          "license:mit",
+          "lora",
+          "marine-engineering",
+          "offshore-engineering",
+          "peft",
+          "region:us",
+          "safetensors",
+          "text-generation"
+        ],
+        "title": "mcschin75/MarineSparkLM-14Bv1",
+        "url": "https://huggingface.co/mcschin75/MarineSparkLM-14Bv1"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 89,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "smallsonline/qwen3-embedding-0.6B",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:36:48+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "conversational",
+          "endpoints_compatible",
+          "gguf",
+          "llama-cpp",
+          "llama.cpp",
+          "qwen3",
+          "region:us",
+          "unsloth"
+        ],
+        "title": "smallsonline/qwen3-embedding-0.6B",
+        "url": "https://huggingface.co/smallsonline/qwen3-embedding-0.6B"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 88,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "simonlesaumon/Eloquence-TTS-SynPaFlex-pilot",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:37:11+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "acoustic-model",
+          "dataset:datasets-CNRS/synpaflex-corpus",
+          "fr",
+          "pytorch",
+          "region:us",
+          "speech"
+        ],
+        "title": "simonlesaumon/Eloquence-TTS-SynPaFlex-pilot",
+        "url": "https://huggingface.co/simonlesaumon/Eloquence-TTS-SynPaFlex-pilot"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 87,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "StatsGary/eurosat-land-cover-classifier",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:37:47+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-classification",
+        "private": false,
+        "tags": [
+          "base_model:facebook/convnext-tiny-224",
+          "base_model:finetune:facebook/convnext-tiny-224",
+          "convnext",
+          "dataset:blanchon/EuroSAT_RGB",
+          "endpoints_compatible",
+          "eurosat",
+          "image-classification",
+          "land-cover",
+          "license:apache-2.0",
+          "region:us",
+          "remote-sensing",
+          "safetensors",
+          "satellite-imagery",
+          "sentinel-2",
+          "transformers",
+          "tutorial"
+        ],
+        "title": "StatsGary/eurosat-land-cover-classifier",
+        "url": "https://huggingface.co/StatsGary/eurosat-land-cover-classifier"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 86,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "johnny8162425/gia_final_lora",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:37:48+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "johnny8162425/gia_final_lora",
+        "url": "https://huggingface.co/johnny8162425/gia_final_lora"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 85,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "TLM-AI/KLMv1.0",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:38:37+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "causal-lm",
+          "en",
+          "english",
+          "gqa",
+          "hybrid-architecture",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "ru",
+          "russian",
+          "text-generation",
+          "tool-calling"
+        ],
+        "title": "TLM-AI/KLMv1.0",
+        "url": "https://huggingface.co/TLM-AI/KLMv1.0"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 84,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "alinalabaz/microduck-tug-rating-v80",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:38:41+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "robotics",
+        "private": false,
+        "tags": [
+          "base_model:DenRakEiw/microduck-git-pull-force-rating-v2-169002",
+          "base_model:DenRakEiw/microduck-git-pull-force-rating-v3-169003",
+          "base_model:DenRakEiw/microduck-git-pull-force-rating-v4-169004",
+          "base_model:DenRakEiw/microduck-git-pull-force-v16-169004",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17-169005",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17b-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17c-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17e-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17f-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17g-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17i-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17j-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17k-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17o-169007",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17q-169007",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17u-169007",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zf-169007",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zh-169009",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zs-169009",
+          "base_model:DenRakEiw/microduck-songkran-duck-tug14",
+          "base_model:jrubiosainz/microduck-tug-cup7-rocm-2c9884b2",
+          "base_model:jrubiosainz/microduck-tug-cup7-rocm-5a2c67fd",
+          "base_model:jrubiosainz/microduck-tug-r106-119bd6f7",
+          "base_model:jrubiosainz/microduck-tug-r121-e6a4763f",
+          "base_model:jrubiosainz/microduck-tug-r134-d7d8e28d",
+          "base_model:jrubiosainz/microduck-tug-r135-ff85dec2",
+          "base_model:jrubiosainz/microduck-tug-r142-bcd94569",
+          "base_model:jrubiosainz/microduck-tug-r156-cc53cce3",
+          "base_model:jrubiosainz/microduck-tug-r169-7bcb0965",
+          "base_model:jrubiosainz/microduck-tug-r175-c9612b45",
+          "base_model:jrubiosainz/microduck-tug-r176-b1013582",
+          "base_model:jrubiosainz/microduck-tug-r178-d1f011d6",
+          "base_model:jrubiosainz/microduck-tug-r179-645fe756",
+          "base_model:jrubiosainz/microduck-tug-r187-35f36e4a",
+          "base_model:jrubiosainz/microduck-tug-r190-3c0703fc",
+          "base_model:jrubiosainz/microduck-tug-r192-7812414f",
+          "base_model:jrubiosainz/microduck-tug-r202-5a75c7a7",
+          "base_model:jrubiosainz/microduck-tug-r206-1068aa9f",
+          "base_model:jrubiosainz/microduck-tug-r208-b226a28f",
+          "base_model:jrubiosainz/microduck-tug-r226-bb4b11a9",
+          "base_model:jrubiosainz/microduck-tug-r240-2748a5ec",
+          "base_model:jrubiosainz/microduck-tug-r241-0ab46932",
+          "base_model:jrubiosainz/microduck-tug-r26-ef18844f",
+          "base_model:jrubiosainz/microduck-tug-r27-8ad6477d",
+          "base_model:jrubiosainz/microduck-tug-r296-1a69397e",
+          "base_model:jrubiosainz/microduck-tug-r299-4d1a9973",
+          "base_model:jrubiosainz/microduck-tug-r309-5bd273a5",
+          "base_model:jrubiosainz/microduck-tug-r312-c7e5c9b4",
+          "base_model:jrubiosainz/microduck-tug-r327-9bb9c7ab",
+          "base_model:jrubiosainz/microduck-tug-r328-d0170f16",
+          "base_model:jrubiosainz/microduck-tug-r352-d9859e93",
+          "base_model:jrubiosainz/microduck-tug-r354-749ce945",
+          "base_model:jrubiosainz/microduck-tug-r36-3bc3b22a",
+          "base_model:jrubiosainz/microduck-tug-r380-85b8adfd",
+          "base_model:jrubiosainz/microduck-tug-r389-c3a38652",
+          "base_model:jrubiosainz/microduck-tug-r393-7f52d6a3",
+          "base_model:jrubiosainz/microduck-tug-r40-770a457e",
+          "base_model:jrubiosainz/microduck-tug-r406-eb429a59",
+          "base_model:jrubiosainz/microduck-tug-r408-a79111e4",
+          "base_model:jrubiosainz/microduck-tug-r409-e53bb619",
+          "base_model:jrubiosainz/microduck-tug-r413-926ea6b8",
+          "base_model:jrubiosainz/microduck-tug-r42-97dfa1d6",
+          "base_model:jrubiosainz/microduck-tug-r423-90688ebe",
+          "base_model:jrubiosainz/microduck-tug-r43-83c96729",
+          "base_model:jrubiosainz/microduck-tug-r45-ae0ff665",
+          "base_model:jrubiosainz/microduck-tug-r79-c0ff0158",
+          "base_model:jrubiosainz/microduck-tug-rating-h-27147739",
+          "base_model:jrubiosainz/microduck-tug-rating-r25-2066e92b",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-rating-v2-169002",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-rating-v3-169003",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-rating-v4-169004",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v16-169004",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17-169005",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17b-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17c-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17e-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17f-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17g-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17i-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17j-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17k-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17o-169007",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17q-169007",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17u-169007",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zf-169007",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zh-169009",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zs-169009",
+          "base_model:merge:DenRakEiw/microduck-songkran-duck-tug14",
+          "base_model:merge:jrubiosainz/microduck-tug-cup7-rocm-2c9884b2",
+          "base_model:merge:jrubiosainz/microduck-tug-cup7-rocm-5a2c67fd",
+          "base_model:merge:jrubiosainz/microduck-tug-r106-119bd6f7",
+          "base_model:merge:jrubiosainz/microduck-tug-r121-e6a4763f",
+          "base_model:merge:jrubiosainz/microduck-tug-r134-d7d8e28d",
+          "base_model:merge:jrubiosainz/microduck-tug-r135-ff85dec2",
+          "base_model:merge:jrubiosainz/microduck-tug-r142-bcd94569",
+          "base_model:merge:jrubiosainz/microduck-tug-r156-cc53cce3",
+          "base_model:merge:jrubiosainz/microduck-tug-r169-7bcb0965",
+          "base_model:merge:jrubiosainz/microduck-tug-r175-c9612b45",
+          "base_model:merge:jrubiosainz/microduck-tug-r176-b1013582",
+          "base_model:merge:jrubiosainz/microduck-tug-r178-d1f011d6",
+          "base_model:merge:jrubiosainz/microduck-tug-r179-645fe756",
+          "base_model:merge:jrubiosainz/microduck-tug-r187-35f36e4a",
+          "base_model:merge:jrubiosainz/microduck-tug-r190-3c0703fc",
+          "base_model:merge:jrubiosainz/microduck-tug-r192-7812414f",
+          "base_model:merge:jrubiosainz/microduck-tug-r202-5a75c7a7",
+          "base_model:merge:jrubiosainz/microduck-tug-r206-1068aa9f",
+          "base_model:merge:jrubiosainz/microduck-tug-r208-b226a28f",
+          "base_model:merge:jrubiosainz/microduck-tug-r226-bb4b11a9",
+          "base_model:merge:jrubiosainz/microduck-tug-r240-2748a5ec",
+          "base_model:merge:jrubiosainz/microduck-tug-r241-0ab46932",
+          "base_model:merge:jrubiosainz/microduck-tug-r26-ef18844f",
+          "base_model:merge:jrubiosainz/microduck-tug-r27-8ad6477d",
+          "base_model:merge:jrubiosainz/microduck-tug-r296-1a69397e",
+          "base_model:merge:jrubiosainz/microduck-tug-r299-4d1a9973",
+          "base_model:merge:jrubiosainz/microduck-tug-r309-5bd273a5",
+          "base_model:merge:jrubiosainz/microduck-tug-r312-c7e5c9b4",
+          "base_model:merge:jrubiosainz/microduck-tug-r327-9bb9c7ab",
+          "base_model:merge:jrubiosainz/microduck-tug-r328-d0170f16",
+          "base_model:merge:jrubiosainz/microduck-tug-r352-d9859e93",
+          "base_model:merge:jrubiosainz/microduck-tug-r354-749ce945",
+          "base_model:merge:jrubiosainz/microduck-tug-r36-3bc3b22a",
+          "base_model:merge:jrubiosainz/microduck-tug-r380-85b8adfd",
+          "base_model:merge:jrubiosainz/microduck-tug-r389-c3a38652",
+          "base_model:merge:jrubiosainz/microduck-tug-r393-7f52d6a3",
+          "base_model:merge:jrubiosainz/microduck-tug-r40-770a457e",
+          "base_model:merge:jrubiosainz/microduck-tug-r406-eb429a59",
+          "base_model:merge:jrubiosainz/microduck-tug-r408-a79111e4",
+          "base_model:merge:jrubiosainz/microduck-tug-r409-e53bb619",
+          "base_model:merge:jrubiosainz/microduck-tug-r413-926ea6b8",
+          "base_model:merge:jrubiosainz/microduck-tug-r42-97dfa1d6",
+          "base_model:merge:jrubiosainz/microduck-tug-r423-90688ebe",
+          "base_model:merge:jrubiosainz/microduck-tug-r43-83c96729",
+          "base_model:merge:jrubiosainz/microduck-tug-r45-ae0ff665",
+          "base_model:merge:jrubiosainz/microduck-tug-r79-c0ff0158",
+          "base_model:merge:jrubiosainz/microduck-tug-rating-h-27147739",
+          "base_model:merge:jrubiosainz/microduck-tug-rating-r25-2066e92b",
+          "base_model:merge:rumezhak/microduck-tug-cup7-tug14-search-own",
+          "base_model:rumezhak/microduck-tug-cup7-tug14-search-own",
+          "microduck",
+          "microduck-arena",
+          "microduck-policy",
+          "onnx",
+          "region:us",
+          "robotics"
+        ],
+        "title": "alinalabaz/microduck-tug-rating-v80",
+        "url": "https://huggingface.co/alinalabaz/microduck-tug-rating-v80"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 83,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "toolathlon-eval-03/MyAwesomeModel-TestRepo",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:38:59+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "feature-extraction",
+        "private": false,
+        "tags": [
+          "bert",
+          "endpoints_compatible",
+          "feature-extraction",
+          "license:mit",
+          "pytorch",
+          "region:us",
+          "transformers"
+        ],
+        "title": "toolathlon-eval-03/MyAwesomeModel-TestRepo",
+        "url": "https://huggingface.co/toolathlon-eval-03/MyAwesomeModel-TestRepo"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 82,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "sitharshan/Qwen2.5-7B-CyberMath-v1-GGUF",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:39:01+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:Qwen/Qwen2.5-7B-Instruct",
+          "base_model:quantized:Qwen/Qwen2.5-7B-Instruct",
+          "conversational",
+          "cryptography",
+          "cybersecurity",
+          "endpoints_compatible",
+          "gguf",
+          "license:apache-2.0",
+          "math",
+          "ollama",
+          "region:us",
+          "unsloth"
+        ],
+        "title": "sitharshan/Qwen2.5-7B-CyberMath-v1-GGUF",
+        "url": "https://huggingface.co/sitharshan/Qwen2.5-7B-CyberMath-v1-GGUF"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 81,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "DeepS6995/my-awesome-model",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:39:46+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "feature-extraction",
+        "private": false,
+        "tags": [
+          "arxiv:1910.09700",
+          "bert",
+          "endpoints_compatible",
+          "feature-extraction",
+          "region:us",
+          "safetensors",
+          "transformers"
+        ],
+        "title": "DeepS6995/my-awesome-model",
+        "url": "https://huggingface.co/DeepS6995/my-awesome-model"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 80,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Trecto/Muse-Glimmer-1.5-30B-BCQ",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:40:10+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "amd-bc250",
+          "base_model:meta-models/Muse-Glimmer-1.5-30B",
+          "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
+          "bcq",
+          "conversational",
+          "license:apache-2.0",
+          "muse-glimmer",
+          "muse_glimmer",
+          "p36",
+          "quantized",
+          "region:us",
+          "text-generation",
+          "vulkan",
+          "xcoal"
+        ],
+        "title": "Trecto/Muse-Glimmer-1.5-30B-BCQ",
+        "url": "https://huggingface.co/Trecto/Muse-Glimmer-1.5-30B-BCQ"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 79,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "jrubiosainz/microduck-tug-r424-a78ac090",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:41:06+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "robotics",
+        "private": false,
+        "tags": [
+          "base_model:DenRakEiw/microduck-git-pull-force-rating-v2-169002",
+          "base_model:DenRakEiw/microduck-git-pull-force-v16-169004",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17-169005",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zm-169009",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zs-169009",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zt-169011",
+          "base_model:DenRakEiw/microduck-songkran-duck-tug14",
+          "base_model:alexhegit/microduck-tug-rocm",
+          "base_model:alinalabaz/microduck-tug-cup8",
+          "base_model:alinalabaz/microduck-tug-rating-v19",
+          "base_model:alinalabaz/microduck-tug-rating-v20",
+          "base_model:alinalabaz/microduck-tug-rating-v21",
+          "base_model:alinalabaz/microduck-tug-rating-v22",
+          "base_model:alinalabaz/microduck-tug-rating-v66",
+          "base_model:alinalabaz/microduck-tug-rating-v69",
+          "base_model:alinalabaz/microduck-tug-rating-v7",
+          "base_model:jrubiosainz/microduck-tug-cup7-rocm-2c9884b2",
+          "base_model:jrubiosainz/microduck-tug-cup7-rocm-acf0caaa",
+          "base_model:jrubiosainz/microduck-tug-cup8-a66-g66-centre",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-rating-v2-169002",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v16-169004",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17-169005",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zm-169009",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zs-169009",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zt-169011",
+          "base_model:merge:DenRakEiw/microduck-songkran-duck-tug14",
+          "base_model:merge:alexhegit/microduck-tug-rocm",
+          "base_model:merge:alinalabaz/microduck-tug-cup8",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v19",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v20",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v21",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v22",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v66",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v69",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v7",
+          "base_model:merge:jrubiosainz/microduck-tug-cup7-rocm-2c9884b2",
+          "base_model:merge:jrubiosainz/microduck-tug-cup7-rocm-acf0caaa",
+          "base_model:merge:jrubiosainz/microduck-tug-cup8-a66-g66-centre",
+          "base_model:merge:rumezhak/microduck-tug-cup7-tug14-search-own",
+          "base_model:rumezhak/microduck-tug-cup7-tug14-search-own",
+          "microduck",
+          "microduck-arena",
+          "microduck-policy",
+          "onnx",
+          "region:us",
+          "robotics"
+        ],
+        "title": "jrubiosainz/microduck-tug-r424-a78ac090",
+        "url": "https://huggingface.co/jrubiosainz/microduck-tug-r424-a78ac090"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 78,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Kylexans/OneObsession",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:41:15+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "Kylexans/OneObsession",
+        "url": "https://huggingface.co/Kylexans/OneObsession"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 77,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "anton96vice/Nemotron-3.5-ASR-Streaming-0.6B-Blazer-GGUF",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:41:28+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "automatic-speech-recognition",
+        "private": false,
+        "tags": [
+          "apple-silicon",
+          "automatic-speech-recognition",
+          "base_model:handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf",
+          "base_model:quantized:handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf",
+          "blazer",
+          "gguf",
+          "license:other",
+          "mixed-precision",
+          "region:us",
+          "transcribe.cpp"
+        ],
+        "title": "anton96vice/Nemotron-3.5-ASR-Streaming-0.6B-Blazer-GGUF",
+        "url": "https://huggingface.co/anton96vice/Nemotron-3.5-ASR-Streaming-0.6B-Blazer-GGUF"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 76,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "sassy-face/Qwen3.5-4B-Abliterated",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:41:41+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "abliterated",
+          "base_model:Qwen/Qwen3.5-4B",
+          "base_model:finetune:Qwen/Qwen3.5-4B",
+          "conversational",
+          "decensored",
+          "endpoints_compatible",
+          "heretic",
+          "image-text-to-text",
+          "license:apache-2.0",
+          "qwen3_5",
+          "region:us",
+          "reproducible",
+          "safetensors",
+          "transformers",
+          "uncensored"
+        ],
+        "title": "sassy-face/Qwen3.5-4B-Abliterated",
+        "url": "https://huggingface.co/sassy-face/Qwen3.5-4B-Abliterated"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 75,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "cyttic/optionb-crnn-lc-hhdonly-aug-n500-o43-s43",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:42:02+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "cyttic/optionb-crnn-lc-hhdonly-aug-n500-o43-s43",
+        "url": "https://huggingface.co/cyttic/optionb-crnn-lc-hhdonly-aug-n500-o43-s43"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 74,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "karwin7664/Qwen4-35B-A3B-FITQ2-5.0bpw",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:42:10+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:quantized:Qwen/Qwen4-35B-A3B",
+          "cudaxceed",
+          "fitq",
+          "fitq-2.0",
+          "fitq2",
+          "image-text-to-text",
+          "license:apache-2.0",
+          "quantized",
+          "qwen4",
+          "qwen4_moe",
+          "region:us",
+          "safetensors",
+          "trellis"
+        ],
+        "title": "karwin7664/Qwen4-35B-A3B-FITQ2-5.0bpw",
+        "url": "https://huggingface.co/karwin7664/Qwen4-35B-A3B-FITQ2-5.0bpw"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 73,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "SuperBliss69/NemoChonk-Nano-95B-A7B-OBLITERATED-Basalt-Preview",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:42:30+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "SuperBliss69/NemoChonk-Nano-95B-A7B-OBLITERATED-Basalt-Preview",
+        "url": "https://huggingface.co/SuperBliss69/NemoChonk-Nano-95B-A7B-OBLITERATED-Basalt-Preview"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 72,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-20shot-ours-step010000",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:42:48+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors"
+        ],
+        "title": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-20shot-ours-step010000",
+        "url": "https://huggingface.co/ShaoqiDong/molmoact2-realrobot-piper-sim2real-20shot-ours-step010000"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 71,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "sitharshan/Qwen2.5-7B-CyberMath-v1-LoRA",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:43:05+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "arxiv:1910.09700",
+          "base_model:adapter:unsloth/Qwen2.5-7B-Instruct",
+          "base_model:unsloth/Qwen2.5-7B-Instruct",
+          "conversational",
+          "lora",
+          "peft",
+          "region:us",
+          "safetensors",
+          "sft",
+          "text-generation",
+          "transformers",
+          "trl",
+          "unsloth"
+        ],
+        "title": "sitharshan/Qwen2.5-7B-CyberMath-v1-LoRA",
+        "url": "https://huggingface.co/sitharshan/Qwen2.5-7B-CyberMath-v1-LoRA"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 70,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Xiaolongtao/WebGen-RL-Qwen3.5-9B-v23-pro-pw0-step18-hf",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:43:23+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "qwen3_5",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "Xiaolongtao/WebGen-RL-Qwen3.5-9B-v23-pro-pw0-step18-hf",
+        "url": "https://huggingface.co/Xiaolongtao/WebGen-RL-Qwen3.5-9B-v23-pro-pw0-step18-hf"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 69,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "misty-huel/amber-SecBERT",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:43:32+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:finetune:jackaduma/SecBERT",
+          "base_model:jackaduma/SecBERT",
+          "bert",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "misty-huel/amber-SecBERT",
+        "url": "https://huggingface.co/misty-huel/amber-SecBERT"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 68,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "jjmm/Qwen3-Coder-30B-A3B-Instruct-abliterated",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:44:15+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "abliterated",
+          "base_model:Qwen/Qwen3-Coder-30B-A3B-Instruct",
+          "base_model:finetune:Qwen/Qwen3-Coder-30B-A3B-Instruct",
+          "conversational",
+          "en",
+          "endpoints_compatible",
+          "license:apache-2.0",
+          "qwen3_moe",
+          "region:us",
+          "safetensors",
+          "text-generation",
+          "transformers",
+          "uncensored"
+        ],
+        "title": "jjmm/Qwen3-Coder-30B-A3B-Instruct-abliterated",
+        "url": "https://huggingface.co/jjmm/Qwen3-Coder-30B-A3B-Instruct-abliterated"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 67,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "eidonix/DeepSeek-V4.1-Flash-1214-BVT33-PAIR8K-2.45bpw",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:44:15+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "eidonix/DeepSeek-V4.1-Flash-1214-BVT33-PAIR8K-2.45bpw",
+        "url": "https://huggingface.co/eidonix/DeepSeek-V4.1-Flash-1214-BVT33-PAIR8K-2.45bpw"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 66,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "davetha/GLM-5.4-Radiance-IQ3R-V4",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:44:34+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:quantized:zai-org/GLM-5.4",
+          "base_model:zai-org/GLM-5.4",
+          "dflash2",
+          "expert-offload",
+          "glm",
+          "glm-5.4",
+          "iq3r-v4",
+          "iqr",
+          "license:other",
+          "mla",
+          "moe",
+          "radiance",
+          "rdna4",
+          "region:us",
+          "rocm",
+          "speculative-decoding"
+        ],
+        "title": "davetha/GLM-5.4-Radiance-IQ3R-V4",
+        "url": "https://huggingface.co/davetha/GLM-5.4-Radiance-IQ3R-V4"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 65,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "jim-hettinger/silver-bert-large-uncased",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:44:34+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:finetune:google-bert/bert-large-uncased",
+          "base_model:google-bert/bert-large-uncased",
+          "bert",
+          "jax",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "rust",
+          "safetensors",
+          "tf"
+        ],
+        "title": "jim-hettinger/silver-bert-large-uncased",
+        "url": "https://huggingface.co/jim-hettinger/silver-bert-large-uncased"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 64,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ibonurdi/my_awesome_eli5_clm-model",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:45:32+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "ibonurdi/my_awesome_eli5_clm-model",
+        "url": "https://huggingface.co/ibonurdi/my_awesome_eli5_clm-model"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 63,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "JasonYANG170/Qwen3-VL-4B-EDA-Symbol-Intel-NPU",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:45:35+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "base_model:JasonYANG170/Qwen3-VL-4B-EDA-Symbol",
+          "base_model:finetune:JasonYANG170/Qwen3-VL-4B-EDA-Symbol",
+          "conversational",
+          "eda",
+          "image-text-to-text",
+          "intel-npu",
+          "openvino",
+          "pcb",
+          "qwen3-vl",
+          "qwen3_vl",
+          "region:us",
+          "zh"
+        ],
+        "title": "JasonYANG170/Qwen3-VL-4B-EDA-Symbol-Intel-NPU",
+        "url": "https://huggingface.co/JasonYANG170/Qwen3-VL-4B-EDA-Symbol-Intel-NPU"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 62,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ThalisAI/solstice-62m-d62-1224-states",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:45:54+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "checkpoints",
+          "license:apache-2.0",
+          "pixel-art",
+          "pytorch",
+          "rectified-flow",
+          "region:us",
+          "solstice",
+          "training-state"
+        ],
+        "title": "ThalisAI/solstice-62m-d62-1224-states",
+        "url": "https://huggingface.co/ThalisAI/solstice-62m-d62-1224-states"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 61,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "RDWLabz/Nitro-Specialists-R11",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:46:22+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "base_model:Egzakta/Kvark-Sparkle-2.0-35B-A3B",
+          "base_model:adapter:Egzakta/Kvark-Sparkle-2.0-35B-A3B",
+          "en",
+          "license:other",
+          "lora",
+          "nitro",
+          "nitro-r11",
+          "rdw-labz",
+          "rdw-strata",
+          "region:us",
+          "routing",
+          "safetensors",
+          "specialists",
+          "text-generation",
+          "vision"
+        ],
+        "title": "RDWLabz/Nitro-Specialists-R11",
+        "url": "https://huggingface.co/RDWLabz/Nitro-Specialists-R11"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 60,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step005000",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:46:56+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors"
+        ],
+        "title": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step005000",
+        "url": "https://huggingface.co/ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step005000"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 59,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "bloodbare/gemma-4-12B-it-ca",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:47:30+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "bloodbare/gemma-4-12B-it-ca",
+        "url": "https://huggingface.co/bloodbare/gemma-4-12B-it-ca"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 58,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "yanxiaodong/MyAwesomeModel-TestRepo",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:47:40+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "feature-extraction",
+        "private": false,
+        "tags": [
+          "bert",
+          "endpoints_compatible",
+          "feature-extraction",
+          "license:mit",
+          "pytorch",
+          "region:us",
+          "transformers"
+        ],
+        "title": "yanxiaodong/MyAwesomeModel-TestRepo",
+        "url": "https://huggingface.co/yanxiaodong/MyAwesomeModel-TestRepo"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 57,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "katlynn-toy/quiet-SecBERT",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:47:40+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:finetune:jackaduma/SecBERT",
+          "base_model:jackaduma/SecBERT",
+          "bert",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "katlynn-toy/quiet-SecBERT",
+        "url": "https://huggingface.co/katlynn-toy/quiet-SecBERT"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 56,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "mradermacher/Spiced-Musings-30B-i1-GGUF",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:47:41+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "conversational",
+          "endpoints_compatible",
+          "gguf",
+          "imatrix",
+          "region:us"
+        ],
+        "title": "mradermacher/Spiced-Musings-30B-i1-GGUF",
+        "url": "https://huggingface.co/mradermacher/Spiced-Musings-30B-i1-GGUF"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 55,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "jeff-bogisich/mossy-bert-base-cased",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:47:53+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:finetune:google-bert/bert-base-cased",
+          "base_model:google-bert/bert-base-cased",
+          "bert",
+          "jax",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "safetensors",
+          "tf"
+        ],
+        "title": "jeff-bogisich/mossy-bert-base-cased",
+        "url": "https://huggingface.co/jeff-bogisich/mossy-bert-base-cased"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 54,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "adityasharma08102006/Patram1.5B-in-3Bit",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:48:51+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "adityasharma08102006/Patram1.5B-in-3Bit",
+        "url": "https://huggingface.co/adityasharma08102006/Patram1.5B-in-3Bit"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 53,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "JasonYANG170/Qwen3-VL-4B-EDA-Footprint-Intel-NPU",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:48:51+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "base_model:JasonYANG170/Qwen3-VL-4B-EDA-Footprint",
+          "base_model:finetune:JasonYANG170/Qwen3-VL-4B-EDA-Footprint",
+          "conversational",
+          "eda",
+          "image-text-to-text",
+          "intel-npu",
+          "openvino",
+          "pcb",
+          "qwen3-vl",
+          "qwen3_vl",
+          "region:us",
+          "zh"
+        ],
+        "title": "JasonYANG170/Qwen3-VL-4B-EDA-Footprint-Intel-NPU",
+        "url": "https://huggingface.co/JasonYANG170/Qwen3-VL-4B-EDA-Footprint-Intel-NPU"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 52,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ahsanriaz8000/qwen2.5-0.5b-urdu-en-cpt-sft",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:49:22+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors"
+        ],
+        "title": "ahsanriaz8000/qwen2.5-0.5b-urdu-en-cpt-sft",
+        "url": "https://huggingface.co/ahsanriaz8000/qwen2.5-0.5b-urdu-en-cpt-sft"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 51,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Elshaday/amharic-xlm-roberta-base-ner",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:49:33+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "Elshaday/amharic-xlm-roberta-base-ner",
+        "url": "https://huggingface.co/Elshaday/amharic-xlm-roberta-base-ner"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 50,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Amoralchik/endless-0.8b",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:50:04+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "autocomplete",
+          "base_model:Qwen/Qwen3.5-0.8B-Base",
+          "base_model:quantized:Qwen/Qwen3.5-0.8B-Base",
+          "conversational",
+          "en",
+          "endpoints_compatible",
+          "gguf",
+          "license:apache-2.0",
+          "llama.cpp",
+          "next-word-prediction",
+          "region:us",
+          "ru",
+          "russian",
+          "text-generation",
+          "uk",
+          "ukrainian"
+        ],
+        "title": "Amoralchik/endless-0.8b",
+        "url": "https://huggingface.co/Amoralchik/endless-0.8b"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 49,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "JasonYANG170/Qwen3-VL-4B-Component3D-Intel-NPU",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:50:07+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "JasonYANG170/Qwen3-VL-4B-Component3D-Intel-NPU",
+        "url": "https://huggingface.co/JasonYANG170/Qwen3-VL-4B-Component3D-Intel-NPU"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 48,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "hwanchang00/Qwen3.5-27B-1225-BuildPair-Build-3ep",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:50:20+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "base_model:Qwen/Qwen3.5-27B",
+          "base_model:finetune:Qwen/Qwen3.5-27B",
+          "conversational",
+          "endpoints_compatible",
+          "image-text-to-text",
+          "license:apache-2.0",
+          "qwen3_5",
+          "region:us",
+          "safetensors",
+          "text-generation",
+          "transformers"
+        ],
+        "title": "hwanchang00/Qwen3.5-27B-1225-BuildPair-Build-3ep",
+        "url": "https://huggingface.co/hwanchang00/Qwen3.5-27B-1225-BuildPair-Build-3ep"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 47,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Shashuu/whisper-small-hindi-fleurs",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:50:29+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors",
+          "whisper"
+        ],
+        "title": "Shashuu/whisper-small-hindi-fleurs",
+        "url": "https://huggingface.co/Shashuu/whisper-small-hindi-fleurs"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 46,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "yf63/DED",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:50:50+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "region:us"
+        ],
+        "title": "yf63/DED",
+        "url": "https://huggingface.co/yf63/DED"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 45,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "bluppyy/scamsense-gguf",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:51:10+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "title": "bluppyy/scamsense-gguf",
+        "url": "https://huggingface.co/bluppyy/scamsense-gguf"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 44,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step008000",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:51:20+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors"
+        ],
+        "title": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step008000",
+        "url": "https://huggingface.co/ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step008000"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 43,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "KoliaNik/Qwen4-35B-A3B-Uncensored-Heretic-v3-NVFP4-iq4ple-rufix",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:51:25+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "basalt",
+          "base_model:0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA",
+          "base_model:finetune:0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA",
+          "en",
+          "heretic",
+          "image-text-to-text",
+          "license:apache-2.0",
+          "moe",
+          "nvfp4",
+          "qwen4",
+          "qwen4-35b-a3b",
+          "region:us",
+          "ru",
+          "russian",
+          "uncensored"
+        ],
+        "title": "KoliaNik/Qwen4-35B-A3B-Uncensored-Heretic-v3-NVFP4-iq4ple-rufix",
+        "url": "https://huggingface.co/KoliaNik/Qwen4-35B-A3B-Uncensored-Heretic-v3-NVFP4-iq4ple-rufix"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 42,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "JasonYANG170/Qwen3-VL-4B-EDA-Symbol-RKNN-RKLLM",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:51:43+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "JasonYANG170/Qwen3-VL-4B-EDA-Symbol-RKNN-RKLLM",
+        "url": "https://huggingface.co/JasonYANG170/Qwen3-VL-4B-EDA-Symbol-RKNN-RKLLM"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 41,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:51:54+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "FP4",
+          "MoE",
+          "Model Optimizer",
+          "ModelOpt",
+          "NVFP4",
+          "Qwen4",
+          "Uni-Merge",
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:quantized:Qwen/Qwen4-35B-A3B",
+          "image-text-to-text",
+          "license:apache-2.0",
+          "modelopt",
+          "nvidia",
+          "quantized",
+          "qwen4_moe",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4",
+        "url": "https://huggingface.co/wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 40,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "FastFlowLM/EXAONE-3.5-2.4B-Instruct-Q80-NPU2",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:52:40+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "amd",
+          "base_model:LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct",
+          "base_model:finetune:LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct",
+          "conversational",
+          "en",
+          "exaone",
+          "fastflowlm",
+          "ko",
+          "license:other",
+          "npu",
+          "region:us",
+          "ryzen-ai",
+          "text-generation"
+        ],
+        "title": "FastFlowLM/EXAONE-3.5-2.4B-Instruct-Q80-NPU2",
+        "url": "https://huggingface.co/FastFlowLM/EXAONE-3.5-2.4B-Instruct-Q80-NPU2"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 39,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Kicaulah/Llama-3.1-8B-Instruct-Uncensored-QLoRA-v2",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:52:52+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors"
+        ],
+        "title": "Kicaulah/Llama-3.1-8B-Instruct-Uncensored-QLoRA-v2",
+        "url": "https://huggingface.co/Kicaulah/Llama-3.1-8B-Instruct-Uncensored-QLoRA-v2"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 38,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "kaden-mayer/quiet-distilkobert",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:52:57+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:finetune:monologg/distilkobert",
+          "base_model:monologg/distilkobert",
+          "distilbert",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "kaden-mayer/quiet-distilkobert",
+        "url": "https://huggingface.co/kaden-mayer/quiet-distilkobert"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 37,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ayahzm/improvingmodel",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:53:45+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "ayahzm/improvingmodel",
+        "url": "https://huggingface.co/ayahzm/improvingmodel"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 36,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "saadbinrauf/resisc45-siglip2-base",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:54:05+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "saadbinrauf/resisc45-siglip2-base",
+        "url": "https://huggingface.co/saadbinrauf/resisc45-siglip2-base"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 35,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "sitmankong/dqn-SpaceInvadersNoFrameskip-v4",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:54:13+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "reinforcement-learning",
+        "private": false,
+        "tags": [
+          "SpaceInvadersNoFrameskip-v4",
+          "deep-reinforcement-learning",
+          "dqn",
+          "model-index",
+          "region:us",
+          "reinforcement-learning",
+          "stable-baselines3"
+        ],
+        "title": "sitmankong/dqn-SpaceInvadersNoFrameskip-v4",
+        "url": "https://huggingface.co/sitmankong/dqn-SpaceInvadersNoFrameskip-v4"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 34,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "mandy-bogisich/bright-ModernBERT-large",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:54:35+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:answerdotai/ModernBERT-large",
+          "base_model:quantized:answerdotai/ModernBERT-large",
+          "license:apache-2.0",
+          "modernbert",
+          "onnx",
+          "pytorch",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "mandy-bogisich/bright-ModernBERT-large",
+        "url": "https://huggingface.co/mandy-bogisich/bright-ModernBERT-large"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 33,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "alinalabaz/microduck-tug-rating-v81",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:54:38+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "robotics",
+        "private": false,
+        "tags": [
+          "base_model:DenRakEiw/microduck-git-pull-force-rating-v2-169002",
+          "base_model:DenRakEiw/microduck-git-pull-force-rating-v3-169003",
+          "base_model:DenRakEiw/microduck-git-pull-force-rating-v4-169004",
+          "base_model:DenRakEiw/microduck-git-pull-force-v16-169004",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17-169005",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17b-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17c-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17e-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17f-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17g-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17i-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17j-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17k-169006",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17o-169007",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17q-169007",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17u-169007",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zf-169007",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zh-169009",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zs-169009",
+          "base_model:DenRakEiw/microduck-songkran-duck-tug14",
+          "base_model:jrubiosainz/microduck-tug-cup7-rocm-2c9884b2",
+          "base_model:jrubiosainz/microduck-tug-cup7-rocm-5a2c67fd",
+          "base_model:jrubiosainz/microduck-tug-r106-119bd6f7",
+          "base_model:jrubiosainz/microduck-tug-r121-e6a4763f",
+          "base_model:jrubiosainz/microduck-tug-r134-d7d8e28d",
+          "base_model:jrubiosainz/microduck-tug-r135-ff85dec2",
+          "base_model:jrubiosainz/microduck-tug-r142-bcd94569",
+          "base_model:jrubiosainz/microduck-tug-r156-cc53cce3",
+          "base_model:jrubiosainz/microduck-tug-r169-7bcb0965",
+          "base_model:jrubiosainz/microduck-tug-r175-c9612b45",
+          "base_model:jrubiosainz/microduck-tug-r176-b1013582",
+          "base_model:jrubiosainz/microduck-tug-r178-d1f011d6",
+          "base_model:jrubiosainz/microduck-tug-r179-645fe756",
+          "base_model:jrubiosainz/microduck-tug-r187-35f36e4a",
+          "base_model:jrubiosainz/microduck-tug-r190-3c0703fc",
+          "base_model:jrubiosainz/microduck-tug-r192-7812414f",
+          "base_model:jrubiosainz/microduck-tug-r202-5a75c7a7",
+          "base_model:jrubiosainz/microduck-tug-r206-1068aa9f",
+          "base_model:jrubiosainz/microduck-tug-r208-b226a28f",
+          "base_model:jrubiosainz/microduck-tug-r226-bb4b11a9",
+          "base_model:jrubiosainz/microduck-tug-r240-2748a5ec",
+          "base_model:jrubiosainz/microduck-tug-r241-0ab46932",
+          "base_model:jrubiosainz/microduck-tug-r26-ef18844f",
+          "base_model:jrubiosainz/microduck-tug-r27-8ad6477d",
+          "base_model:jrubiosainz/microduck-tug-r296-1a69397e",
+          "base_model:jrubiosainz/microduck-tug-r299-4d1a9973",
+          "base_model:jrubiosainz/microduck-tug-r309-5bd273a5",
+          "base_model:jrubiosainz/microduck-tug-r312-c7e5c9b4",
+          "base_model:jrubiosainz/microduck-tug-r327-9bb9c7ab",
+          "base_model:jrubiosainz/microduck-tug-r328-d0170f16",
+          "base_model:jrubiosainz/microduck-tug-r352-d9859e93",
+          "base_model:jrubiosainz/microduck-tug-r354-749ce945",
+          "base_model:jrubiosainz/microduck-tug-r36-3bc3b22a",
+          "base_model:jrubiosainz/microduck-tug-r380-85b8adfd",
+          "base_model:jrubiosainz/microduck-tug-r389-c3a38652",
+          "base_model:jrubiosainz/microduck-tug-r393-7f52d6a3",
+          "base_model:jrubiosainz/microduck-tug-r40-770a457e",
+          "base_model:jrubiosainz/microduck-tug-r406-eb429a59",
+          "base_model:jrubiosainz/microduck-tug-r408-a79111e4",
+          "base_model:jrubiosainz/microduck-tug-r409-e53bb619",
+          "base_model:jrubiosainz/microduck-tug-r413-926ea6b8",
+          "base_model:jrubiosainz/microduck-tug-r42-97dfa1d6",
+          "base_model:jrubiosainz/microduck-tug-r423-90688ebe",
+          "base_model:jrubiosainz/microduck-tug-r424-a78ac090",
+          "base_model:jrubiosainz/microduck-tug-r43-83c96729",
+          "base_model:jrubiosainz/microduck-tug-r45-ae0ff665",
+          "base_model:jrubiosainz/microduck-tug-r79-c0ff0158",
+          "base_model:jrubiosainz/microduck-tug-rating-h-27147739",
+          "base_model:jrubiosainz/microduck-tug-rating-r25-2066e92b",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-rating-v2-169002",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-rating-v3-169003",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-rating-v4-169004",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v16-169004",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17-169005",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17b-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17c-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17e-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17f-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17g-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17i-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17j-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17k-169006",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17o-169007",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17q-169007",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17u-169007",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zf-169007",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zh-169009",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zs-169009",
+          "base_model:merge:DenRakEiw/microduck-songkran-duck-tug14",
+          "base_model:merge:jrubiosainz/microduck-tug-cup7-rocm-2c9884b2",
+          "base_model:merge:jrubiosainz/microduck-tug-cup7-rocm-5a2c67fd",
+          "base_model:merge:jrubiosainz/microduck-tug-r106-119bd6f7",
+          "base_model:merge:jrubiosainz/microduck-tug-r121-e6a4763f",
+          "base_model:merge:jrubiosainz/microduck-tug-r134-d7d8e28d",
+          "base_model:merge:jrubiosainz/microduck-tug-r135-ff85dec2",
+          "base_model:merge:jrubiosainz/microduck-tug-r142-bcd94569",
+          "base_model:merge:jrubiosainz/microduck-tug-r156-cc53cce3",
+          "base_model:merge:jrubiosainz/microduck-tug-r169-7bcb0965",
+          "base_model:merge:jrubiosainz/microduck-tug-r175-c9612b45",
+          "base_model:merge:jrubiosainz/microduck-tug-r176-b1013582",
+          "base_model:merge:jrubiosainz/microduck-tug-r178-d1f011d6",
+          "base_model:merge:jrubiosainz/microduck-tug-r179-645fe756",
+          "base_model:merge:jrubiosainz/microduck-tug-r187-35f36e4a",
+          "base_model:merge:jrubiosainz/microduck-tug-r190-3c0703fc",
+          "base_model:merge:jrubiosainz/microduck-tug-r192-7812414f",
+          "base_model:merge:jrubiosainz/microduck-tug-r202-5a75c7a7",
+          "base_model:merge:jrubiosainz/microduck-tug-r206-1068aa9f",
+          "base_model:merge:jrubiosainz/microduck-tug-r208-b226a28f",
+          "base_model:merge:jrubiosainz/microduck-tug-r226-bb4b11a9",
+          "base_model:merge:jrubiosainz/microduck-tug-r240-2748a5ec",
+          "base_model:merge:jrubiosainz/microduck-tug-r241-0ab46932",
+          "base_model:merge:jrubiosainz/microduck-tug-r26-ef18844f",
+          "base_model:merge:jrubiosainz/microduck-tug-r27-8ad6477d",
+          "base_model:merge:jrubiosainz/microduck-tug-r296-1a69397e",
+          "base_model:merge:jrubiosainz/microduck-tug-r299-4d1a9973",
+          "base_model:merge:jrubiosainz/microduck-tug-r309-5bd273a5",
+          "base_model:merge:jrubiosainz/microduck-tug-r312-c7e5c9b4",
+          "base_model:merge:jrubiosainz/microduck-tug-r327-9bb9c7ab",
+          "base_model:merge:jrubiosainz/microduck-tug-r328-d0170f16",
+          "base_model:merge:jrubiosainz/microduck-tug-r352-d9859e93",
+          "base_model:merge:jrubiosainz/microduck-tug-r354-749ce945",
+          "base_model:merge:jrubiosainz/microduck-tug-r36-3bc3b22a",
+          "base_model:merge:jrubiosainz/microduck-tug-r380-85b8adfd",
+          "base_model:merge:jrubiosainz/microduck-tug-r389-c3a38652",
+          "base_model:merge:jrubiosainz/microduck-tug-r393-7f52d6a3",
+          "base_model:merge:jrubiosainz/microduck-tug-r40-770a457e",
+          "base_model:merge:jrubiosainz/microduck-tug-r406-eb429a59",
+          "base_model:merge:jrubiosainz/microduck-tug-r408-a79111e4",
+          "base_model:merge:jrubiosainz/microduck-tug-r409-e53bb619",
+          "base_model:merge:jrubiosainz/microduck-tug-r413-926ea6b8",
+          "base_model:merge:jrubiosainz/microduck-tug-r42-97dfa1d6",
+          "base_model:merge:jrubiosainz/microduck-tug-r423-90688ebe",
+          "base_model:merge:jrubiosainz/microduck-tug-r424-a78ac090",
+          "base_model:merge:jrubiosainz/microduck-tug-r43-83c96729",
+          "base_model:merge:jrubiosainz/microduck-tug-r45-ae0ff665",
+          "base_model:merge:jrubiosainz/microduck-tug-r79-c0ff0158",
+          "base_model:merge:jrubiosainz/microduck-tug-rating-h-27147739",
+          "base_model:merge:jrubiosainz/microduck-tug-rating-r25-2066e92b",
+          "base_model:merge:rumezhak/microduck-tug-cup7-tug14-search-own",
+          "base_model:rumezhak/microduck-tug-cup7-tug14-search-own",
+          "microduck",
+          "microduck-arena",
+          "microduck-policy",
+          "onnx",
+          "region:us",
+          "robotics"
+        ],
+        "title": "alinalabaz/microduck-tug-rating-v81",
+        "url": "https://huggingface.co/alinalabaz/microduck-tug-rating-v81"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 32,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "JasonYANG170/Qwen3-VL-8B-PCB-Layout-Intel-NPU",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:55:24+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "base_model:JasonYANG170/Qwen3-VL-8B-PCB-Layout",
+          "base_model:finetune:JasonYANG170/Qwen3-VL-8B-PCB-Layout",
+          "conversational",
+          "eda",
+          "image-text-to-text",
+          "intel-npu",
+          "openvino",
+          "pcb",
+          "qwen3-vl",
+          "qwen3_vl",
+          "region:us",
+          "zh"
+        ],
+        "title": "JasonYANG170/Qwen3-VL-8B-PCB-Layout-Intel-NPU",
+        "url": "https://huggingface.co/JasonYANG170/Qwen3-VL-8B-PCB-Layout-Intel-NPU"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 31,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "TanmayKhomane13/Orlena",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:55:57+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors"
+        ],
+        "title": "TanmayKhomane13/Orlena",
+        "url": "https://huggingface.co/TanmayKhomane13/Orlena"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 30,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "jrubiosainz/microduck-tug-r438-fc09f18f",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:56:16+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "robotics",
+        "private": false,
+        "tags": [
+          "base_model:DenRakEiw/microduck-git-pull-force-rating-v2-169002",
+          "base_model:DenRakEiw/microduck-git-pull-force-v16-169004",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17-169005",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zm-169009",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zs-169009",
+          "base_model:DenRakEiw/microduck-git-pull-force-v17zt-169011",
+          "base_model:DenRakEiw/microduck-songkran-duck-tug14",
+          "base_model:alexhegit/microduck-tug-rocm",
+          "base_model:alinalabaz/microduck-tug-cup8",
+          "base_model:alinalabaz/microduck-tug-rating-v19",
+          "base_model:alinalabaz/microduck-tug-rating-v20",
+          "base_model:alinalabaz/microduck-tug-rating-v21",
+          "base_model:alinalabaz/microduck-tug-rating-v22",
+          "base_model:alinalabaz/microduck-tug-rating-v66",
+          "base_model:alinalabaz/microduck-tug-rating-v69",
+          "base_model:alinalabaz/microduck-tug-rating-v7",
+          "base_model:jrubiosainz/microduck-tug-cup7-rocm-2c9884b2",
+          "base_model:jrubiosainz/microduck-tug-cup7-rocm-acf0caaa",
+          "base_model:jrubiosainz/microduck-tug-cup8-a66-g66-centre",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-rating-v2-169002",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v16-169004",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17-169005",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zm-169009",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zs-169009",
+          "base_model:merge:DenRakEiw/microduck-git-pull-force-v17zt-169011",
+          "base_model:merge:DenRakEiw/microduck-songkran-duck-tug14",
+          "base_model:merge:alexhegit/microduck-tug-rocm",
+          "base_model:merge:alinalabaz/microduck-tug-cup8",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v19",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v20",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v21",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v22",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v66",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v69",
+          "base_model:merge:alinalabaz/microduck-tug-rating-v7",
+          "base_model:merge:jrubiosainz/microduck-tug-cup7-rocm-2c9884b2",
+          "base_model:merge:jrubiosainz/microduck-tug-cup7-rocm-acf0caaa",
+          "base_model:merge:jrubiosainz/microduck-tug-cup8-a66-g66-centre",
+          "base_model:merge:rumezhak/microduck-tug-cup7-tug14-search-own",
+          "base_model:rumezhak/microduck-tug-cup7-tug14-search-own",
+          "microduck",
+          "microduck-arena",
+          "microduck-policy",
+          "onnx",
+          "region:us",
+          "robotics"
+        ],
+        "title": "jrubiosainz/microduck-tug-r438-fc09f18f",
+        "url": "https://huggingface.co/jrubiosainz/microduck-tug-r438-fc09f18f"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 29,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Luni/Muse-Glimmer-1.5-30B-Redline",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:56:27+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "endpoints_compatible",
+          "image-text-to-text",
+          "region:us",
+          "transformers"
+        ],
+        "title": "Luni/Muse-Glimmer-1.5-30B-Redline",
+        "url": "https://huggingface.co/Luni/Muse-Glimmer-1.5-30B-Redline"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 28,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step010000",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:56:42+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us",
+          "safetensors"
+        ],
+        "title": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step010000",
+        "url": "https://huggingface.co/ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-base-step010000"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 27,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "manavshrivastava/distilbert-ticket-triage",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:57:04+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-classification",
+        "private": false,
+        "tags": [
+          "base_model:distilbert/distilbert-base-uncased",
+          "base_model:quantized:distilbert/distilbert-base-uncased",
+          "distilbert",
+          "en",
+          "enterprise-ai",
+          "license:apache-2.0",
+          "onnx",
+          "region:us",
+          "safetensors",
+          "text-classification",
+          "ticket-triage"
+        ],
+        "title": "manavshrivastava/distilbert-ticket-triage",
+        "url": "https://huggingface.co/manavshrivastava/distilbert-ticket-triage"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 26,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "nailab3051181/dqn-SpaceInvadersNoFrameskip-v4",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:57:07+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "reinforcement-learning",
+        "private": false,
+        "tags": [
+          "SpaceInvadersNoFrameskip-v4",
+          "deep-reinforcement-learning",
+          "deep-reinforcement-learning-course",
+          "deep-rl-class",
+          "deep-rl-course",
+          "dqn",
+          "model-index",
+          "region:us",
+          "reinforcement-learning",
+          "stable-baselines3"
+        ],
+        "title": "nailab3051181/dqn-SpaceInvadersNoFrameskip-v4",
+        "url": "https://huggingface.co/nailab3051181/dqn-SpaceInvadersNoFrameskip-v4"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 25,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "hossein4050/yahoo",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:58:33+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:llama2",
+          "region:us"
+        ],
+        "title": "hossein4050/yahoo",
+        "url": "https://huggingface.co/hossein4050/yahoo"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 24,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "SumomoLee/soku-ai-v15-bc",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:58:57+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "behavior-cloning",
+          "dataset:Yidhar/soku-replays-pro",
+          "fighting-game",
+          "hisoutensoku",
+          "imitation-learning",
+          "license:other",
+          "pytorch",
+          "region:us",
+          "touhou"
+        ],
+        "title": "SumomoLee/soku-ai-v15-bc",
+        "url": "https://huggingface.co/SumomoLee/soku-ai-v15-bc"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 23,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "hwanchang00/Qwen3.5-27B-1225-BuildPair-Accepted-3ep",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:59:50+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "text-generation",
+        "private": false,
+        "tags": [
+          "base_model:Qwen/Qwen3.5-27B",
+          "base_model:finetune:Qwen/Qwen3.5-27B",
+          "conversational",
+          "endpoints_compatible",
+          "image-text-to-text",
+          "license:apache-2.0",
+          "qwen3_5",
+          "region:us",
+          "safetensors",
+          "text-generation",
+          "transformers"
+        ],
+        "title": "hwanchang00/Qwen3.5-27B-1225-BuildPair-Accepted-3ep",
+        "url": "https://huggingface.co/hwanchang00/Qwen3.5-27B-1225-BuildPair-Accepted-3ep"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 22,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "JasonYANG170/Qwen3-VL-4B-EDA-Footprint-RKNN-RKLLM",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:59:51+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "JasonYANG170/Qwen3-VL-4B-EDA-Footprint-RKNN-RKLLM",
+        "url": "https://huggingface.co/JasonYANG170/Qwen3-VL-4B-EDA-Footprint-RKNN-RKLLM"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 21,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "cyttic/optionb-crnn-lc-hhdonly-aug-n2000-o43-s43",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:59:52+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "cyttic/optionb-crnn-lc-hhdonly-aug-n2000-o43-s43",
+        "url": "https://huggingface.co/cyttic/optionb-crnn-lc-hhdonly-aug-n2000-o43-s43"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 20,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "chengze79/MyAwesomeModel-TestRepo",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T17:59:57+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "feature-extraction",
+        "private": false,
+        "tags": [
+          "bert",
+          "endpoints_compatible",
+          "feature-extraction",
+          "license:mit",
+          "pytorch",
+          "region:us",
+          "transformers"
+        ],
+        "title": "chengze79/MyAwesomeModel-TestRepo",
+        "url": "https://huggingface.co/chengze79/MyAwesomeModel-TestRepo"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 19,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "cyttic/optionb-crnn-lc-augpre-hhdft-aug-human10bi-llmgen-50k-n100-o43-s43",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:03:20+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "cyttic/optionb-crnn-lc-augpre-hhdft-aug-human10bi-llmgen-50k-n100-o43-s43",
+        "url": "https://huggingface.co/cyttic/optionb-crnn-lc-augpre-hhdft-aug-human10bi-llmgen-50k-n100-o43-s43"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 18,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "cylumi/6135",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:03:36+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "cylumi/6135",
+        "url": "https://huggingface.co/cylumi/6135"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 17,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "Aliencheekstoo/Ultrarealv3",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:03:40+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "Aliencheekstoo/Ultrarealv3",
+        "url": "https://huggingface.co/Aliencheekstoo/Ultrarealv3"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 16,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "cylumi/sgsfh5214423",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:03:48+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "cylumi/sgsfh5214423",
+        "url": "https://huggingface.co/cylumi/sgsfh5214423"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 15,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "nestor-moore/quiet-SecBERT",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:03:54+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:finetune:jackaduma/SecBERT",
+          "base_model:jackaduma/SecBERT",
+          "bert",
+          "license:apache-2.0",
+          "pytorch",
+          "region:us",
+          "safetensors"
+        ],
+        "title": "nestor-moore/quiet-SecBERT",
+        "url": "https://huggingface.co/nestor-moore/quiet-SecBERT"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 14,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4-Basalt",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:04:37+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4-Basalt",
+        "url": "https://huggingface.co/wzy2786/Qwen4-35B-A3B-General-10in1-NVFP4-Basalt"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 13,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "lzc0525/K13-Qwen3.5-9B-Nemotron",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:04:45+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "base_model:Qwen/Qwen3.5-9B",
+          "base_model:finetune:Qwen/Qwen3.5-9B",
+          "k13",
+          "license:apache-2.0",
+          "nemotron",
+          "post-training",
+          "pytorch",
+          "region:us"
+        ],
+        "title": "lzc0525/K13-Qwen3.5-9B-Nemotron",
+        "url": "https://huggingface.co/lzc0525/K13-Qwen3.5-9B-Nemotron"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 12,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-ours-step005000",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:04:52+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "region:us"
+        ],
+        "title": "ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-ours-step005000",
+        "url": "https://huggingface.co/ShaoqiDong/molmoact2-realrobot-piper-sim2real-30shot-ours-step005000"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
+    },
+    {
+      "id": 11,
+      "run": 3,
+      "source": "hf-recent",
+      "raw_id": "daqiqa-fiqh/taskzone-src",
+      "kind": "new_observation",
+      "at": "2026-12-27T18:05:22+00:00",
+      "record": {
+        "event_time": "2026-12-27T18:05:11+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": null,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "region:us"
+        ],
+        "title": "daqiqa-fiqh/taskzone-src",
+        "url": "https://huggingface.co/daqiqa-fiqh/taskzone-src"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T18:05:22+00:00",
+      "last_seen": "2026-12-27T18:05:22+00:00"
     },
     {
       "id": 1,
