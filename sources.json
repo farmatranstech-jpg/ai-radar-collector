@@ -1,0 +1,12 @@
+[
+ {"id":"openrouter","kind":"catalog","url":"https://openrouter.ai/api/v1/models","min_count":100,"complete":true},
+ {"id":"vercel","kind":"catalog","url":"https://ai-gateway.vercel.sh/v1/models","min_count":100,"complete":true},
+ {"id":"hf-recent","kind":"hf","url":"https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100","min_count":20,"complete":false},
+ {"id":"hf-qwen","kind":"hf","url":"https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100","min_count":10,"complete":false},
+ {"id":"hf-deepseek","kind":"hf","url":"https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100","min_count":5,"complete":false},
+ {"id":"transformers","kind":"atom","url":"https://github.com/huggingface/transformers/releases.atom","min_count":1,"complete":false},
+ {"id":"vllm","kind":"atom","url":"https://github.com/vllm-project/vllm/releases.atom","min_count":1,"complete":false},
+ {"id":"llamacpp","kind":"atom","url":"https://github.com/ggml-org/llama.cpp/releases.atom","min_count":1,"complete":false},
+ {"id":"sglang","kind":"atom","url":"https://github.com/sgl-project/sglang/releases.atom","min_count":1,"complete":false},
+ {"id":"ollama","kind":"atom","url":"https://github.com/ollama/ollama/releases.atom","min_count":1,"complete":false}
+]
