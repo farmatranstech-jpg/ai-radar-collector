@@ -1,9 +1,8 @@
 name: AI Radar Collector
 on:
   workflow_dispatch:
-  # Enable only after measuring the manual pilot and confirming quota/visibility:
-  # schedule:
-  #   - cron: '17 * * * *'
+  schedule:
+    - cron: '17 * * * *'
 permissions:
   contents: write
 concurrency:
