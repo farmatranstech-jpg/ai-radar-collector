@@ -1,144 +1,348 @@
 {
   "run": {
-    "id": 1,
-    "started": "2026-12-27T12:13:26+00:00",
-    "finished": "2026-12-27T12:13:29+00:00"
+    "id": 2,
+    "started": "2026-12-27T12:14:15+00:00",
+    "finished": "2026-12-27T12:14:18+00:00"
   },
   "coverage": [
     {
-      "run": 1,
+      "run": 2,
       "source": "hf-deepseek",
       "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-27T12:13:29+00:00",
-      "http": 200,
-      "status": "ok_window_baseline",
+      "at": "2026-12-27T12:14:18+00:00",
+      "http": 304,
+      "status": "not_modified",
       "count": 100,
-      "sha256": "c96acb766b60faa47641a1e037672bdddae64c995b72089710c02db94d8b7a8b",
-      "elapsed_ms": 112,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a472-aQkddOqoTJp0kiHeqbx2K26p1uU\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTzZ3L3dFYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=499;t=102\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": null,
+      "elapsed_ms": 41,
+      "headers": "{\"ETag\":\"W/\\\"a472-aQkddOqoTJp0kiHeqbx2K26p1uU\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTzZ3L3dFYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=495;t=297\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "hf-qwen",
       "url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-27T12:13:29+00:00",
-      "http": 200,
-      "status": "ok_window_baseline",
+      "at": "2026-12-27T12:14:18+00:00",
+      "http": 304,
+      "status": "not_modified",
       "count": 100,
-      "sha256": "137ade3ebdfc2c741c83652bd64d36885135c9652231b52b2b170903e4139a94",
-      "elapsed_ms": 121,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"baaf-w1DsVvIQArKbSLcrcgpYXdcIZ9Y\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSU9qaHdJYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=497;t=102\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": null,
+      "elapsed_ms": 46,
+      "headers": "{\"ETag\":\"W/\\\"baaf-w1DsVvIQArKbSLcrcgpYXdcIZ9Y\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTlNicWdJYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=496;t=297\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "hf-recent",
       "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-27T12:13:29+00:00",
+      "at": "2026-12-27T12:14:18+00:00",
       "http": 200,
-      "status": "ok_window_baseline",
+      "status": "ok_window",
       "count": 100,
-      "sha256": "0457cf6b0ce8108464c20961651772b35574f497a2ff6993a8882e7b7d677850",
-      "elapsed_ms": 108,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"97cd-LgybYWyflmWGFhXIAOWMAYQOQMc\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzMGY1MDI4YjY4NDIwOWIyYmI3NDgzIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=498;t=102\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "cbf6c2c52934141532498c7b6c06aab8b7631af59f771d332e821ca7704858af",
+      "elapsed_ms": 40,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"9991-woCHM48zU0L+D5oZhE7Txk270aU\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzMGY1MDI4YjY4NDIwOWIyYmI3NDgzIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=494;t=297\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "llamacpp",
       "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
-      "at": "2026-12-27T12:13:29+00:00",
-      "http": 200,
-      "status": "ok_window_baseline",
+      "at": "2026-12-27T12:14:18+00:00",
+      "http": 304,
+      "status": "not_modified",
       "count": 10,
-      "sha256": "1291fb5af722fd6036007ece5298c59a3c88338541e637c895706e64359a6718",
-      "elapsed_ms": 765,
+      "sha256": null,
+      "elapsed_ms": 677,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"1291fb5af722fd6036007ece5298c59a\\\"\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "ollama",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "at": "2026-12-27T12:13:29+00:00",
-      "http": 200,
-      "status": "ok_window_baseline",
+      "at": "2026-12-27T12:14:18+00:00",
+      "http": 304,
+      "status": "not_modified",
       "count": 10,
-      "sha256": "1ab8d9b7e5d9a59f4dbd2a987c7854bb875365c7f858d9030db5890a4090af23",
-      "elapsed_ms": 495,
+      "sha256": null,
+      "elapsed_ms": 394,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"1ab8d9b7e5d9a59f4dbd2a987c7854bb\\\"\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "openrouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "at": "2026-12-27T12:13:29+00:00",
+      "at": "2026-12-27T12:14:18+00:00",
       "http": 200,
-      "status": "ok_full_baseline",
+      "status": "ok_full",
       "count": 496,
       "sha256": "c450abee125f729f640d577791f85b4d3d854c0b937fffb5e036e600fb39d3ba",
-      "elapsed_ms": 63,
+      "elapsed_ms": 38,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "sglang",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "at": "2026-12-27T12:13:29+00:00",
-      "http": 200,
-      "status": "ok_window_baseline",
+      "at": "2026-12-27T12:14:18+00:00",
+      "http": 304,
+      "status": "not_modified",
       "count": 10,
-      "sha256": "87fca00194ed61b30cda9b352deb9e9af3c6f028ea17cb6e0fbaa42e2db9c601",
-      "elapsed_ms": 2877,
+      "sha256": null,
+      "elapsed_ms": 2986,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"87fca00194ed61b30cda9b352deb9e9a\\\"\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "transformers",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "at": "2026-12-27T12:13:29+00:00",
+      "at": "2026-12-27T12:14:18+00:00",
       "http": 200,
-      "status": "ok_window_baseline",
+      "status": "ok_window",
       "count": 10,
-      "sha256": "f24ccc0280b9a7433298af7d7a61d6fa22d59cb20939b17b149d1f9a14600755",
-      "elapsed_ms": 1223,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"f24ccc0280b9a7433298af7d7a61d6fa\\\"\"}",
+      "sha256": "fc1832c074085abda8f8905825656906bf5a448b8320375de18e258f85602149",
+      "elapsed_ms": 980,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"fc1832c074085abda8f8905825656906\\\"\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "vercel",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "at": "2026-12-27T12:13:29+00:00",
+      "at": "2026-12-27T12:14:18+00:00",
       "http": 200,
-      "status": "ok_full_baseline",
+      "status": "ok_full",
       "count": 574,
       "sha256": "0621863228acc0bce18578c137262bde7049875a28a472a33fdf8539fe77eaec",
-      "elapsed_ms": 52,
+      "elapsed_ms": 47,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 1,
+      "run": 2,
       "source": "vllm",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
-      "at": "2026-12-27T12:13:29+00:00",
-      "http": 200,
-      "status": "ok_window_baseline",
+      "at": "2026-12-27T12:14:18+00:00",
+      "http": 304,
+      "status": "not_modified",
       "count": 10,
-      "sha256": "03e6931f582d193eb902c7501ebb6d7564a32619b687819e8243ec5ef5b0e9ac",
-      "elapsed_ms": 940,
+      "sha256": null,
+      "elapsed_ms": 816,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"03e6931f582d193eb902c7501ebb6d75\\\"\"}",
       "error": null
     }
   ],
   "window_hours": 48,
-  "total_events": 0,
+  "total_events": 6,
   "omitted_events": 0,
-  "candidate_events": [],
+  "candidate_events": [
+    {
+      "id": 6,
+      "run": 2,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.23.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T12:14:18+00:00",
+      "record": {
+        "content_hash": "52fd68befcbe3e4836e2d4ecc9956dbca7cd341b39b77dafe070705c039c27bc",
+        "event_time": "2026-11-13T14:10:57+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.23.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "52fd68befcbe3e4836e2d4ecc9956dbca7cd341b39b77dafe070705c039c27bc",
+          "before": "519bef74e82a62a4f77a4f999a88243e804d096e81821d7b71785e6ec9a4de79"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T12:14:18+00:00"
+    },
+    {
+      "id": 5,
+      "run": 2,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.24.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T12:14:18+00:00",
+      "record": {
+        "content_hash": "c2892b3e8a0480c274b4be7de9267f4061e1bbe47b1e894a2a364d91f4f6751a",
+        "event_time": "2026-11-21T12:43:39+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.24.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "c2892b3e8a0480c274b4be7de9267f4061e1bbe47b1e894a2a364d91f4f6751a",
+          "before": "d6b5c967707446246c297d08b3828822baf13a7dd34d480069af0ea3fee4c1e6"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T12:14:18+00:00"
+    },
+    {
+      "id": 4,
+      "run": 2,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.25.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T12:14:18+00:00",
+      "record": {
+        "content_hash": "d88086e2dca04b313ffed5eac832c7ff3aa463b72a11f85ef9192db7e7650ad2",
+        "event_time": "2026-12-01T18:05:19+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.25.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "d88086e2dca04b313ffed5eac832c7ff3aa463b72a11f85ef9192db7e7650ad2",
+          "before": "8c4be84a2e3a2f640cf5194f0751810845f4d7419d422ff6ba5894cc5880242d"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T12:14:18+00:00"
+    },
+    {
+      "id": 3,
+      "run": 2,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.26.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T12:14:18+00:00",
+      "record": {
+        "content_hash": "cb6ea2d9f3020551cb73204479d526a1489b84a6ac932a5cd4e39617babbdc5a",
+        "event_time": "2026-12-04T12:19:57+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.26.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "cb6ea2d9f3020551cb73204479d526a1489b84a6ac932a5cd4e39617babbdc5a",
+          "before": "52d0ae021e85457d69e1bbc8c746bf2bc57c7c57b27fb22102949055ae00fe77"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T12:14:18+00:00"
+    },
+    {
+      "id": 2,
+      "run": 2,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.27.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T12:14:18+00:00",
+      "record": {
+        "content_hash": "17e1e6598e5780f59488da5321c765b26acaef5ab6e2fbc5c66ea88c4c1c2d88",
+        "event_time": "2026-12-07T17:05:26+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.27.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "17e1e6598e5780f59488da5321c765b26acaef5ab6e2fbc5c66ea88c4c1c2d88",
+          "before": "c4639e1a54a6ea9ed03c7df1dab6fc22045bc81a93f50d31705def154fda516b"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T12:14:18+00:00"
+    },
+    {
+      "id": 1,
+      "run": 2,
+      "source": "hf-recent",
+      "raw_id": "ggufvault/Uni-Merge-Qwen3.5-2B-DomainMix-16in1-i1-GGUF",
+      "kind": "metadata_changed",
+      "at": "2026-12-27T12:14:18+00:00",
+      "record": {
+        "event_time": "2026-12-27T12:12:03+00:00",
+        "event_time_type": "repository_created",
+        "gated": null,
+        "milestone": "repository_seen",
+        "pipeline": "image-text-to-text",
+        "private": false,
+        "tags": [
+          "base_model:inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+          "base_model:quantized:inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+          "conversational",
+          "en",
+          "endpoints_compatible",
+          "gguf",
+          "image-text-to-text",
+          "imatrix",
+          "iq4_nl",
+          "license:apache-2.0",
+          "llama.cpp",
+          "mmproj",
+          "multilingual",
+          "multimodal",
+          "quantized",
+          "qwen3_5",
+          "region:us",
+          "transformers",
+          "uni-merge-qwen3.5-2b-domainmix-16in1",
+          "vision",
+          "zh"
+        ],
+        "title": "ggufvault/Uni-Merge-Qwen3.5-2B-DomainMix-16in1-i1-GGUF",
+        "url": "https://huggingface.co/ggufvault/Uni-Merge-Qwen3.5-2B-DomainMix-16in1-i1-GGUF"
+      },
+      "before": null,
+      "after": {
+        "pipeline": {
+          "after": "image-text-to-text",
+          "before": null
+        },
+        "tags": {
+          "after": [
+            "base_model:inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+            "base_model:quantized:inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+            "conversational",
+            "en",
+            "endpoints_compatible",
+            "gguf",
+            "image-text-to-text",
+            "imatrix",
+            "iq4_nl",
+            "license:apache-2.0",
+            "llama.cpp",
+            "mmproj",
+            "multilingual",
+            "multimodal",
+            "quantized",
+            "qwen3_5",
+            "region:us",
+            "transformers",
+            "uni-merge-qwen3.5-2b-domainmix-16in1",
+            "vision",
+            "zh"
+          ],
+          "before": [
+            "region:us"
+          ]
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-27T12:14:18+00:00"
+    }
+  ],
   "warning": "Signals only; not releases, GA, significance or verified removals. Coverage is limited; confirm primary sources. No LLM invoked."
 }
