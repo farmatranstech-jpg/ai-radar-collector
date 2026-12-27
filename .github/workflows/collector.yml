@@ -1,0 +1,30 @@
+name: AI Radar Collector
+on:
+  workflow_dispatch:
+  # Enable only after measuring the manual pilot and confirming quota/visibility:
+  # schedule:
+  #   - cron: '17 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: ai-radar-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - name: Check fixture tests
+        run: python3 -m unittest -v
+      - name: Collect metadata and write audit state
+        run: python3 collector.py collect
+      - name: Persist state and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/radar.sqlite state/report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh Collector observation state"
+            git push
+          fi
