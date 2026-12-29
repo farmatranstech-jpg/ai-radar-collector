@@ -1,145 +1,566 @@
 {
   "run": {
-    "id": 8,
-    "started": "2026-12-29T03:41:04+00:00",
-    "finished": "2026-12-29T03:41:08+00:00"
+    "id": 9,
+    "started": "2026-12-29T12:26:31+00:00",
+    "finished": "2026-12-29T12:26:34+00:00"
   },
   "coverage": [
     {
-      "run": 8,
+      "run": 9,
       "source": "hf-deepseek",
       "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "dfb3a2a5073b542c5bd4f50ed365884755ac268991a88de83d6f4fb7bab3b33f",
-      "elapsed_ms": 211,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a471-3PtCAUNaLY8fSLtUc/6qGGOxUoM\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDUE9FaUFJYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=497;t=268\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "3652f42860b0d922316c17da85cb1cbc35ab7eac414dcc7ce39a70e102b0a855",
+      "elapsed_ms": 173,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a470-wJw8ruXFc15Oqdui8piPYYgPUM8\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=498;t=29\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "hf-qwen",
       "url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "7e934b447db392f0cbdd37af2c0d9f52be843be8dbc6b87861d1949dca6d3f94",
-      "elapsed_ms": 205,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"baae-8xM1+LOhncst/TFiYSc2scx7Jwo\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTS9uakFJYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=498;t=268\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "7f21912c58b49dfe206e0811fe3a2cc55d3714288c79fb6d7e9d5f1684805db6",
+      "elapsed_ms": 206,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"bab0-w5q1XvcLJowpaOFTGaqNRmm8Fns\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=499;t=29\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "hf-recent",
       "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 200,
-      "status": "ok_window_gap",
+      "status": "ok_window",
       "count": 100,
-      "sha256": "c41bb8f820f893cdd1dd2cff26277a529ae16c1699f5e08267c4ebde20182b3a",
-      "elapsed_ms": 192,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a1cd-jJ5dA+cD2iFbQkWmYgY2jiSmEQc\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzMzIwNTdlMWJkNzVhYmY3NTU5N2UyIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=499;t=268\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "b2ba432b9757d4137ca1278e0f63f787e30c8a693fd013c928bc57218eae1955",
+      "elapsed_ms": 164,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"1437d-XrKK3UnrOZJEDSkmDbYv176wzK0\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzMzllMTU3YTZkYzA0NjAwMDFkMjM2In19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=497;t=29\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "llamacpp",
       "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 10,
-      "sha256": "40504f0af8ff9034ea901d0e97a87d7e6a17a1d02c348da067937e04a189e3ab",
-      "elapsed_ms": 726,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"40504f0af8ff9034ea901d0e97a87d7e\\\"\"}",
+      "sha256": "b4a821130da39af96f86c550b068720cf01cbfcd4c955c01813621dd857174b6",
+      "elapsed_ms": 875,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"b4a821130da39af96f86c550b068720c\\\"\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "ollama",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 407,
+      "elapsed_ms": 366,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"1ab8d9b7e5d9a59f4dbd2a987c7854bb\\\"\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "openrouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 200,
       "status": "ok_full",
       "count": 491,
-      "sha256": "7c386bd66c4a49140c9a00a7e61aa157c141c25aaf948ce37fb98bb7a7f851b5",
-      "elapsed_ms": 98,
+      "sha256": "56ef9320c29b52b17c998f3930c750a2f41ff960067ea164e3296fd160aca6b0",
+      "elapsed_ms": 77,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "sglang",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 3559,
+      "elapsed_ms": 3003,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"87fca00194ed61b30cda9b352deb9e9a\\\"\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "transformers",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 10,
-      "sha256": "f5ab2d63dba0bfe8b67416ae7b50d11dfeaa693377b02b63af56c8c2c794b72e",
-      "elapsed_ms": 1087,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"f5ab2d63dba0bfe8b67416ae7b50d11d\\\"\"}",
+      "sha256": "35a8b8acf0490a95772dff72dfc5d802ac4a650849173f1337d8874fb8d93fee",
+      "elapsed_ms": 1114,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"35a8b8acf0490a95772dff72dfc5d802\\\"\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "vercel",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 200,
       "status": "ok_full",
       "count": 574,
       "sha256": "3f7ddc722c696476f7bb26b692519c09ee8b7e35c54106fab6c833d6acb79747",
-      "elapsed_ms": 196,
+      "elapsed_ms": 185,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 8,
+      "run": 9,
       "source": "vllm",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
-      "at": "2026-12-29T03:41:08+00:00",
+      "at": "2026-12-29T12:26:34+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 630,
+      "elapsed_ms": 871,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"03e6931f582d193eb902c7501ebb6d75\\\"\"}",
       "error": null
     }
   ],
   "window_hours": 48,
-  "total_events": 709,
-  "omitted_events": 589,
+  "total_events": 820,
+  "omitted_events": 700,
   "candidate_events": [
+    {
+      "id": 826,
+      "run": 9,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13793",
+      "kind": "new_observation",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "67488cc5c914d2765bd741ea48b8daf5780360e37cc4057c27736f8778681624",
+        "event_time": "2026-12-29T07:33:43+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13793",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13793"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-29T12:26:34+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 825,
+      "run": 9,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13795",
+      "kind": "new_observation",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "71a3ac2b8436aff16246263bfbce92421e3d01e0e59449cdff2f5931c99b0211",
+        "event_time": "2026-12-29T10:23:16+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13795",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13795"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-29T12:26:34+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 824,
+      "run": 9,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13797",
+      "kind": "new_observation",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "0b5c928d12c51a72a7498af6c3cdd7a1401aec9fbb6b02e57b7eb3ec586ed353",
+        "event_time": "2026-12-29T11:06:37+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13797",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13797"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-29T12:26:34+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 823,
+      "run": 9,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13799",
+      "kind": "new_observation",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "5aeab0349fe119242ab44010c61641127295dc0a4dd38a9063aecf54aa04f27d",
+        "event_time": "2026-12-29T11:42:39+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13799",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13799"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-29T12:26:34+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 822,
+      "run": 9,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13800",
+      "kind": "new_observation",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "2056d40a85e3c2d49961c39a1ed1800d4f56915e91c8a45b30bbbc20ce1fb814",
+        "event_time": "2026-12-29T12:26:30+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13800",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13800"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-29T12:26:34+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 716,
+      "run": 9,
+      "source": "vercel",
+      "raw_id": "perplexity/pplx-decider-flash-v1.2",
+      "kind": "suspected_catalog_removal",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": 262144,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0.00000001",
+          "output": "0",
+          "web_search": "1"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Decider Flash V1.2 4B",
+        "type": "evaluation",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-10-16T00:00:00+00:00"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-28T20:48:39+00:00"
+    },
+    {
+      "id": 715,
+      "run": 9,
+      "source": "openrouter",
+      "raw_id": "google/gemma-4-31b-it",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "canonical_slug": "google/gemma-4-31b-it-20260402",
+        "context": 262144,
+        "event_time": "2026-04-02T16:48:06+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.000000139",
+          "input_cache_read": "0.000000042",
+          "prompt": "0.000000083"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Google: Gemma 4 31B",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.000000133",
+        "input_cache_read": "0.00000004",
+        "prompt": "0.00000008"
+      },
+      "after": {
+        "completion": "0.000000139",
+        "input_cache_read": "0.000000042",
+        "prompt": "0.000000083"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 714,
+      "run": 9,
+      "source": "openrouter",
+      "raw_id": "google/gemma-4-26b-a4b-it",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
+        "context": 262144,
+        "event_time": "2026-04-03T14:53:09+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.000000225",
+          "input_cache_read": "0.0000000375",
+          "prompt": "0.000000075"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Google: Gemma 4 26B A4B ",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875",
+        "prompt": "0.00000006375"
+      },
+      "after": {
+        "completion": "0.000000225",
+        "input_cache_read": "0.0000000375",
+        "prompt": "0.000000075"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 713,
+      "run": 9,
+      "source": "openrouter",
+      "raw_id": "~deepseek/deepseek-flash-latest",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "canonical_slug": "~deepseek/deepseek-flash-latest",
+        "context": 1048576,
+        "event_time": "2026-09-14T15:19:10+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": false,
+        "pricing": {
+          "completion": "0.00000006",
+          "input_cache_read": "0.0000000003",
+          "prompt": "0.000000015"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "DeepSeek: DeepSeek Flash Latest",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018",
+        "prompt": "0.00000002"
+      },
+      "after": {
+        "completion": "0.00000006",
+        "input_cache_read": "0.0000000003",
+        "prompt": "0.000000015"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 712,
+      "run": 9,
+      "source": "openrouter",
+      "raw_id": "thinkingmachines/inkling-2-small",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
+        "context": 1048576,
+        "event_time": "2026-11-09T22:04:07+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.0000015",
+          "prompt": "0.00000019"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Thinking Machines: Inkling 2 Small",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000005",
+        "input_cache_read": "0.00000003",
+        "prompt": "0.00000015"
+      },
+      "after": {
+        "completion": "0.0000015",
+        "prompt": "0.00000019"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 711,
+      "run": 9,
+      "source": "openrouter",
+      "raw_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
+        "context": 1048576,
+        "event_time": "2026-12-14T12:23:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.000000135",
+          "input_cache_read": "0.000000002",
+          "prompt": "0.000000038"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.000000135",
+        "input_cache_read": "0.000000001",
+        "prompt": "0.000000023"
+      },
+      "after": {
+        "completion": "0.000000135",
+        "input_cache_read": "0.000000002",
+        "prompt": "0.000000038"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 710,
+      "run": 9,
+      "source": "openrouter",
+      "raw_id": "deepseek/deepseek-v4.1-flash-1214",
+      "kind": "pricing_metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
+        "context": 1048576,
+        "event_time": "2026-12-14T12:23:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.00000006",
+          "input_cache_read": "0.0000000003",
+          "prompt": "0.000000015"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018",
+        "prompt": "0.00000002"
+      },
+      "after": {
+        "completion": "0.00000006",
+        "input_cache_read": "0.0000000003",
+        "prompt": "0.000000015"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
     {
       "id": 709,
       "run": 8,
@@ -198,7 +619,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 706,
@@ -218,7 +639,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 705,
@@ -238,7 +659,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 704,
@@ -258,7 +679,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 703,
@@ -278,7 +699,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 597,
@@ -312,7 +733,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 596,
@@ -349,7 +770,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 595,
@@ -628,7 +1049,7 @@
         "prompt": "0.0000001"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 589,
@@ -672,7 +1093,7 @@
         "prompt": "0.00000009"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 588,
@@ -719,7 +1140,7 @@
         "prompt": "0.00000008"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 587,
@@ -765,7 +1186,7 @@
         "prompt": "0.00000089"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 586,
@@ -817,7 +1238,7 @@
         "web_search": "0.0025"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 585,
@@ -913,7 +1334,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 584,
@@ -1194,7 +1615,7 @@
         "prompt": "0.00000007"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 467,
@@ -1240,7 +1661,7 @@
         "prompt": "0.0000002"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 466,
@@ -1288,7 +1709,7 @@
         "prompt": "0.00000006375"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 465,
@@ -1334,7 +1755,7 @@
         "prompt": "0.00000085866"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 464,
@@ -1430,7 +1851,7 @@
         "prompt": "0.000000075"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 463,
@@ -1478,7 +1899,7 @@
         "prompt": "0.0000003"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 461,
@@ -1681,7 +2102,7 @@
         "prompt": "0.0000002"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 347,
@@ -1729,7 +2150,7 @@
         "prompt": "0.000000069"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 346,
@@ -1777,7 +2198,7 @@
         "prompt": "0.000000075"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 345,
@@ -1823,7 +2244,7 @@
         "prompt": "0.0000004"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 344,
@@ -1870,7 +2291,7 @@
         "prompt": "0.00000004"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 343,
@@ -1978,7 +2399,7 @@
         "prompt": "0.000000049"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 234,
@@ -2024,7 +2445,7 @@
         "prompt": "0.00000005"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 233,
@@ -2072,7 +2493,7 @@
         "prompt": "0.00000006"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 232,
@@ -2168,7 +2589,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 125,
@@ -2296,7 +2717,7 @@
         "prompt": "0.00000002"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 124,
@@ -2343,7 +2764,7 @@
         "prompt": "0.000000098"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 123,
@@ -2389,7 +2810,7 @@
         "prompt": "0.0000005"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 122,
@@ -2436,7 +2857,7 @@
         "prompt": "0.000000023"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 121,
@@ -2564,7 +2985,7 @@
         "prompt": "0.00000002"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 119,
@@ -2853,7 +3274,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 9,
@@ -2949,7 +3370,7 @@
         "prompt": "0.000000075"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 8,
@@ -2996,7 +3417,7 @@
         "prompt": "0.000000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 7,
@@ -3205,7 +3626,132 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 821,
+      "run": 9,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.23.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "242fe073e735eb3043a908f11b1a66c82569cead71de7060e8362ed2ce58dec5",
+        "event_time": "2026-11-13T14:10:57+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.23.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "242fe073e735eb3043a908f11b1a66c82569cead71de7060e8362ed2ce58dec5",
+          "before": "5d13e5b9b9a272e70ef446394488138ade79783c462b9d5e76fa718651bbece5"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 820,
+      "run": 9,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.24.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "ecd27c245fd4631d6d09c2d06c7093a4184bd5277781eb022874b5b8939656c0",
+        "event_time": "2026-11-21T12:43:39+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.24.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "ecd27c245fd4631d6d09c2d06c7093a4184bd5277781eb022874b5b8939656c0",
+          "before": "01a45ee53d10c4072a923dc95b7829aa69949a39de44e6ab72ea1a19f7555fe4"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 819,
+      "run": 9,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.25.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "82ac5fdd8c54f75609ce5b1fdcc6928943f972bfde1dc8d93ec83efe73cd5153",
+        "event_time": "2026-12-01T18:05:19+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.25.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "82ac5fdd8c54f75609ce5b1fdcc6928943f972bfde1dc8d93ec83efe73cd5153",
+          "before": "1b7ae604e5833b875d28b6ed58a87b51d1984b15adf7aa304e1f4c2ce208d756"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 818,
+      "run": 9,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.26.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "d62fe0b41220ea50a9bbe261ba63356aba02da6f6b69fc9561d07a4b72e63492",
+        "event_time": "2026-12-04T12:19:57+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.26.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "d62fe0b41220ea50a9bbe261ba63356aba02da6f6b69fc9561d07a4b72e63492",
+          "before": "d41278f09eb8254786984166bcad5983327c3b28e579fe3f77c2885c78aa9640"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
+    },
+    {
+      "id": 817,
+      "run": 9,
+      "source": "transformers",
+      "raw_id": "tag:github.com,2008:Repository/155220641/v5.27.0",
+      "kind": "metadata_changed",
+      "at": "2026-12-29T12:26:34+00:00",
+      "record": {
+        "content_hash": "01211482f5383d6fbd50cf2354d5a3104fda0b3da1aa0be9448d29058e48b0cb",
+        "event_time": "2026-12-07T17:05:26+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "Release v5.27.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
+      },
+      "before": null,
+      "after": {
+        "content_hash": {
+          "after": "01211482f5383d6fbd50cf2354d5a3104fda0b3da1aa0be9448d29058e48b0cb",
+          "before": "e10c65f49e4028768b1a1490ed9bb3e202a3052a33a2fd55aa91e1af5d1aca41"
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 702,
@@ -3230,7 +3776,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 701,
@@ -3255,7 +3801,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 700,
@@ -3280,7 +3826,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 699,
@@ -3305,7 +3851,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 698,
@@ -3330,7 +3876,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 574,
@@ -3355,7 +3901,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 573,
@@ -3380,7 +3926,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 572,
@@ -3405,7 +3951,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 571,
@@ -3430,7 +3976,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 570,
@@ -3455,7 +4001,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 462,
@@ -3509,7 +4055,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 452,
@@ -3534,7 +4080,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 451,
@@ -3559,7 +4105,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 450,
@@ -3584,7 +4130,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 449,
@@ -3609,7 +4155,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 340,
@@ -3634,7 +4180,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 339,
@@ -3659,7 +4205,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 338,
@@ -3684,7 +4230,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 337,
@@ -3709,7 +4255,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 336,
@@ -3734,7 +4280,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 231,
@@ -3784,7 +4330,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 229,
@@ -3809,7 +4355,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 228,
@@ -3834,7 +4380,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 227,
@@ -3859,7 +4405,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 226,
@@ -3884,7 +4430,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 120,
@@ -3938,7 +4484,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 114,
@@ -3963,7 +4509,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 113,
@@ -3988,7 +4534,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 112,
@@ -4013,7 +4559,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     },
     {
       "id": 111,
@@ -4038,514 +4584,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 6,
-      "run": 2,
-      "source": "transformers",
-      "raw_id": "tag:github.com,2008:Repository/155220641/v5.23.0",
-      "kind": "metadata_changed",
-      "at": "2026-12-27T12:14:18+00:00",
-      "record": {
-        "content_hash": "52fd68befcbe3e4836e2d4ecc9956dbca7cd341b39b77dafe070705c039c27bc",
-        "event_time": "2026-11-13T14:10:57+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "Release v5.23.0",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
-      },
-      "before": null,
-      "after": {
-        "content_hash": {
-          "after": "52fd68befcbe3e4836e2d4ecc9956dbca7cd341b39b77dafe070705c039c27bc",
-          "before": "519bef74e82a62a4f77a4f999a88243e804d096e81821d7b71785e6ec9a4de79"
-        }
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 5,
-      "run": 2,
-      "source": "transformers",
-      "raw_id": "tag:github.com,2008:Repository/155220641/v5.24.0",
-      "kind": "metadata_changed",
-      "at": "2026-12-27T12:14:18+00:00",
-      "record": {
-        "content_hash": "c2892b3e8a0480c274b4be7de9267f4061e1bbe47b1e894a2a364d91f4f6751a",
-        "event_time": "2026-11-21T12:43:39+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "Release v5.24.0",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0"
-      },
-      "before": null,
-      "after": {
-        "content_hash": {
-          "after": "c2892b3e8a0480c274b4be7de9267f4061e1bbe47b1e894a2a364d91f4f6751a",
-          "before": "d6b5c967707446246c297d08b3828822baf13a7dd34d480069af0ea3fee4c1e6"
-        }
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 4,
-      "run": 2,
-      "source": "transformers",
-      "raw_id": "tag:github.com,2008:Repository/155220641/v5.25.0",
-      "kind": "metadata_changed",
-      "at": "2026-12-27T12:14:18+00:00",
-      "record": {
-        "content_hash": "d88086e2dca04b313ffed5eac832c7ff3aa463b72a11f85ef9192db7e7650ad2",
-        "event_time": "2026-12-01T18:05:19+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "Release v5.25.0",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
-      },
-      "before": null,
-      "after": {
-        "content_hash": {
-          "after": "d88086e2dca04b313ffed5eac832c7ff3aa463b72a11f85ef9192db7e7650ad2",
-          "before": "8c4be84a2e3a2f640cf5194f0751810845f4d7419d422ff6ba5894cc5880242d"
-        }
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 3,
-      "run": 2,
-      "source": "transformers",
-      "raw_id": "tag:github.com,2008:Repository/155220641/v5.26.0",
-      "kind": "metadata_changed",
-      "at": "2026-12-27T12:14:18+00:00",
-      "record": {
-        "content_hash": "cb6ea2d9f3020551cb73204479d526a1489b84a6ac932a5cd4e39617babbdc5a",
-        "event_time": "2026-12-04T12:19:57+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "Release v5.26.0",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
-      },
-      "before": null,
-      "after": {
-        "content_hash": {
-          "after": "cb6ea2d9f3020551cb73204479d526a1489b84a6ac932a5cd4e39617babbdc5a",
-          "before": "52d0ae021e85457d69e1bbc8c746bf2bc57c7c57b27fb22102949055ae00fe77"
-        }
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 2,
-      "run": 2,
-      "source": "transformers",
-      "raw_id": "tag:github.com,2008:Repository/155220641/v5.27.0",
-      "kind": "metadata_changed",
-      "at": "2026-12-27T12:14:18+00:00",
-      "record": {
-        "content_hash": "17e1e6598e5780f59488da5321c765b26acaef5ab6e2fbc5c66ea88c4c1c2d88",
-        "event_time": "2026-12-07T17:05:26+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "Release v5.27.0",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
-      },
-      "before": null,
-      "after": {
-        "content_hash": {
-          "after": "17e1e6598e5780f59488da5321c765b26acaef5ab6e2fbc5c66ea88c4c1c2d88",
-          "before": "c4639e1a54a6ea9ed03c7df1dab6fc22045bc81a93f50d31705def154fda516b"
-        }
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 697,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "hoangankaitou/vietnamese-gentle-model",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:52:07+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": null,
-        "private": false,
-        "tags": [
-          "region:us"
-        ],
-        "title": "hoangankaitou/vietnamese-gentle-model",
-        "url": "https://huggingface.co/hoangankaitou/vietnamese-gentle-model"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 696,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "HY-2012/redimnet2.AXERA",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:52:43+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": "audio-classification",
-        "private": false,
-        "tags": [
-          "arxiv:2603.11841",
-          "audio",
-          "audio-classification",
-          "ax650",
-          "axera",
-          "en",
-          "license:mit",
-          "npu",
-          "onnx",
-          "redimnet",
-          "region:us",
-          "speaker-embedding",
-          "speaker-recognition",
-          "speaker-verification",
-          "zh"
-        ],
-        "title": "HY-2012/redimnet2.AXERA",
-        "url": "https://huggingface.co/HY-2012/redimnet2.AXERA"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 695,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "RadhaNK/machine-failure-prediction-model",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:52:52+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": null,
-        "private": false,
-        "tags": [
-          "joblib",
-          "region:us"
-        ],
-        "title": "RadhaNK/machine-failure-prediction-model",
-        "url": "https://huggingface.co/RadhaNK/machine-failure-prediction-model"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 694,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "XingtaiHF/async-20261228-002000-iter17",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:53:05+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": null,
-        "private": false,
-        "tags": [
-          "region:us"
-        ],
-        "title": "XingtaiHF/async-20261228-002000-iter17",
-        "url": "https://huggingface.co/XingtaiHF/async-20261228-002000-iter17"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 693,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "benjaminnigjeh/proteopilot-l01-s6",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:53:12+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": "other",
-        "private": false,
-        "tags": [
-          "en",
-          "fragment-intensity",
-          "license:cc-by-4.0",
-          "mass-spectrometry",
-          "ms2",
-          "other",
-          "peptide",
-          "post-translational-modification",
-          "prosit",
-          "proteomics",
-          "proteopilot-l01-s6",
-          "pytorch",
-          "region:us",
-          "safetensors"
-        ],
-        "title": "benjaminnigjeh/proteopilot-l01-s6",
-        "url": "https://huggingface.co/benjaminnigjeh/proteopilot-l01-s6"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 692,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "xd20084/breeze-asr-25-ggml",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:53:30+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": "automatic-speech-recognition",
-        "private": false,
-        "tags": [
-          "arxiv:2506.11130",
-          "automatic-speech-recognition",
-          "base_model:MediaTek-Research/Breeze-ASR-25",
-          "base_model:quantized:MediaTek-Research/Breeze-ASR-25",
-          "code-switching",
-          "en",
-          "ggml",
-          "license:apache-2.0",
-          "region:us",
-          "taiwanese-mandarin",
-          "voiceink",
-          "whisper",
-          "whisper.cpp",
-          "zh"
-        ],
-        "title": "xd20084/breeze-asr-25-ggml",
-        "url": "https://huggingface.co/xd20084/breeze-asr-25-ggml"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 691,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "wckwan/WebShop-Olmo3-7B-bstale-ngu-nostd-s0-mb256-ch028-t1stage",
-      "kind": "metadata_changed",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:53:57+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": null,
-        "private": false,
-        "tags": [
-          "region:us",
-          "safetensors"
-        ],
-        "title": "wckwan/WebShop-Olmo3-7B-bstale-ngu-nostd-s0-mb256-ch028-t1stage",
-        "url": "https://huggingface.co/wckwan/WebShop-Olmo3-7B-bstale-ngu-nostd-s0-mb256-ch028-t1stage"
-      },
-      "before": null,
-      "after": {
-        "event_time": {
-          "after": "2026-12-29T02:53:57+00:00",
-          "before": "2026-12-28T09:41:00+00:00"
-        }
-      },
-      "first_seen": "2026-12-28T09:44:43+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 690,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "FryenX/batu-lumbang-gguf",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:56:39+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": null,
-        "private": false,
-        "tags": [
-          "conversational",
-          "en",
-          "endpoints_compatible",
-          "gguf",
-          "id",
-          "llama.cpp",
-          "qwen3.5",
-          "region:us",
-          "simagro"
-        ],
-        "title": "FryenX/batu-lumbang-gguf",
-        "url": "https://huggingface.co/FryenX/batu-lumbang-gguf"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 689,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "cyttic/exp44-crnn-mishneh-ft-selftrain-f0-seed44",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:57:00+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": null,
-        "private": false,
-        "tags": [
-          "license:mit",
-          "region:us",
-          "safetensors"
-        ],
-        "title": "cyttic/exp44-crnn-mishneh-ft-selftrain-f0-seed44",
-        "url": "https://huggingface.co/cyttic/exp44-crnn-mishneh-ft-selftrain-f0-seed44"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 688,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "Jonathan555888/Noct-Q-Uncensored-Qwen-Image-2.1",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:57:18+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": "text-to-image",
-        "private": false,
-        "tags": [
-          "base_model:Qwen/Qwen-Image-2.1",
-          "base_model:merge:Qwen/Qwen-Image-2.1",
-          "comfyui",
-          "diffusion-single-file",
-          "int8",
-          "license:other",
-          "not-for-all-audiences",
-          "nsfw",
-          "photorealistic",
-          "qwen-image",
-          "region:us",
-          "text-to-image",
-          "uncensored"
-        ],
-        "title": "Jonathan555888/Noct-Q-Uncensored-Qwen-Image-2.1",
-        "url": "https://huggingface.co/Jonathan555888/Noct-Q-Uncensored-Qwen-Image-2.1"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 687,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "OshiAgent/oshi-heart-v1",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:57:34+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": "text-generation",
-        "private": false,
-        "tags": [
-          "base_model:finetune:google/gemma-4-E4B-it",
-          "base_model:google/gemma-4-E4B-it",
-          "conversational",
-          "en",
-          "endpoints_compatible",
-          "gguf",
-          "ja",
-          "ko",
-          "license:apache-2.0",
-          "region:us",
-          "text-generation",
-          "tool-calling",
-          "zh"
-        ],
-        "title": "OshiAgent/oshi-heart-v1",
-        "url": "https://huggingface.co/OshiAgent/oshi-heart-v1"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
-    },
-    {
-      "id": 686,
-      "run": 8,
-      "source": "hf-recent",
-      "raw_id": "hyu-nlp-eva-team-53/20261227_confidence-pilot3-global_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_240to280",
-      "kind": "new_observation",
-      "at": "2026-12-29T03:41:08+00:00",
-      "record": {
-        "event_time": "2026-12-29T02:58:01+00:00",
-        "event_time_type": "repository_created",
-        "gated": null,
-        "milestone": "repository_seen",
-        "pipeline": null,
-        "private": false,
-        "tags": [
-          "region:us",
-          "safetensors"
-        ],
-        "title": "hyu-nlp-eva-team-53/20261227_confidence-pilot3-global_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_240to280",
-        "url": "https://huggingface.co/hyu-nlp-eva-team-53/20261227_confidence-pilot3-global_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_240to280"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T03:41:08+00:00",
-      "last_seen": "2026-12-29T03:41:08+00:00"
+      "last_seen": "2026-12-29T12:26:34+00:00"
     }
   ],
   "warning": "Signals only; not releases, GA, significance or verified removals. Coverage is limited; confirm primary sources. No LLM invoked."
