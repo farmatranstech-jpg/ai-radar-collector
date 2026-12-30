@@ -17,12 +17,12 @@ jobs:
       - name: Check fixture tests
         run: python3 -m unittest -v
       - name: Collect metadata and write audit state
-        run: python3 collector.py collect
+        run: python3 collector.py collect --compact-output state/compact.json
       - name: Persist state and report
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/radar.sqlite state/report.json
+          git add state/radar.sqlite state/report.json state/compact.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh Collector observation state"
             git push
