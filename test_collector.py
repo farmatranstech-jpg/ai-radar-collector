@@ -78,4 +78,38 @@ class CollectorTest(unittest.TestCase):
         body=b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>one</id><updated>2026-12-01T00:00:00Z</updated><title>Release</title><link rel="alternate" href="https://example.invalid/release"/><content>notes</content></entry></feed>'
         self.cycle(body=body)
         r=json.loads(self.db.execute("SELECT record FROM entries").fetchone()[0]);self.assertEqual(r["event_time_type"],"entry_updated_not_release_date")
+    def test_toolradar_baseline_repeat_and_date_semantics(self):
+        self.cfg.update(kind="toolradar",complete=False)
+        def item(id,kind="price"):
+            return {"id":id,"kind":kind,"tool":{"name":"Example","slug":"example","url":"https://example.invalid/tool"},
+                    "source_url":"https://vendor.invalid/pricing","observed_at":"2026-12-29T10:00:00Z" if kind=="price" else None,
+                    "published_at":"2026-12-29T09:00:00Z","effective_at":None,"pricing_event":{"type":"corrected"} if kind=="price" else None,
+                    "summary":"DO NOT STORE this prose"}
+        def feed(items):return json.dumps({"items":items}).encode()
+        self.cycle(body=feed([item("a")]))
+        self.cycle(body=feed([item("a"),item("b","update")]))
+        self.cycle(body=feed([item("a"),item("b","update")]))
+        self.assertEqual(len(self.events()),1)
+        records={r["raw_id"]:json.loads(r["record"]) for r in self.db.execute("SELECT * FROM entries")}
+        self.assertEqual(records["a"]["event_time_type"],"toolradar_observed_not_effective")
+        self.assertIsNone(records["a"]["effective_time"])
+        self.assertEqual(records["b"]["event_time_type"],"toolradar_post_published_not_release_date")
+        self.assertNotIn("summary",records["a"])
+    def test_compact_retains_gap_and_publisher_under_churn(self):
+        def run(cfg,items):
+            return c.process(self.db,[cfg],lambda *_:{"http":200,"body":json.dumps({"data":items} if cfg["kind"]=="catalog" else items).encode(),"headers":{}})
+        def cfg(id,kind,complete):return {"id":id,"kind":kind,"url":"https://example.invalid/"+id,"min_count":1,"complete":complete}
+        h=cfg("hf-recent","hf",False);cat=cfg("openrouter","catalog",True);pub=cfg("hf-qwen","hf",False)
+        run(h,[{"id":"before"}]);run(cat,[{"id":str(i),"pricing":{"prompt":"1"}} for i in range(50)]);run(pub,[{"id":"old"}])
+        run(pub,[{"id":"old"},{"id":"publisher/new"}])
+        run(cat,[{"id":str(i),"pricing":{"prompt":"2"}} for i in range(50)])
+        run(h,[{"id":str(i)} for i in range(300)])
+        # Coverage for the latest run is explicit; simulate all sources within one run for the gap.
+        r=c.compact_report(self.db); self.assertEqual(r["total_events"],351)
+        self.assertEqual(sum(x["total"] for x in r["counts_by_source_kind"]),351)
+        self.assertEqual(sum(x["omitted"] for x in r["counts_by_source_kind"]),r["omitted_events"])
+        self.assertEqual(sum(x["shown"] for x in r["counts_by_source_kind"]),r["shown_events"])
+        self.assertTrue(any(e["raw_id"]=="publisher/new" for e in r["candidate_events"]))
+        self.assertTrue(any(x["status"]=="ok_window_gap" for x in r["coverage"]))
+        self.assertLess(r["lanes"]["global_repository"]["shown"],6)
 if __name__=="__main__":unittest.main()
