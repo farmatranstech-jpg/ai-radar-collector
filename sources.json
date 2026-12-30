@@ -8,5 +8,6 @@
  {"id":"vllm","kind":"atom","url":"https://github.com/vllm-project/vllm/releases.atom","min_count":1,"complete":false},
  {"id":"llamacpp","kind":"atom","url":"https://github.com/ggml-org/llama.cpp/releases.atom","min_count":1,"complete":false},
  {"id":"sglang","kind":"atom","url":"https://github.com/sgl-project/sglang/releases.atom","min_count":1,"complete":false},
- {"id":"ollama","kind":"atom","url":"https://github.com/ollama/ollama/releases.atom","min_count":1,"complete":false}
+ {"id":"ollama","kind":"atom","url":"https://github.com/ollama/ollama/releases.atom","min_count":1,"complete":false},
+ {"id":"toolradar-ai","kind":"toolradar","url":"https://toolradar.com/updates.json?category=ai-automation","min_count":1,"complete":false}
 ]
