@@ -1,55 +1,55 @@
 {
   "run": {
-    "id": 12,
-    "started": "2026-12-30T07:43:28+00:00",
-    "finished": "2026-12-30T07:43:31+00:00"
+    "id": 13,
+    "started": "2026-12-30T09:16:51+00:00",
+    "finished": "2026-12-30T09:16:54+00:00"
   },
   "window_hours": 48,
   "coverage": [
     {
       "source": "hf-deepseek",
       "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "60fe74a63940bc50477443b31b1727623ab4c6cf1011be1be20487b3619f41f8",
+      "sha256": "05bfbf3d5b523b5f5e3ca334b9df17e65d1d6ca1ef9d46d727b6fdbdd94b6fa5",
       "error": null
     },
     {
       "source": "hf-qwen",
       "url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "e8fb518a0757fd3c58139957e54909cf94333c81345355b3d1cdd5fa9fe0dcb7",
+      "sha256": "e4f98730c2d5ece2049d2c8b25fb2f29fca93e03e203422ac276f6bcefdf8169",
       "error": null
     },
     {
       "source": "hf-recent",
       "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 200,
       "status": "ok_window_gap",
       "count": 100,
-      "sha256": "ddf0bab8827c6660f42425daf0dccb1f104cb41cefc8050cc0d6ac4a76dc1e71",
+      "sha256": "c20e8217dfb0515e264ab57ab356bcee7dcc915e0b888b112945b238135f2d16",
       "error": null
     },
     {
       "source": "llamacpp",
       "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
-      "at": "2026-12-30T07:43:31+00:00",
-      "http": 304,
-      "status": "not_modified",
+      "at": "2026-12-30T09:16:54+00:00",
+      "http": 200,
+      "status": "ok_window",
       "count": 10,
-      "sha256": null,
+      "sha256": "5c281b8c322050466d56768bf463271cc55090ee43dec28ff73ccba49bdb8dee",
       "error": null
     },
     {
       "source": "ollama",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
@@ -59,17 +59,17 @@
     {
       "source": "openrouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 200,
       "status": "ok_full",
       "count": 491,
-      "sha256": "dde07bb5cb468ce334b2b824f5b6c74e81c16b354a3523b38f9172c091051200",
+      "sha256": "b6af2508dac608b5c63593d4514ae8113bf859ec95f5c330de2fff647bfcd89b",
       "error": null
     },
     {
       "source": "sglang",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
@@ -79,9 +79,9 @@
     {
       "source": "toolradar-ai",
       "url": "https://toolradar.com/updates.json?category=ai-automation",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 200,
-      "status": "ok_window_baseline",
+      "status": "ok_window",
       "count": 50,
       "sha256": "e1115fad5cebe0ac57c49e2c5a148e22fb0b2a921d9c8b6f327efa1594046b59",
       "error": null
@@ -89,17 +89,17 @@
     {
       "source": "transformers",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 10,
-      "sha256": "52c491a12465520c285d00f49731a70579a9730f4756e320657acf74f69744c4",
+      "sha256": "28368a6e779266b45bd7cb39e2427e701de2ee29111df074b338e60cd5d6ec3b",
       "error": null
     },
     {
       "source": "vercel",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 200,
       "status": "ok_full",
       "count": 574,
@@ -109,7 +109,7 @@
     {
       "source": "vllm",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
@@ -117,23 +117,23 @@
       "error": null
     }
   ],
-  "total_events": 833,
+  "total_events": 942,
   "shown_events": 22,
-  "omitted_events": 811,
+  "omitted_events": 920,
   "counts_by_source_kind": [
     {
       "source": "hf-recent",
       "kind": "metadata_changed",
-      "total": 8,
+      "total": 9,
       "shown": 2,
-      "omitted": 6
+      "omitted": 7
     },
     {
       "source": "hf-recent",
       "kind": "new_observation",
-      "total": 692,
+      "total": 791,
       "shown": 1,
-      "omitted": 691
+      "omitted": 790
     },
     {
       "source": "llamacpp",
@@ -145,9 +145,9 @@
     {
       "source": "llamacpp",
       "kind": "new_observation",
-      "total": 39,
+      "total": 41,
       "shown": 3,
-      "omitted": 36
+      "omitted": 38
     },
     {
       "source": "ollama",
@@ -159,9 +159,9 @@
     {
       "source": "openrouter",
       "kind": "pricing_metadata_changed",
-      "total": 42,
+      "total": 44,
       "shown": 2,
-      "omitted": 40
+      "omitted": 42
     },
     {
       "source": "openrouter",
@@ -173,9 +173,9 @@
     {
       "source": "transformers",
       "kind": "metadata_changed",
-      "total": 35,
+      "total": 40,
       "shown": 3,
-      "omitted": 32
+      "omitted": 37
     },
     {
       "source": "vercel",
@@ -201,24 +201,24 @@
   ],
   "lanes": {
     "catalog_or_publisher_observation": {
-      "total": 43,
+      "total": 45,
       "shown": 7,
-      "omitted": 36
+      "omitted": 38
     },
     "price_listing_change": {
-      "total": 52,
+      "total": 54,
       "shown": 6,
-      "omitted": 46
+      "omitted": 48
     },
     "metadata_change": {
-      "total": 38,
+      "total": 43,
       "shown": 6,
-      "omitted": 32
+      "omitted": 37
     },
     "global_repository": {
-      "total": 700,
+      "total": 800,
       "shown": 3,
-      "omitted": 697
+      "omitted": 797
     },
     "product_price": {
       "total": 0,
@@ -228,16 +228,16 @@
   },
   "candidate_events": [
     {
-      "id": 1064,
+      "id": 1285,
       "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13807",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13812",
       "kind": "new_observation",
-      "at": "2026-12-30T01:51:37+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "lane": "catalog_or_publisher_observation",
-      "title": "b13807",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
+      "title": "b13812",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13812",
       "milestone": "repository_release_entry",
-      "event_time": "2026-12-29T22:04:40+00:00",
+      "event_time": "2026-12-30T09:11:39+00:00",
       "event_time_type": "entry_updated_not_release_date"
     },
     {
@@ -268,16 +268,16 @@
       "vendor_release_time": "2026-11-11T00:00:00+00:00"
     },
     {
-      "id": 1063,
+      "id": 1284,
       "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13808",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13813",
       "kind": "new_observation",
-      "at": "2026-12-30T01:51:37+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "lane": "catalog_or_publisher_observation",
-      "title": "b13808",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
+      "title": "b13813",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13813",
       "milestone": "repository_release_entry",
-      "event_time": "2026-12-29T22:40:18+00:00",
+      "event_time": "2026-12-30T09:09:36+00:00",
       "event_time_type": "entry_updated_not_release_date"
     },
     {
@@ -308,24 +308,24 @@
       "vendor_release_time": "2026-11-11T00:00:00+00:00"
     },
     {
-      "id": 1062,
+      "id": 1064,
       "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13809",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13807",
       "kind": "new_observation",
       "at": "2026-12-30T01:51:37+00:00",
       "lane": "catalog_or_publisher_observation",
-      "title": "b13809",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809",
+      "title": "b13807",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
       "milestone": "repository_release_entry",
-      "event_time": "2026-12-29T23:53:48+00:00",
+      "event_time": "2026-12-29T22:04:40+00:00",
       "event_time_type": "entry_updated_not_release_date"
     },
     {
-      "id": 1071,
+      "id": 1178,
       "source": "openrouter",
       "raw_id": "google/gemma-4-31b-it",
       "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "lane": "price_listing_change",
       "title": "Google: Gemma 4 31B",
       "url": "https://openrouter.ai/api/v1/models",
@@ -377,16 +377,16 @@
       "vendor_release_time": "2026-10-16T00:00:00+00:00"
     },
     {
-      "id": 1070,
+      "id": 1177,
       "source": "openrouter",
-      "raw_id": "google/gemma-4-26b-a4b-it",
+      "raw_id": "amazon/ergo-1.0:batch",
       "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "lane": "price_listing_change",
-      "title": "Google: Gemma 4 26B A4B ",
+      "title": "Amazon Ergo (batch)",
       "url": "https://openrouter.ai/api/v1/models",
       "milestone": "catalog_listing_seen",
-      "event_time": "2026-04-03T14:53:09+00:00",
+      "event_time": "2026-12-01T17:50:13+00:00",
       "event_time_type": "catalog_created",
       "vendor_release_time": null
     },
@@ -418,11 +418,11 @@
       "event_time_type": "entry_updated_not_release_date"
     },
     {
-      "id": 1176,
+      "id": 1283,
       "source": "transformers",
       "raw_id": "tag:github.com,2008:Repository/155220641/v5.23.0",
       "kind": "metadata_changed",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "lane": "metadata_change",
       "title": "Release v5.23.0",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0",
@@ -444,11 +444,11 @@
       "event_time_type": "entry_updated_not_release_date"
     },
     {
-      "id": 1175,
+      "id": 1282,
       "source": "transformers",
       "raw_id": "tag:github.com,2008:Repository/155220641/v5.24.0",
       "kind": "metadata_changed",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "lane": "metadata_change",
       "title": "Release v5.24.0",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
@@ -470,17 +470,43 @@
       "event_time_type": "entry_updated_not_release_date"
     },
     {
-      "id": 1174,
+      "id": 1281,
       "source": "transformers",
       "raw_id": "tag:github.com,2008:Repository/155220641/v5.25.0",
       "kind": "metadata_changed",
-      "at": "2026-12-30T07:43:31+00:00",
+      "at": "2026-12-30T09:16:54+00:00",
       "lane": "metadata_change",
       "title": "Release v5.25.0",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
       "milestone": "repository_release_entry",
       "event_time": "2026-12-01T18:05:19+00:00",
       "event_time_type": "entry_updated_not_release_date"
+    },
+    {
+      "id": 1273,
+      "source": "hf-recent",
+      "raw_id": "wckwan/Alfworld-Olmo3-7B-PPO-s0-mb1024-ch028-t1stage",
+      "kind": "metadata_changed",
+      "at": "2026-12-30T09:16:54+00:00",
+      "lane": "global_repository",
+      "title": "wckwan/Alfworld-Olmo3-7B-PPO-s0-mb1024-ch028-t1stage",
+      "url": "https://huggingface.co/wckwan/Alfworld-Olmo3-7B-PPO-s0-mb1024-ch028-t1stage",
+      "milestone": "repository_seen",
+      "event_time": "2026-12-30T08:55:19+00:00",
+      "event_time_type": "repository_created"
+    },
+    {
+      "id": 1278,
+      "source": "hf-recent",
+      "raw_id": "adhithyan15/neural-vm-099",
+      "kind": "new_observation",
+      "at": "2026-12-30T09:16:54+00:00",
+      "lane": "global_repository",
+      "title": "adhithyan15/neural-vm-099",
+      "url": "https://huggingface.co/adhithyan15/neural-vm-099",
+      "milestone": "repository_seen",
+      "event_time": "2026-12-30T08:54:06+00:00",
+      "event_time_type": "repository_created"
     },
     {
       "id": 1107,
@@ -493,32 +519,6 @@
       "url": "https://huggingface.co/wckwan/Alfworld-Qwen3-8B-SEED-s1000-mb1024-ch028-t1stage",
       "milestone": "repository_seen",
       "event_time": "2026-12-30T07:27:26+00:00",
-      "event_time_type": "repository_created"
-    },
-    {
-      "id": 1171,
-      "source": "hf-recent",
-      "raw_id": "hugkim/Qwen3-0.6B-JSON-SFT",
-      "kind": "new_observation",
-      "at": "2026-12-30T07:43:31+00:00",
-      "lane": "global_repository",
-      "title": "hugkim/Qwen3-0.6B-JSON-SFT",
-      "url": "https://huggingface.co/hugkim/Qwen3-0.6B-JSON-SFT",
-      "milestone": "repository_seen",
-      "event_time": "2026-12-30T06:59:02+00:00",
-      "event_time_type": "repository_created"
-    },
-    {
-      "id": 990,
-      "source": "hf-recent",
-      "raw_id": "ToolathlonBot/MyAwesomeModel-TestRepo",
-      "kind": "metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "lane": "global_repository",
-      "title": "ToolathlonBot/MyAwesomeModel-TestRepo",
-      "url": "https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo",
-      "milestone": "repository_seen",
-      "event_time": "2026-12-30T01:32:22+00:00",
       "event_time_type": "repository_created"
     }
   ],
