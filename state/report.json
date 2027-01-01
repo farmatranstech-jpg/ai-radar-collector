@@ -1,158 +1,1421 @@
 {
   "run": {
-    "id": 18,
-    "started": "2026-12-31T19:50:58+00:00",
-    "finished": "2026-12-31T19:51:03+00:00"
+    "id": 19,
+    "started": "2027-01-01T01:22:45+00:00",
+    "finished": "2027-01-01T01:22:48+00:00"
   },
   "coverage": [
     {
-      "run": 18,
+      "run": 19,
       "source": "hf-deepseek",
       "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-31T19:51:03+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "339b94eaa2f1d175548253019753bfb160342c587504e790b9bc41d567438974",
-      "elapsed_ms": 128,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a46d-yBN3o1JDsORCvUGqYdPreij3AZg\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDS0QydVFJYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=497;t=294\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "6619b833a170e69e26f6b511f1fc5fc7ac7d29090bccbb8e6b545f76595d5b89",
+      "elapsed_ms": 100,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a46d-BTELp5V37FADS6XDinLhS/jiYo0\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTCtvcWdJYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=499;t=147\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "hf-qwen",
       "url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-31T19:51:03+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "ad6a09190fc629162a3c1d485729054661f40ef441f50b6c1db659f41a3f5e2e",
-      "elapsed_ms": 122,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"bab0-2N41SpXyuZ4FwSHVsB48/t9n6jE\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTXk3K0FFYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=499;t=294\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "bc4780df71964f1fe0b11980128e98e825ff6f5aad6906889f80143c1060b5af",
+      "elapsed_ms": 110,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"bab0-fLz9KH1r9MmmPxuGEI5XG/1ists\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSWJWdndJYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=497;t=147\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "hf-recent",
       "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100",
-      "at": "2026-12-31T19:51:03+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "b2b629a1b45f0869a9e5a306a44b4a3297236c3d27b76244fbe89ba00653074c",
-      "elapsed_ms": 111,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"980d-y56GT3GDQfPlCaFxjAiIV40ktqg\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzNmE3ZTJlNGU1OGQzNDk0MTM5MDdiIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=498;t=294\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "d5d6289590d3bf9d65102a597279c7a2b97630c2ebbfe04e130aeaf90eee0854",
+      "elapsed_ms": 89,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"93c0-tfee5YzcfRiht4FFkMegboQY73o\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzNmYzN2QyMTYyMDJiNTYwNmI1MjRjIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=498;t=147\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "llamacpp",
       "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
-      "at": "2026-12-31T19:51:03+00:00",
-      "http": 200,
-      "status": "ok_window_gap",
+      "at": "2027-01-01T01:22:48+00:00",
+      "http": 304,
+      "status": "not_modified",
       "count": 10,
-      "sha256": "921debcddabf20454245fd023bb5765ee446e13fffb56724fa5234f21311d9ab",
-      "elapsed_ms": 1213,
+      "sha256": null,
+      "elapsed_ms": 1102,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"921debcddabf20454245fd023bb5765e\\\"\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "ollama",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "at": "2026-12-31T19:51:03+00:00",
-      "http": 304,
-      "status": "not_modified",
+      "at": "2027-01-01T01:22:48+00:00",
+      "http": 200,
+      "status": "ok_window",
       "count": 10,
-      "sha256": null,
-      "elapsed_ms": 453,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"993c90eca34fdc1cd1e36f9887b6ad90\\\"\"}",
+      "sha256": "5af2653479c3c0b5b70c23aac38a58406fe35a34ed3cfbe75477ec86c03f26eb",
+      "elapsed_ms": 415,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"5af2653479c3c0b5b70c23aac38a5840\\\"\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "openrouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "at": "2026-12-31T19:51:02+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 200,
       "status": "ok_full",
       "count": 489,
-      "sha256": "d8af8b2563fc66841e8d66abc231e3e06026a4cbcb84e2551291db06b6a8b304",
-      "elapsed_ms": 139,
+      "sha256": "32b4d01f829e095b812aed873fdbe6ac5d6b0a9cba89f28c2e1e79dc65b28dc4",
+      "elapsed_ms": 109,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "sglang",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "at": "2026-12-31T19:51:03+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 3274,
+      "elapsed_ms": 3042,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"87fca00194ed61b30cda9b352deb9e9a\\\"\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "toolradar-ai",
       "url": "https://toolradar.com/updates.json?category=ai-automation",
-      "at": "2026-12-31T19:51:03+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 50,
-      "sha256": "3469e150c7ea1a8fbd385188228c3f65baa0406e1edec313712ac01fe4f3f702",
-      "elapsed_ms": 3786,
-      "headers": "{\"Content-Type\":\"application/json\",\"last-modified\":\"Thu, 31 Dec 2026 19:51:02 GMT\"}",
+      "sha256": "ce5711006abec2375d9268b9af5a0c5c95d74b77939663d7603609b1acabf882",
+      "elapsed_ms": 2453,
+      "headers": "{\"Content-Type\":\"application/json\",\"last-modified\":\"Fri, 01 Jan 2027 01:22:48 GMT\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "transformers",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "at": "2026-12-31T19:51:03+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 10,
-      "sha256": "56b4551481a4a3ac2dc95460aaeef545d3200380faef07bf137fb0c214e6f1f8",
-      "elapsed_ms": 1340,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"56b4551481a4a3ac2dc95460aaeef545\\\"\"}",
+      "sha256": "d516f832b47bc52ab4c6331b27f7335b3d6c57ba36d0d1b411137c0710f4d51d",
+      "elapsed_ms": 1138,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"d516f832b47bc52ab4c6331b27f7335b\\\"\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "vercel",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "at": "2026-12-31T19:51:02+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 200,
       "status": "ok_full",
-      "count": 572,
-      "sha256": "81f0f86f4b747a4e07be75a453b2e7be79df21d522cde4416b21b6f2e0e17910",
-      "elapsed_ms": 434,
+      "count": 571,
+      "sha256": "ad30a9581a8606d909506d354546fc58bd7265e8fec9a3e364bdd3131a5b2474",
+      "elapsed_ms": 259,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 18,
+      "run": 19,
       "source": "vllm",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
-      "at": "2026-12-31T19:51:03+00:00",
+      "at": "2027-01-01T01:22:48+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 799,
+      "elapsed_ms": 825,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"03e6931f582d193eb902c7501ebb6d75\\\"\"}",
       "error": null
     }
   ],
   "window_hours": 48,
-  "total_events": 1073,
-  "omitted_events": 953,
+  "total_events": 1084,
+  "omitted_events": 964,
   "candidate_events": [
+    {
+      "id": 2029,
+      "run": 19,
+      "source": "toolradar-ai",
+      "raw_id": "cmyapzjhb018wu8402p3y498b",
+      "kind": "new_observation",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2026-12-31T20:30:01.936000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/hailuo-ai",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2026-12-31T20:30:01.936000+00:00",
+        "title": "Hailuo AI",
+        "tool_slug": "hailuo-ai",
+        "update_kind": "price",
+        "url": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T01:22:48+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 2028,
+      "run": 19,
+      "source": "toolradar-ai",
+      "raw_id": "cmyaqt7lp01s7u840qi8zfg8z",
+      "kind": "new_observation",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2026-12-31T20:30:01.936000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/trustyou",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2026-12-31T20:30:01.936000+00:00",
+        "title": "TrustYou",
+        "tool_slug": "trustyou",
+        "update_kind": "price",
+        "url": "https://www.trustyou.com/pricing"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T01:22:48+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 2027,
+      "run": 19,
+      "source": "toolradar-ai",
+      "raw_id": "cmyar8f2g022nu840efsz5nns",
+      "kind": "new_observation",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2026-12-31T20:30:01.936000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/datasaur",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2026-12-31T20:30:01.936000+00:00",
+        "title": "Datasaur",
+        "tool_slug": "datasaur",
+        "update_kind": "price",
+        "url": "https://datasaur.ai/pricing"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T01:22:48+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 2026,
+      "run": 19,
+      "source": "toolradar-ai",
+      "raw_id": "cmyare2sg02a7u840s5htl5iy",
+      "kind": "new_observation",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2026-12-31T20:30:01.936000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/ambition",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2026-12-31T20:30:01.936000+00:00",
+        "title": "Ambition",
+        "tool_slug": "ambition",
+        "update_kind": "price",
+        "url": "https://ambition.com/pricing"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T01:22:48+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 2025,
+      "run": 19,
+      "source": "toolradar-ai",
+      "raw_id": "cmyarg7jf02d8u840mwg04bju",
+      "kind": "new_observation",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2026-12-31T20:30:01.936000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/monaco",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2026-12-31T20:30:01.936000+00:00",
+        "title": "Monaco",
+        "tool_slug": "monaco",
+        "update_kind": "price",
+        "url": "https://monaco.com/pricing"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T01:22:48+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 2024,
+      "run": 19,
+      "source": "ollama",
+      "raw_id": "tag:github.com,2008:Repository/658928958/v0.41.0-rc2",
+      "kind": "new_observation",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "content_hash": "528457ca59229e38eb263d9e6fd3d6d598f8c85cdeaf89981be3efc89bdc268c",
+        "event_time": "2026-12-31T23:15:50+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T01:22:48+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1918,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "typesafe-ai/jev-1.16.0",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": 32000,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0.000000042",
+          "output": "0",
+          "regional": {
+            "us": {
+              "input": "0.0000000462"
+            }
+          }
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Jev 1.16.0",
+        "type": "evaluation",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-12-16T00:00:00+00:00"
+      },
+      "before": {
+        "input": "0.000000021",
+        "output": "0",
+        "regional": {
+          "us": {
+            "input": "0.0000000231"
+          }
+        }
+      },
+      "after": {
+        "input": "0.000000042",
+        "output": "0",
+        "regional": {
+          "us": {
+            "input": "0.0000000462"
+          }
+        }
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1917,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "langchain/raven-1",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": 5000000,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0.0000000018",
+          "output": "0",
+          "request": "0.0005625"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "raven-1",
+        "type": "evaluation",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-12-16T00:00:00+00:00"
+      },
+      "before": {
+        "input": "0",
+        "output": "0",
+        "request": "0"
+      },
+      "after": {
+        "input": "0.0000000018",
+        "output": "0",
+        "request": "0.0005625"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1916,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "google/gemini-3.8-flash-tts",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": null,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "audio_output_token_cost": "0.000018",
+          "input": "0.000001",
+          "output": "0.000018"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Gemini 3.8 Flash TTS",
+        "type": "speech",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-09-23T00:00:00+00:00"
+      },
+      "before": {
+        "audio_output_token_cost": "0.000009",
+        "input": "0.0000005",
+        "output": "0.000009"
+      },
+      "after": {
+        "audio_output_token_cost": "0.000018",
+        "input": "0.000001",
+        "output": "0.000018"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1915,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "google/gemini-3.8-flash-lite-tts",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": null,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "audio_output_token_cost": "0.000012",
+          "input": "0.000001",
+          "output": "0.000012"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Gemini 3.8 Flash-Lite TTS",
+        "type": "speech",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-09-23T00:00:00+00:00"
+      },
+      "before": {
+        "audio_output_token_cost": "0.000006",
+        "input": "0.0000005",
+        "output": "0.000006"
+      },
+      "after": {
+        "audio_output_token_cost": "0.000012",
+        "input": "0.000001",
+        "output": "0.000012"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1914,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "google/gemini-3.8-flash",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": 1000000,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0.0000015",
+          "input_cache_read": "0.00000015",
+          "maps_search": "14",
+          "output": "0.0000075",
+          "regional": {
+            "eu": {
+              "input": "0.00000165",
+              "input_cache_read": "0.000000165",
+              "output": "0.00000825"
+            },
+            "us": {
+              "input": "0.00000165",
+              "input_cache_read": "0.000000165",
+              "output": "0.00000825"
+            }
+          },
+          "service_tiers": {
+            "flex": {
+              "input": "0.00000075",
+              "input_cache_read": "0.000000075",
+              "output": "0.00000375"
+            },
+            "priority": {
+              "input": "0.0000027",
+              "input_cache_read": "0.00000027",
+              "output": "0.0000135"
+            }
+          },
+          "web_search": "14"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Gemini 3.8 Flash",
+        "type": "language",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-09-02T00:00:00+00:00"
+      },
+      "before": {
+        "input": "0.00000075",
+        "input_cache_read": "0.000000075",
+        "maps_search": "14",
+        "output": "0.00000375",
+        "regional": {
+          "eu": {
+            "input": "0.000000825",
+            "input_cache_read": "0.0000000825",
+            "output": "0.000004125"
+          },
+          "us": {
+            "input": "0.000000825",
+            "input_cache_read": "0.0000000825",
+            "output": "0.000004125"
+          }
+        },
+        "service_tiers": {
+          "flex": {
+            "input": "0.000000375",
+            "input_cache_read": "0.0000000375",
+            "output": "0.000001875"
+          },
+          "priority": {
+            "input": "0.00000135",
+            "input_cache_read": "0.000000135",
+            "output": "0.00000675"
+          }
+        },
+        "web_search": "14"
+      },
+      "after": {
+        "input": "0.0000015",
+        "input_cache_read": "0.00000015",
+        "maps_search": "14",
+        "output": "0.0000075",
+        "regional": {
+          "eu": {
+            "input": "0.00000165",
+            "input_cache_read": "0.000000165",
+            "output": "0.00000825"
+          },
+          "us": {
+            "input": "0.00000165",
+            "input_cache_read": "0.000000165",
+            "output": "0.00000825"
+          }
+        },
+        "service_tiers": {
+          "flex": {
+            "input": "0.00000075",
+            "input_cache_read": "0.000000075",
+            "output": "0.00000375"
+          },
+          "priority": {
+            "input": "0.0000027",
+            "input_cache_read": "0.00000027",
+            "output": "0.0000135"
+          }
+        },
+        "web_search": "14"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1913,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "google/gemini-3.7-flash",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": 1000000,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0.0000015",
+          "input_cache_read": "0.00000015",
+          "maps_search": "14",
+          "output": "0.0000075",
+          "regional": {
+            "eu": {
+              "input": "0.00000165",
+              "input_cache_read": "0.000000165",
+              "output": "0.00000825"
+            },
+            "us": {
+              "input": "0.00000165",
+              "input_cache_read": "0.000000165",
+              "output": "0.00000825"
+            }
+          },
+          "service_tiers": {
+            "flex": {
+              "input": "0.00000075",
+              "input_cache_read": "0.000000075",
+              "output": "0.00000375"
+            },
+            "priority": {
+              "input": "0.0000027",
+              "input_cache_read": "0.00000027",
+              "output": "0.0000135"
+            }
+          },
+          "web_search": "14"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Gemini 3.7 Flash",
+        "type": "language",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-08-13T00:00:00+00:00"
+      },
+      "before": {
+        "input": "0.00000075",
+        "input_cache_read": "0.000000075",
+        "maps_search": "14",
+        "output": "0.00000375",
+        "regional": {
+          "eu": {
+            "input": "0.000000825",
+            "input_cache_read": "0.0000000825",
+            "output": "0.000004125"
+          },
+          "us": {
+            "input": "0.000000825",
+            "input_cache_read": "0.0000000825",
+            "output": "0.000004125"
+          }
+        },
+        "service_tiers": {
+          "flex": {
+            "input": "0.000000375",
+            "input_cache_read": "0.0000000375",
+            "output": "0.000001875"
+          },
+          "priority": {
+            "input": "0.00000135",
+            "input_cache_read": "0.000000135",
+            "output": "0.00000675"
+          }
+        },
+        "web_search": "14"
+      },
+      "after": {
+        "input": "0.0000015",
+        "input_cache_read": "0.00000015",
+        "maps_search": "14",
+        "output": "0.0000075",
+        "regional": {
+          "eu": {
+            "input": "0.00000165",
+            "input_cache_read": "0.000000165",
+            "output": "0.00000825"
+          },
+          "us": {
+            "input": "0.00000165",
+            "input_cache_read": "0.000000165",
+            "output": "0.00000825"
+          }
+        },
+        "service_tiers": {
+          "flex": {
+            "input": "0.00000075",
+            "input_cache_read": "0.000000075",
+            "output": "0.00000375"
+          },
+          "priority": {
+            "input": "0.0000027",
+            "input_cache_read": "0.00000027",
+            "output": "0.0000135"
+          }
+        },
+        "web_search": "14"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1912,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "google/gemini-3.6-flash-batch",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": 1000000,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0.00000075",
+          "input_cache_read": "0.000000075",
+          "output": "0.00000375"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Gemini 3.6 Flash (Batch)",
+        "type": "language",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-07-21T00:00:00+00:00"
+      },
+      "before": {
+        "input": "0.000000375",
+        "input_cache_read": "0.0000000375",
+        "output": "0.000001875"
+      },
+      "after": {
+        "input": "0.00000075",
+        "input_cache_read": "0.000000075",
+        "output": "0.00000375"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1911,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "google/gemini-3.6-flash",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": 1000000,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0.0000015",
+          "input_cache_read": "0.00000015",
+          "maps_search": "14",
+          "output": "0.0000075",
+          "service_tiers": {
+            "flex": {
+              "input": "0.00000075",
+              "input_cache_read": "0.000000075",
+              "output": "0.00000375"
+            },
+            "priority": {
+              "input": "0.0000027",
+              "input_cache_read": "0.00000027",
+              "output": "0.0000135"
+            }
+          },
+          "web_search": "14"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Gemini 3.6 Flash",
+        "type": "language",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-07-21T00:00:00+00:00"
+      },
+      "before": {
+        "input": "0.00000075",
+        "input_cache_read": "0.000000075",
+        "maps_search": "14",
+        "output": "0.00000375",
+        "service_tiers": {
+          "flex": {
+            "input": "0.000000375",
+            "input_cache_read": "0.00000004",
+            "output": "0.000001875"
+          },
+          "priority": {
+            "input": "0.00000135",
+            "input_cache_read": "0.000000135",
+            "output": "0.00000675"
+          }
+        },
+        "web_search": "14"
+      },
+      "after": {
+        "input": "0.0000015",
+        "input_cache_read": "0.00000015",
+        "maps_search": "14",
+        "output": "0.0000075",
+        "service_tiers": {
+          "flex": {
+            "input": "0.00000075",
+            "input_cache_read": "0.000000075",
+            "output": "0.00000375"
+          },
+          "priority": {
+            "input": "0.0000027",
+            "input_cache_read": "0.00000027",
+            "output": "0.0000135"
+          }
+        },
+        "web_search": "14"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1910,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "fish-audio/transcribe-2-pro",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": null,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0",
+          "transcription_duration_cost_per_second": "0.0000444444"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Transcribe 2 Pro",
+        "type": "transcription",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-12-02T00:00:00+00:00"
+      },
+      "before": {
+        "input": "0",
+        "transcription_duration_cost_per_second": "0"
+      },
+      "after": {
+        "input": "0",
+        "transcription_duration_cost_per_second": "0.0000444444"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1909,
+      "run": 19,
+      "source": "vercel",
+      "raw_id": "fish-audio/s3-pro",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": null,
+        "context": null,
+        "event_time": "2025-08-21T22:28:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "open_weight_claim": null,
+        "pricing": {
+          "input": "0.000015",
+          "speech_input_character_cost": "0.000015"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "S3 Pro",
+        "type": "speech",
+        "url": "https://ai-gateway.vercel.sh/v1/models",
+        "vendor_release_time": "2026-12-02T00:00:00+00:00"
+      },
+      "before": {
+        "input": "0",
+        "speech_input_character_cost": "0"
+      },
+      "after": {
+        "input": "0.000015",
+        "speech_input_character_cost": "0.000015"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1908,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "mistralai/codestral-2508:batch",
+      "kind": "suspected_catalog_removal",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "mistralai/codestral-2508",
+        "context": 256000,
+        "event_time": "2025-08-01T20:20:30+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "file"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": false,
+        "pricing": {
+          "completion": "0.00000045",
+          "input_cache_read": "0.000000015",
+          "prompt": "0.00000015"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Mistral: Codestral 2508 (batch)",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-31T12:15:01+00:00"
+    },
+    {
+      "id": 1907,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "mistralai/codestral-2508",
+      "kind": "suspected_catalog_removal",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "mistralai/codestral-2508",
+        "context": 256000,
+        "event_time": "2025-08-01T20:20:30+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "file"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": false,
+        "pricing": {
+          "completion": "0.0000009",
+          "input_cache_read": "0.00000003",
+          "prompt": "0.0000003"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Mistral: Codestral 2508",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-31T12:15:01+00:00"
+    },
+    {
+      "id": 1906,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "microsoft/phi-4",
+      "kind": "suspected_catalog_removal",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "microsoft/phi-4",
+        "context": 16384,
+        "event_time": "2025-01-10T06:17:52+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.00000014",
+          "prompt": "0.00000007"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Microsoft: Phi 4",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2026-12-31T12:15:01+00:00"
+    },
+    {
+      "id": 1905,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "meta-llama/llama-3.1-8b-instruct",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "meta-llama/llama-3.1-8b-instruct",
+        "context": 131072,
+        "event_time": "2024-07-23T00:00:00+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.00000008",
+          "input_cache_read": "0.000000025",
+          "prompt": "0.00000005"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Meta: Llama 3.1 8B Instruct",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.00000004",
+        "prompt": "0.00000002"
+      },
+      "after": {
+        "completion": "0.00000008",
+        "input_cache_read": "0.000000025",
+        "prompt": "0.00000005"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1904,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "google/gemma-3-4b-it",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "google/gemma-3-4b-it",
+        "context": 131072,
+        "event_time": "2025-03-13T22:38:30+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.00000005",
+          "input_cache_read": "0.00000002",
+          "prompt": "0.00000004"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Google: Gemma 3 4B",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000001",
+        "prompt": "0.00000005"
+      },
+      "after": {
+        "completion": "0.00000005",
+        "input_cache_read": "0.00000002",
+        "prompt": "0.00000004"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1903,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "qwen/qwen3.5-27b",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "qwen/qwen3.5-27b-20260224",
+        "context": 262144,
+        "event_time": "2026-02-25T21:10:10+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.00000156",
+          "prompt": "0.000000195"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Qwen: Qwen3.5-27B",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000026",
+        "prompt": "0.00000026"
+      },
+      "after": {
+        "completion": "0.00000156",
+        "prompt": "0.000000195"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1902,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "google/gemma-4-26b-a4b-it",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
+        "context": 262144,
+        "event_time": "2026-04-03T14:53:09+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.000000120553",
+          "input_cache_read": "0.000000009225",
+          "prompt": "0.000000032878"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Google: Gemma 4 26B A4B ",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.000000221",
+        "input_cache_read": "0.00000002275",
+        "prompt": "0.0000000455"
+      },
+      "after": {
+        "completion": "0.000000120553",
+        "input_cache_read": "0.000000009225",
+        "prompt": "0.000000032878"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1901,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "qwen/qwen3.6-27b",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "qwen/qwen3.6-27b-20260422",
+        "context": 262144,
+        "event_time": "2026-04-27T01:57:44+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.0000032",
+          "prompt": "0.00000032"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Qwen: Qwen3.6 27B",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000032",
+        "input_cache_read": "0.0000001",
+        "prompt": "0.00000045"
+      },
+      "after": {
+        "completion": "0.0000032",
+        "prompt": "0.00000032"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
+    {
+      "id": 1900,
+      "run": 19,
+      "source": "openrouter",
+      "raw_id": "minimax/minimax-m3.1-flash",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T01:22:48+00:00",
+      "record": {
+        "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
+        "context": 1048576,
+        "event_time": "2026-10-19T03:12:49+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.0000006",
+          "input_cache_read": "0.000000015",
+          "overrides": [
+            {
+              "completion": "0.0000003",
+              "input_cache_read": "0.0000000075",
+              "prompt": "0.000000075",
+              "utc_end": 100,
+              "utc_start": 1500
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000015",
+              "prompt": "0.00000015",
+              "utc_end": 1500,
+              "utc_start": 100
+            }
+          ],
+          "prompt": "0.00000015"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "MiniMax: MiniMax M3.1 Flash",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
+        "overrides": [
+          {
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000075",
+            "prompt": "0.000000075",
+            "utc_end": 100,
+            "utc_start": 1500
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000015",
+            "prompt": "0.00000015",
+            "utc_end": 1500,
+            "utc_start": 100
+          }
+        ],
+        "prompt": "0.000000075"
+      },
+      "after": {
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
+        "overrides": [
+          {
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000075",
+            "prompt": "0.000000075",
+            "utc_end": 100,
+            "utc_start": 1500
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000015",
+            "prompt": "0.00000015",
+            "utc_end": 1500,
+            "utc_start": 100
+          }
+        ],
+        "prompt": "0.00000015"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T01:22:48+00:00"
+    },
     {
       "id": 1899,
       "run": 18,
@@ -176,7 +1439,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1898,
@@ -201,7 +1464,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1897,
@@ -226,7 +1489,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1896,
@@ -251,7 +1514,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1895,
@@ -276,7 +1539,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1894,
@@ -296,7 +1559,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1893,
@@ -316,7 +1579,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1892,
@@ -336,7 +1599,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1891,
@@ -356,7 +1619,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1890,
@@ -376,7 +1639,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1889,
@@ -396,7 +1659,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1888,
@@ -416,7 +1679,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1887,
@@ -436,7 +1699,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1886,
@@ -456,7 +1719,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1885,
@@ -476,7 +1739,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1779,
@@ -521,7 +1784,7 @@
         "prompt": "0.00000005"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1778,
@@ -569,7 +1832,7 @@
         "prompt": "0.000000079"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1776,
@@ -617,7 +1880,7 @@
         "prompt": "0.0000014"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1775,
@@ -713,7 +1976,7 @@
         "prompt": "0.000000075"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1774,
@@ -759,7 +2022,7 @@
         "prompt": "0.00000044"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1773,
@@ -799,7 +2062,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:02+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1772,
@@ -824,7 +2087,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T12:15:01+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1769,
@@ -1086,7 +2349,7 @@
         "output": "0.000002501"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1654,
@@ -1129,7 +2392,7 @@
         "output": "0"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1653,
@@ -1337,7 +2600,7 @@
         ]
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1652,
@@ -1385,7 +2648,7 @@
         "prompt": "0.000000059"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1651,
@@ -1433,7 +2696,7 @@
         "prompt": "0.0000000455"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1650,
@@ -1723,7 +2986,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1649,
@@ -1769,7 +3032,7 @@
         "prompt": "0.00000026"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1648,
@@ -1815,7 +3078,7 @@
         "prompt": "0.000000468"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1647,
@@ -1861,7 +3124,7 @@
         "prompt": "0.00000002"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1646,
@@ -2151,7 +3414,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1645,
@@ -2176,7 +3439,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T03:41:21+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1644,
@@ -2201,7 +3464,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T03:41:21+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1643,
@@ -2226,7 +3489,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T03:41:21+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1642,
@@ -2251,7 +3514,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T03:41:21+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1640,
@@ -2377,7 +3640,7 @@
         "prompt": "0.00000004"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1530,
@@ -2422,7 +3685,7 @@
         "prompt": "0.000000024"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1529,
@@ -2467,7 +3730,7 @@
         "prompt": "0.0000000296"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1528,
@@ -2515,7 +3778,7 @@
         "prompt": "0.000000107"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1527,
@@ -2563,7 +3826,7 @@
         "prompt": "0.000000032878"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1526,
@@ -2609,7 +3872,7 @@
         "prompt": "0.0000013"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1525,
@@ -2657,7 +3920,7 @@
         "prompt": "0.00000012"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1524,
@@ -2704,7 +3967,7 @@
         "prompt": "0.00000005"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1523,
@@ -2994,7 +4257,7 @@
         "prompt": "0.0000003"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1522,
@@ -3090,7 +4353,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1521,
@@ -3380,7 +4643,7 @@
         "prompt": "0.0000003"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1520,
@@ -3405,7 +4668,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1519,
@@ -3430,7 +4693,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1517,
@@ -3596,7 +4859,7 @@
         "prompt": "0.00000089908"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1405,
@@ -3642,7 +4905,7 @@
         "prompt": "0.000000458"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1404,
@@ -3667,7 +4930,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-30T17:03:41+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1403,
@@ -3692,7 +4955,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-30T17:03:41+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1401,
@@ -3837,7 +5100,7 @@
         "prompt": "0.0000001"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1290,
@@ -3885,7 +5148,7 @@
         "prompt": "0.000000087"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1289,
@@ -3933,7 +5196,7 @@
         "prompt": "0.0000000455"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1288,
@@ -4223,7 +5486,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1287,
@@ -4319,7 +5582,7 @@
         "prompt": "0.000000075"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1286,
@@ -4609,7 +5872,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1285,
@@ -4697,7 +5960,7 @@
         "prompt": "0.000000064"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1177,
@@ -4743,7 +6006,7 @@
         "prompt": "0.000000496"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1071,
@@ -4791,7 +6054,7 @@
         "prompt": "0.000000055"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1070,
@@ -4839,7 +6102,7 @@
         "prompt": "0.000000075"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1069,
@@ -4885,7 +6148,7 @@
         "prompt": "0.0000009"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1068,
@@ -4932,7 +6195,7 @@
         "prompt": "0.00000005"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1067,
@@ -4952,7 +6215,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-30T01:51:37+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1066,
@@ -4972,7 +6235,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-30T01:51:37+00:00",
-      "last_seen": "2026-12-31T19:51:03+00:00"
+      "last_seen": "2027-01-01T01:22:48+00:00"
     },
     {
       "id": 1064,
@@ -5013,1469 +6276,6 @@
       "after": null,
       "first_seen": "2026-12-30T01:51:37+00:00",
       "last_seen": "2026-12-30T17:03:41+00:00"
-    },
-    {
-      "id": 1062,
-      "run": 11,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13809",
-      "kind": "new_observation",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "content_hash": "c058d0d89073fef7370ac17d66ec2a882113eb7fd6273c3b0f1c44a7857560f8",
-        "event_time": "2026-12-29T23:53:48+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13809",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T01:51:37+00:00",
-      "last_seen": "2026-12-30T17:03:41+00:00"
-    },
-    {
-      "id": 1061,
-      "run": 11,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13810",
-      "kind": "new_observation",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "content_hash": "14953efcf9295355d6fa7d87161c4b2820682371b10054008f659b9938e64a95",
-        "event_time": "2026-12-29T23:56:31+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13810",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T01:51:37+00:00",
-      "last_seen": "2026-12-30T17:03:41+00:00"
-    },
-    {
-      "id": 955,
-      "run": 11,
-      "source": "vercel",
-      "raw_id": "moonshotai/kimi-k3.2-flash",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": null,
-        "context": 1048576,
-        "event_time": "2025-08-21T22:28:00+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight_claim": null,
-        "pricing": {
-          "input": "0.0000003",
-          "input_cache_read": "0.000000006",
-          "output": "0.0000012"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Kimi K3.2 Flash",
-        "type": "language",
-        "url": "https://ai-gateway.vercel.sh/v1/models",
-        "vendor_release_time": "2026-12-25T00:00:00+00:00"
-      },
-      "before": {
-        "input": "0.0000003",
-        "input_cache_read": "0.000000006",
-        "input_cache_write": "0.0000003",
-        "output": "0.0000012"
-      },
-      "after": {
-        "input": "0.0000003",
-        "input_cache_read": "0.000000006",
-        "output": "0.0000012"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 954,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "google/gemma-4-31b-it",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "google/gemma-4-31b-it-20260402",
-        "context": 262144,
-        "event_time": "2026-04-02T16:48:06+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "image",
-            "text",
-            "video"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.000000139",
-          "input_cache_read": "0.000000042",
-          "prompt": "0.000000083"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Google: Gemma 4 31B",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.000000173",
-        "input_cache_read": "0.000000052",
-        "prompt": "0.000000103"
-      },
-      "after": {
-        "completion": "0.000000139",
-        "input_cache_read": "0.000000042",
-        "prompt": "0.000000083"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 953,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "deepseek/deepseek-v4-pro",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
-        "context": 1048576,
-        "event_time": "2026-04-24T03:17:59+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000015069",
-          "input_cache_read": "0.0000002",
-          "prompt": "0.00000089"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "DeepSeek: DeepSeek V4 Pro 0423",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002",
-        "prompt": "0.00000087894"
-      },
-      "after": {
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002",
-        "prompt": "0.00000089"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 952,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "z-ai/glm-5.2",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "z-ai/glm-5.2-20260616",
-        "context": 1048576,
-        "event_time": "2026-06-16T17:45:30+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000052",
-          "input_cache_read": "0.000000055",
-          "prompt": "0.000000065"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Z.ai: GLM 5.2",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.00000242",
-        "input_cache_read": "0.00000014",
-        "prompt": "0.00000062"
-      },
-      "after": {
-        "completion": "0.0000052",
-        "input_cache_read": "0.000000055",
-        "prompt": "0.000000065"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 951,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "z-ai/glm-5.3",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "z-ai/glm-5.3-20260816",
-        "context": 1048576,
-        "event_time": "2026-08-18T20:57:35+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.000001554",
-          "input_cache_read": "0.0000000765",
-          "prompt": "0.0000000774"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Z.ai: GLM 5.3",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.000002",
-        "input_cache_read": "0",
-        "prompt": "0.00000045"
-      },
-      "after": {
-        "completion": "0.000001554",
-        "input_cache_read": "0.0000000765",
-        "prompt": "0.0000000774"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 950,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "~deepseek/deepseek-flash-latest",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "~deepseek/deepseek-flash-latest",
-        "context": 1048576,
-        "event_time": "2026-09-14T15:19:10+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": false,
-        "pricing": {
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006",
-          "overrides": [
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "saturday",
-                "sunday"
-              ]
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 100,
-              "utc_start": 0
-            },
-            {
-              "completion": "0.0000012",
-              "input_cache_read": "0.000000006",
-              "prompt": "0.0000003",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 400,
-              "utc_start": 100
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 600,
-              "utc_start": 400
-            },
-            {
-              "completion": "0.0000012",
-              "input_cache_read": "0.000000006",
-              "prompt": "0.0000003",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 1000,
-              "utc_start": 600
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 0,
-              "utc_start": 1000
-            }
-          ],
-          "prompt": "0.0000003"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "DeepSeek: DeepSeek Flash Latest",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.00000006",
-        "input_cache_read": "0.0000000003",
-        "prompt": "0.000000015"
-      },
-      "after": {
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006",
-        "overrides": [
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ]
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 100,
-            "utc_start": 0
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 400,
-            "utc_start": 100
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 600,
-            "utc_start": 400
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 1000,
-            "utc_start": 600
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 0,
-            "utc_start": 1000
-          }
-        ],
-        "prompt": "0.0000003"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 949,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "minimax/minimax-m3.1-flash",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
-        "context": 1048576,
-        "event_time": "2026-10-19T03:12:49+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000015",
-          "overrides": [
-            {
-              "completion": "0.0000003",
-              "input_cache_read": "0.0000000075",
-              "prompt": "0.000000075",
-              "utc_end": 100,
-              "utc_start": 1500
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000015",
-              "prompt": "0.00000015",
-              "utc_end": 1500,
-              "utc_start": 100
-            }
-          ],
-          "prompt": "0.00000015"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "MiniMax: MiniMax M3.1 Flash",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
-        "overrides": [
-          {
-            "completion": "0.0000003",
-            "input_cache_read": "0.0000000075",
-            "prompt": "0.000000075",
-            "utc_end": 100,
-            "utc_start": 1500
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000015",
-            "prompt": "0.00000015",
-            "utc_end": 1500,
-            "utc_start": 100
-          }
-        ],
-        "prompt": "0.000000075"
-      },
-      "after": {
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
-        "overrides": [
-          {
-            "completion": "0.0000003",
-            "input_cache_read": "0.0000000075",
-            "prompt": "0.000000075",
-            "utc_end": 100,
-            "utc_start": 1500
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000015",
-            "prompt": "0.00000015",
-            "utc_end": 1500,
-            "utc_start": 100
-          }
-        ],
-        "prompt": "0.00000015"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 948,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "tencent/hy4-flash",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "tencent/hy4-flash-20261116",
-        "context": 1048576,
-        "event_time": "2026-11-16T14:18:26+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000002",
-          "input_cache_read": "0.000000003",
-          "prompt": "0.00000005"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Tencent: Hy4 flash",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000001405",
-        "input_cache_read": "0.0000000015",
-        "prompt": "0.000000035"
-      },
-      "after": {
-        "completion": "0.0000002",
-        "input_cache_read": "0.000000003",
-        "prompt": "0.00000005"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 947,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "amazon/ergo-1.0:batch",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "amazon/ergo-1.0-20261201",
-        "context": 1048576,
-        "event_time": "2026-12-01T17:50:13+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.000001366",
-          "input_cache_read": "0.000000015",
-          "prompt": "0.000000467"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Amazon Ergo (batch)",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.000001467",
-        "input_cache_read": "0.000000015",
-        "prompt": "0.000000489"
-      },
-      "after": {
-        "completion": "0.000001366",
-        "input_cache_read": "0.000000015",
-        "prompt": "0.000000467"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 946,
-      "run": 11,
-      "source": "openrouter",
-      "raw_id": "deepseek/deepseek-v4.1-flash-1214",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T01:51:37+00:00",
-      "record": {
-        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
-        "context": 1048576,
-        "event_time": "2026-12-14T12:23:00+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006",
-          "overrides": [
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "saturday",
-                "sunday"
-              ]
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 100,
-              "utc_start": 0
-            },
-            {
-              "completion": "0.0000012",
-              "input_cache_read": "0.000000006",
-              "prompt": "0.0000003",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 400,
-              "utc_start": 100
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 600,
-              "utc_start": 400
-            },
-            {
-              "completion": "0.0000012",
-              "input_cache_read": "0.000000006",
-              "prompt": "0.0000003",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 1000,
-              "utc_start": 600
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 0,
-              "utc_start": 1000
-            }
-          ],
-          "prompt": "0.0000003"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.00000006",
-        "input_cache_read": "0.0000000003",
-        "prompt": "0.000000015"
-      },
-      "after": {
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006",
-        "overrides": [
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ]
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 100,
-            "utc_start": 0
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 400,
-            "utc_start": 100
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 600,
-            "utc_start": 400
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 1000,
-            "utc_start": 600
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 0,
-            "utc_start": 1000
-          }
-        ],
-        "prompt": "0.0000003"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 944,
-      "run": 10,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13801",
-      "kind": "new_observation",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "content_hash": "28d4453791dc29b6beb2dbb6fb63abf253b5f3b219f8fa5dbcbade21f7dffd29",
-        "event_time": "2026-12-29T13:43:46+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13801",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T20:46:10+00:00",
-      "last_seen": "2026-12-30T07:43:31+00:00"
-    },
-    {
-      "id": 943,
-      "run": 10,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13802",
-      "kind": "new_observation",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "content_hash": "a96e0e890dd40811e01b30faefa4339c11f29121f15819231292200dfedd9df4",
-        "event_time": "2026-12-29T15:59:24+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13802",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13802"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T20:46:10+00:00",
-      "last_seen": "2026-12-30T09:16:54+00:00"
-    },
-    {
-      "id": 942,
-      "run": 10,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13804",
-      "kind": "new_observation",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "content_hash": "bcdf7b9aa9f9dc9fef2473f6a727b66a5a62241265bb2c7413efb24153f079e3",
-        "event_time": "2026-12-29T16:38:57+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13804",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T20:46:10+00:00",
-      "last_seen": "2026-12-30T09:16:54+00:00"
-    },
-    {
-      "id": 941,
-      "run": 10,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13805",
-      "kind": "new_observation",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "content_hash": "5c22feccd70219a6b367678568e90f5fd7a105b68feca1f11c6a9a3d1c5e15ca",
-        "event_time": "2026-12-29T17:00:04+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13805",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T20:46:10+00:00",
-      "last_seen": "2026-12-30T09:16:54+00:00"
-    },
-    {
-      "id": 940,
-      "run": 10,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13806",
-      "kind": "new_observation",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "content_hash": "41fcc9c6b466c29933d77f762e0fc510e29d29694d1efa469e6fe79e17a6c201",
-        "event_time": "2026-12-29T17:49:15+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13806",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-29T20:46:10+00:00",
-      "last_seen": "2026-12-30T09:16:54+00:00"
-    },
-    {
-      "id": 834,
-      "run": 10,
-      "source": "vercel",
-      "raw_id": "zai/glm-5.4",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "canonical_slug": null,
-        "context": 1048576,
-        "event_time": "2025-08-21T22:28:00+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight_claim": null,
-        "pricing": {
-          "input": "0.0000014",
-          "input_cache_read": "0.00000018",
-          "output": "0.0000044",
-          "regional": {
-            "au": {
-              "input": "0.00000154",
-              "input_cache_read": "0.0000003",
-              "output": "0.00000484"
-            },
-            "eu": {
-              "input": "0.00000154",
-              "input_cache_read": "0.000000198",
-              "output": "0.00000484"
-            },
-            "us": {
-              "input": "0.0000014",
-              "input_cache_read": "0.00000018",
-              "output": "0.0000044"
-            }
-          },
-          "varies_by_provider": true
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "GLM 5.4",
-        "type": "language",
-        "url": "https://ai-gateway.vercel.sh/v1/models",
-        "vendor_release_time": "2026-12-01T00:00:00+00:00"
-      },
-      "before": {
-        "input": "0.0000014",
-        "input_cache_read": "0.00000018",
-        "output": "0.0000044",
-        "regional": {
-          "au": {
-            "input": "0.00000154",
-            "input_cache_read": "0.0000003",
-            "output": "0.00000484"
-          },
-          "eu": {
-            "input": "0.00000154",
-            "input_cache_read": "0.000000154",
-            "output": "0.00000484"
-          },
-          "us": {
-            "input": "0.0000014",
-            "input_cache_read": "0.00000018",
-            "output": "0.0000044"
-          }
-        },
-        "varies_by_provider": true
-      },
-      "after": {
-        "input": "0.0000014",
-        "input_cache_read": "0.00000018",
-        "output": "0.0000044",
-        "regional": {
-          "au": {
-            "input": "0.00000154",
-            "input_cache_read": "0.0000003",
-            "output": "0.00000484"
-          },
-          "eu": {
-            "input": "0.00000154",
-            "input_cache_read": "0.000000198",
-            "output": "0.00000484"
-          },
-          "us": {
-            "input": "0.0000014",
-            "input_cache_read": "0.00000018",
-            "output": "0.0000044"
-          }
-        },
-        "varies_by_provider": true
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 833,
-      "run": 10,
-      "source": "vercel",
-      "raw_id": "alibaba/qwen4-35b-a3b",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "canonical_slug": null,
-        "context": 1048576,
-        "event_time": "2025-08-21T22:28:00+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weight_claim": null,
-        "pricing": {
-          "input": "0.00000006",
-          "input_cache_read": "0.000000003",
-          "output": "0.00000036",
-          "varies_by_provider": true
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Qwen 4 35B A3B",
-        "type": "language",
-        "url": "https://ai-gateway.vercel.sh/v1/models",
-        "vendor_release_time": "2026-12-03T00:00:00+00:00"
-      },
-      "before": {
-        "input": "0.00000006",
-        "input_cache_read": "0.000000003",
-        "output": "0.00000036"
-      },
-      "after": {
-        "input": "0.00000006",
-        "input_cache_read": "0.000000003",
-        "output": "0.00000036",
-        "varies_by_provider": true
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 832,
-      "run": 10,
-      "source": "openrouter",
-      "raw_id": "google/gemma-4-31b-it",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "canonical_slug": "google/gemma-4-31b-it-20260402",
-        "context": 262144,
-        "event_time": "2026-04-02T16:48:06+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "image",
-            "text",
-            "video"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.000000173",
-          "input_cache_read": "0.000000052",
-          "prompt": "0.000000103"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Google: Gemma 4 31B",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.000000139",
-        "input_cache_read": "0.000000042",
-        "prompt": "0.000000083"
-      },
-      "after": {
-        "completion": "0.000000173",
-        "input_cache_read": "0.000000052",
-        "prompt": "0.000000103"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 831,
-      "run": 10,
-      "source": "openrouter",
-      "raw_id": "google/gemma-4-26b-a4b-it",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
-        "context": 262144,
-        "event_time": "2026-04-03T14:53:09+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "image",
-            "text",
-            "video"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.00000019125",
-          "input_cache_read": "0.000000031875",
-          "prompt": "0.00000006375"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Google: Gemma 4 26B A4B ",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375",
-        "prompt": "0.000000075"
-      },
-      "after": {
-        "completion": "0.00000019125",
-        "input_cache_read": "0.000000031875",
-        "prompt": "0.00000006375"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 830,
-      "run": 10,
-      "source": "openrouter",
-      "raw_id": "deepseek/deepseek-v4-pro",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
-        "context": 1048576,
-        "event_time": "2026-04-24T03:17:59+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000015069",
-          "input_cache_read": "0.0000002",
-          "prompt": "0.00000087894"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "DeepSeek: DeepSeek V4 Pro 0423",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002",
-        "prompt": "0.00000089"
-      },
-      "after": {
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002",
-        "prompt": "0.00000087894"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 829,
-      "run": 10,
-      "source": "openrouter",
-      "raw_id": "minimax/minimax-m3.1-flash",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
-        "context": 1048576,
-        "event_time": "2026-10-19T03:12:49+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000003",
-          "input_cache_read": "0.0000000075",
-          "overrides": [
-            {
-              "completion": "0.0000003",
-              "input_cache_read": "0.0000000075",
-              "prompt": "0.000000075",
-              "utc_end": 100,
-              "utc_start": 1500
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000015",
-              "prompt": "0.00000015",
-              "utc_end": 1500,
-              "utc_start": 100
-            }
-          ],
-          "prompt": "0.000000075"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "MiniMax: MiniMax M3.1 Flash",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
-        "overrides": [
-          {
-            "completion": "0.0000003",
-            "input_cache_read": "0.0000000075",
-            "prompt": "0.000000075",
-            "utc_end": 100,
-            "utc_start": 1500
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000015",
-            "prompt": "0.00000015",
-            "utc_end": 1500,
-            "utc_start": 100
-          }
-        ],
-        "prompt": "0.00000015"
-      },
-      "after": {
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
-        "overrides": [
-          {
-            "completion": "0.0000003",
-            "input_cache_read": "0.0000000075",
-            "prompt": "0.000000075",
-            "utc_end": 100,
-            "utc_start": 1500
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000015",
-            "prompt": "0.00000015",
-            "utc_end": 1500,
-            "utc_start": 100
-          }
-        ],
-        "prompt": "0.000000075"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 828,
-      "run": 10,
-      "source": "openrouter",
-      "raw_id": "amazon/ergo-1.0:batch",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "canonical_slug": "amazon/ergo-1.0-20261201",
-        "context": 1048576,
-        "event_time": "2026-12-01T17:50:13+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.000001467",
-          "input_cache_read": "0.000000015",
-          "prompt": "0.000000489"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Amazon Ergo (batch)",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.000001337",
-        "input_cache_read": "0.000000015",
-        "prompt": "0.0000005"
-      },
-      "after": {
-        "completion": "0.000001467",
-        "input_cache_read": "0.000000015",
-        "prompt": "0.000000489"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
-    },
-    {
-      "id": 827,
-      "run": 10,
-      "source": "openrouter",
-      "raw_id": "qwen/qwen4-35b-a3b",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-29T20:46:10+00:00",
-      "record": {
-        "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
-        "context": 1048576,
-        "event_time": "2026-12-04T02:21:08+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.00000036",
-          "input_cache_read": "0.000000003",
-          "prompt": "0.00000006"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Qwen: Qwen4 35B A3B",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.00000015",
-        "prompt": "0.00000002"
-      },
-      "after": {
-        "completion": "0.00000036",
-        "input_cache_read": "0.000000003",
-        "prompt": "0.00000006"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2026-12-31T19:51:02+00:00"
     }
   ],
   "warning": "Signals only; not releases, GA, significance or verified removals. Coverage is limited; confirm primary sources. No LLM invoked."
