@@ -1,158 +1,744 @@
 {
   "run": {
-    "id": 20,
-    "started": "2027-01-01T09:42:11+00:00",
-    "finished": "2027-01-01T09:42:14+00:00"
+    "id": 21,
+    "started": "2027-01-01T18:10:28+00:00",
+    "finished": "2027-01-01T18:10:32+00:00"
   },
   "coverage": [
     {
-      "run": 20,
+      "run": 21,
       "source": "hf-deepseek",
       "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "4b541103b4f3f11370bb644fb68892eca1de3ac028b9d113bf66c24b560f3a10",
-      "elapsed_ms": 172,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a46c-IiEVxamAOYBXxPARYbCiK+ba1jA\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDT1dkelFJYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=497;t=173\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "0c68712901f7128efb8224566fbadaa097f8698a53d2cffa047e10bc44e3de8d",
+      "elapsed_ms": 87,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a46c-M53mr7/V1bnOfQEEl1/j5CrFACA\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjU2NmFiMjY0N2IwMzdiZDIxZTE4NWM3In0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSVM3OUFJYURsb01aV2FySmtld043MGg0WVhISWc1YURHVm1xeVpIc0RlOUllR0Z4dz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=499;t=7\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "hf-qwen",
       "url": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 100,
-      "sha256": "1f61cd95874424b3cc777ddd8acd9dfd319fbc688751f542efb3df9ca1977336",
-      "elapsed_ms": 184,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"bab1-zpEk6hTuCwpfYObQC6xWxnWsges\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTXk3K0FFYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=498;t=173\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "64e81154512014bf27506525b419020c9bb221672ec5051a1d88eaef920e2da2",
+      "elapsed_ms": 92,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"baaf-4k/6oI1n3TlmLeORp+T5qyreE1c\\\"\",\"Link\":\"<https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNjhmNGRiZWVjN2I4ZGZjNDI1MWM1ZmFhIn0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTW1tbXdJYURsb01hUFRiN3NlNDM4UWxIRitxSWc1YURHajAyKzdIdU4vRUpSeGZxZz09In0%3D>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=497;t=7\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "hf-recent",
       "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 200,
-      "status": "ok_window",
+      "status": "ok_window_gap",
       "count": 100,
-      "sha256": "8ce22df1aeba4fc524c2d33b9a041924b67d63bcfb40819266d5e9c5ba725357",
-      "elapsed_ms": 163,
-      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"a146-2Jrt8ogITE4TT1jutbTAoAZ6w70\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzNzZkMTI2YmYzNmE4NTA5ZDZmMmRmIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=499;t=173\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
+      "sha256": "89d959c5a53f9129e165ab32d0d1bfd8f7c3f006a3ba1644556ade2bb9879ce2",
+      "elapsed_ms": 82,
+      "headers": "{\"Content-Type\":\"application/json; charset=utf-8\",\"ETag\":\"W/\\\"9e73-wIINgWunkySnDiM4Jj6D6idqd0k\\\"\",\"Link\":\"<https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=100&cursor=eyJfaWQiOnsiJGx0IjoiNmIzN2U0MGQ4ZTIyZGEzZmQ2ZWZlMTNmIn19>; rel=\\\"next\\\"\",\"RateLimit\":\"\\\"api\\\";r=498;t=7\",\"RateLimit-Policy\":\"\\\"fixed window\\\";\\\"api\\\";q=500;w=300\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "llamacpp",
       "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 10,
-      "sha256": "19a5637e565b60942072c6b5b63a3188374b671cb2e5d3fa91c69a5f7a8252a5",
-      "elapsed_ms": 1023,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"19a5637e565b60942072c6b5b63a3188\\\"\"}",
+      "sha256": "77dc7f2217d80378eead887444525e3ce24bc67c5c3a2037abc1d0e02d0bab46",
+      "elapsed_ms": 776,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"77dc7f2217d80378eead887444525e3c\\\"\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "ollama",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "at": "2027-01-01T09:42:14+00:00",
-      "http": 304,
-      "status": "not_modified",
+      "at": "2027-01-01T18:10:31+00:00",
+      "http": 200,
+      "status": "ok_window",
       "count": 10,
-      "sha256": null,
-      "elapsed_ms": 436,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"5af2653479c3c0b5b70c23aac38a5840\\\"\"}",
+      "sha256": "3e0002e4368b38504c0eaac2d699552ddff5cc8a2e6d4d0037d9c6ba9fcc122a",
+      "elapsed_ms": 317,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"3e0002e4368b38504c0eaac2d699552d\\\"\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "openrouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 200,
       "status": "ok_full",
-      "count": 489,
-      "sha256": "01ed7fa5793decc130145f687d679ae726868f2010fa6ff4f2c8171955585b44",
-      "elapsed_ms": 84,
+      "count": 490,
+      "sha256": "f83a1a2c39d18272851e28c4d791f6400aab07591d7260359cd6fe016c19c78b",
+      "elapsed_ms": 92,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "sglang",
       "url": "https://github.com/sgl-project/sglang/releases.atom",
-      "at": "2027-01-01T09:42:14+00:00",
-      "http": 200,
-      "status": "ok_window",
+      "at": "2027-01-01T18:10:31+00:00",
+      "http": 304,
+      "status": "not_modified",
       "count": 10,
-      "sha256": "639dd6efa4eb0f060eda03f2b77bc944806183f6a5b2a52d207fa05577cb755f",
-      "elapsed_ms": 2930,
+      "sha256": null,
+      "elapsed_ms": 2667,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"639dd6efa4eb0f060eda03f2b77bc944\\\"\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "toolradar-ai",
       "url": "https://toolradar.com/updates.json?category=ai-automation",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 50,
-      "sha256": "978f30a19afb4b4fa34208ab20010c1403c34bfaabf7e7749ddb0dfce019c19b",
-      "elapsed_ms": 2734,
-      "headers": "{\"Content-Type\":\"application/json\",\"last-modified\":\"Fri, 01 Jan 2027 09:42:14 GMT\"}",
+      "sha256": "ac3e6127f035de997a418a495f67f97a1156cc8f11687b47e90d1e0ac014fc7e",
+      "elapsed_ms": 2466,
+      "headers": "{\"Content-Type\":\"application/json\",\"last-modified\":\"Fri, 01 Jan 2027 18:10:31 GMT\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "transformers",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 200,
       "status": "ok_window",
       "count": 10,
-      "sha256": "c4e2c2c9c18c94310a801e7edece2235e0dd5f69ef74089339449cf38b711a0d",
-      "elapsed_ms": 1077,
-      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"c4e2c2c9c18c94310a801e7edece2235\\\"\"}",
+      "sha256": "9adfc30b206c0cbad834d1f2aed60ca4a07c66c45923bd3ee1465886527a1f48",
+      "elapsed_ms": 1061,
+      "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"9adfc30b206c0cbad834d1f2aed60ca4\\\"\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "vercel",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 200,
       "status": "ok_full",
       "count": 571,
       "sha256": "ad30a9581a8606d909506d354546fc58bd7265e8fec9a3e364bdd3131a5b2474",
-      "elapsed_ms": 193,
+      "elapsed_ms": 173,
       "headers": "{\"Content-Type\":\"application/json\"}",
       "error": null
     },
     {
-      "run": 20,
+      "run": 21,
       "source": "vllm",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
-      "at": "2027-01-01T09:42:14+00:00",
+      "at": "2027-01-01T18:10:31+00:00",
       "http": 304,
       "status": "not_modified",
       "count": 10,
       "sha256": null,
-      "elapsed_ms": 788,
+      "elapsed_ms": 1218,
       "headers": "{\"Content-Type\":\"application/atom+xml; charset=utf-8\",\"ETag\":\"W/\\\"03e6931f582d193eb902c7501ebb6d75\\\"\"}",
       "error": null
     }
   ],
   "window_hours": 48,
-  "total_events": 871,
-  "omitted_events": 751,
+  "total_events": 876,
+  "omitted_events": 756,
   "candidate_events": [
+    {
+      "id": 2280,
+      "run": 21,
+      "source": "toolradar-ai",
+      "raw_id": "cmybmsw9900jr11sucs4p31yu",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2027-01-01T11:30:01.820000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/nitro-clips",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2027-01-01T11:30:01.820000+00:00",
+        "title": "Nitro Clips",
+        "tool_slug": "nitro-clips",
+        "update_kind": "price",
+        "url": "https://nitroclips.io/pricing/"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2279,
+      "run": 21,
+      "source": "toolradar-ai",
+      "raw_id": "cmybt8tc8031f1t9c9rvbpqvu",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2027-01-01T14:30:01.821000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/trazo",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2027-01-01T14:30:01.821000+00:00",
+        "title": "Trazo",
+        "tool_slug": "trazo",
+        "update_kind": "price",
+        "url": "https://trazoapp.es/en/precios/"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2278,
+      "run": 21,
+      "source": "toolradar-ai",
+      "raw_id": "cmybt9l4x03281t9c43pzxkcx",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2027-01-01T14:30:01.821000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/playbook",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2027-01-01T14:30:01.821000+00:00",
+        "title": "Playbook",
+        "tool_slug": "playbook",
+        "update_kind": "price",
+        "url": "https://www.playbook.com/pricing"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2277,
+      "run": 21,
+      "source": "toolradar-ai",
+      "raw_id": "cmybxj9fc071b1t9cfcum44qb",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2027-01-01T16:30:01.826000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/allmcps",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "plans",
+        "published_time": "2027-01-01T16:30:01.826000+00:00",
+        "title": "AllMCPs",
+        "tool_slug": "allmcps",
+        "update_kind": "price",
+        "url": "https://allmcps.com/pricing"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2276,
+      "run": 21,
+      "source": "toolradar-ai",
+      "raw_id": "cmyd6kmv100bl35gbhfua2p9a",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2027-01-01T16:30:01.826000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/kitkoi",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "corrected",
+        "published_time": "2027-01-01T16:30:01.826000+00:00",
+        "title": "KitKoi",
+        "tool_slug": "kitkoi",
+        "update_kind": "price",
+        "url": "https://kitkoi.com/pricing"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2275,
+      "run": 21,
+      "source": "toolradar-ai",
+      "raw_id": "cmyc1terx09zz1t9cnrhtrxiz",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "effective_time": null,
+        "event_time": "2027-01-01T17:30:01.425000+00:00",
+        "event_time_type": "toolradar_observed_not_effective",
+        "index_url": "https://toolradar.com/tools/bella-fsm",
+        "milestone": "product_or_plan_observation",
+        "pricing_event_type": "corrected",
+        "published_time": "2027-01-01T17:30:01.425000+00:00",
+        "title": "Bella FSM",
+        "tool_slug": "bella-fsm",
+        "update_kind": "price",
+        "url": "https://www.bellafsm.com/pricing"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2274,
+      "run": 21,
+      "source": "ollama",
+      "raw_id": "tag:github.com,2008:Repository/658928958/v0.41.0-rc3",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "content_hash": "bfaeccd46af25ac7ead74bbc4cfeae15ae448365a562b91e266290652d18b215",
+        "event_time": "2027-01-01T10:59:28+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2273,
+      "run": 21,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13882",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "content_hash": "3cef6a7f53fa474ea2819fb2a8f530d7a177f480c24efd7147cb32085c3610a8",
+        "event_time": "2027-01-01T14:13:21+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13882",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13882"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2272,
+      "run": 21,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13883",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "content_hash": "112ff0b188c37fe21ee74c927d25037440a3912e2463d770db0b9a83e0daca2e",
+        "event_time": "2027-01-01T14:31:45+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13883",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13883"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2271,
+      "run": 21,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13884",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "content_hash": "091f834e00aece122eae7c4aa568ed83f88cce3cef04ace914a691b70e2ae2d7",
+        "event_time": "2027-01-01T14:48:20+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13884",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13884"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2270,
+      "run": 21,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13885",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "content_hash": "e314c9659bb0d3d7419c58299e6071d85b8932cdd4c00df28e3f148b96f82dcf",
+        "event_time": "2027-01-01T15:03:41+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13885",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13885"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2269,
+      "run": 21,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13886",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "content_hash": "7361d25113478b374bb1a21397ddaf2a5e796a2f20f6aaff4f21c1d35e78cf29",
+        "event_time": "2027-01-01T17:49:17+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13886",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2268,
+      "run": 21,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13887",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "content_hash": "879e154d24f5fc80b49fb0a3ace4faed85e0677ed05054482b0174ad95fa9220",
+        "event_time": "2027-01-01T18:07:53+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13887",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13887"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2267,
+      "run": 21,
+      "source": "llamacpp",
+      "raw_id": "tag:github.com,2008:Repository/612354784/b13888",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "content_hash": "babe6046bbe01baba1d4f2839cb5951998732e0d1f3f6e9308d159acf7474b63",
+        "event_time": "2027-01-01T18:08:01+00:00",
+        "event_time_type": "entry_updated_not_release_date",
+        "milestone": "repository_release_entry",
+        "title": "b13888",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888"
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2161,
+      "run": 21,
+      "source": "openrouter",
+      "raw_id": "google/gemma-4-31b-it",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "canonical_slug": "google/gemma-4-31b-it-20260402",
+        "context": 262144,
+        "event_time": "2026-04-02T16:48:06+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.000000132",
+          "input_cache_read": "0.000000039",
+          "prompt": "0.000000079"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Google: Gemma 4 31B",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.000000098",
+        "input_cache_read": "0.000000029",
+        "prompt": "0.000000059"
+      },
+      "after": {
+        "completion": "0.000000132",
+        "input_cache_read": "0.000000039",
+        "prompt": "0.000000079"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2160,
+      "run": 21,
+      "source": "openrouter",
+      "raw_id": "minimax/minimax-m3.1-flash",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
+        "context": 1048576,
+        "event_time": "2026-10-19T03:12:49+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.0000003",
+          "input_cache_read": "0.0000000075",
+          "overrides": [
+            {
+              "completion": "0.0000003",
+              "input_cache_read": "0.0000000075",
+              "prompt": "0.000000075",
+              "utc_end": 100,
+              "utc_start": 1500
+            },
+            {
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000015",
+              "prompt": "0.00000015",
+              "utc_end": 1500,
+              "utc_start": 100
+            }
+          ],
+          "prompt": "0.000000075"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "MiniMax: MiniMax M3.1 Flash",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
+        "overrides": [
+          {
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000075",
+            "prompt": "0.000000075",
+            "utc_end": 100,
+            "utc_start": 1500
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000015",
+            "prompt": "0.00000015",
+            "utc_end": 1500,
+            "utc_start": 100
+          }
+        ],
+        "prompt": "0.00000015"
+      },
+      "after": {
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
+        "overrides": [
+          {
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000075",
+            "prompt": "0.000000075",
+            "utc_end": 100,
+            "utc_start": 1500
+          },
+          {
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000015",
+            "prompt": "0.00000015",
+            "utc_end": 1500,
+            "utc_start": 100
+          }
+        ],
+        "prompt": "0.000000075"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2159,
+      "run": 21,
+      "source": "openrouter",
+      "raw_id": "mistralai/mistral-5-nano",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "canonical_slug": "mistralai/mistral-5-nano-20261217",
+        "context": 1048576,
+        "event_time": "2026-12-17T15:51:29+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.00000024",
+          "input_cache_read": "0.00000001",
+          "prompt": "0.000000084"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Mistral: Mistral 5 Nano",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.00000012",
+        "input_cache_read": "0.000000005",
+        "prompt": "0.000000042"
+      },
+      "after": {
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000001",
+        "prompt": "0.000000084"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2158,
+      "run": 21,
+      "source": "openrouter",
+      "raw_id": "mistralai/mistral-5-flash",
+      "kind": "pricing_metadata_changed",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "canonical_slug": "mistralai/mistral-5-flash-20261217",
+        "context": 1048576,
+        "event_time": "2026-12-17T15:51:29+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.00000048",
+          "input_cache_read": "0.00000002",
+          "prompt": "0.000000168"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "Mistral: Mistral 5 Flash",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": {
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000001",
+        "prompt": "0.000000084"
+      },
+      "after": {
+        "completion": "0.00000048",
+        "input_cache_read": "0.00000002",
+        "prompt": "0.000000168"
+      },
+      "first_seen": "2026-12-27T12:13:29+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
+    {
+      "id": 2157,
+      "run": 21,
+      "source": "openrouter",
+      "raw_id": "river/river-1-base",
+      "kind": "new_observation",
+      "at": "2027-01-01T18:10:31+00:00",
+      "record": {
+        "canonical_slug": "river/river-1-base-20261231",
+        "context": 1048576,
+        "event_time": "2027-01-01T13:53:18+00:00",
+        "event_time_type": "catalog_created",
+        "milestone": "catalog_listing_seen",
+        "modalities": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "open_weight_claim": true,
+        "pricing": {
+          "completion": "0.000005",
+          "input_cache_read": "0.0000001",
+          "prompt": "0.000001"
+        },
+        "pricing_unit": "provider_raw; verify units before comparison",
+        "title": "River: River-1 Base",
+        "type": null,
+        "url": "https://openrouter.ai/api/v1/models",
+        "vendor_release_time": null
+      },
+      "before": null,
+      "after": null,
+      "first_seen": "2027-01-01T18:10:31+00:00",
+      "last_seen": "2027-01-01T18:10:31+00:00"
+    },
     {
       "id": 2156,
       "run": 20,
@@ -176,7 +762,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T09:42:14+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2155,
@@ -201,7 +787,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T09:42:14+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2154,
@@ -226,7 +812,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T09:42:14+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2153,
@@ -251,7 +837,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T09:42:14+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2152,
@@ -276,7 +862,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T09:42:14+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2150,
@@ -296,7 +882,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T09:42:14+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2149,
@@ -316,7 +902,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T09:42:14+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2148,
@@ -336,7 +922,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T09:42:14+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2042,
@@ -418,7 +1004,7 @@
         "prompt": "0.00000002"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2040,
@@ -462,7 +1048,7 @@
         "prompt": "0.00000007"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2039,
@@ -510,7 +1096,7 @@
         "prompt": "0.000000059"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2038,
@@ -558,7 +1144,7 @@
         "prompt": "0.0000000455"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2037,
@@ -626,7 +1212,7 @@
         "web_search": "0.014"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2036,
@@ -694,7 +1280,7 @@
         "web_search": "0.014"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2035,
@@ -762,7 +1348,7 @@
         "web_search": "0.014"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2034,
@@ -830,7 +1416,7 @@
         "web_search": "0.014"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2033,
@@ -898,7 +1484,7 @@
         "web_search": "0.014"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2032,
@@ -966,7 +1552,7 @@
         "web_search": "0.014"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2031,
@@ -1013,7 +1599,7 @@
         "prompt": "0.00000013"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2030,
@@ -1059,7 +1645,7 @@
         "prompt": "0.000000409"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2029,
@@ -1084,7 +1670,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T01:22:48+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2028,
@@ -1109,7 +1695,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T01:22:48+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2027,
@@ -1134,7 +1720,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T01:22:48+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2026,
@@ -1159,7 +1745,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T01:22:48+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2025,
@@ -1184,7 +1770,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T01:22:48+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 2024,
@@ -1204,7 +1790,7 @@
       "before": null,
       "after": null,
       "first_seen": "2027-01-01T01:22:48+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1918,
@@ -1263,7 +1849,7 @@
         }
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1917,
@@ -1309,7 +1895,7 @@
         "request": "0.0005625"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1916,
@@ -1355,7 +1941,7 @@
         "output": "0.000018"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1915,
@@ -1401,7 +1987,7 @@
         "output": "0.000012"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1914,
@@ -1528,7 +2114,7 @@
         "web_search": "14"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1913,
@@ -1655,7 +2241,7 @@
         "web_search": "14"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1912,
@@ -1704,7 +2290,7 @@
         "output": "0.00000375"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1911,
@@ -1795,7 +2381,7 @@
         "web_search": "14"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1910,
@@ -1838,7 +2424,7 @@
         "transcription_duration_cost_per_second": "0.0000444444"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1909,
@@ -1881,7 +2467,7 @@
         "speech_input_character_cost": "0.000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1908,
@@ -2041,7 +2627,7 @@
         "prompt": "0.00000005"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1904,
@@ -2087,7 +2673,7 @@
         "prompt": "0.00000004"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1903,
@@ -2132,7 +2718,7 @@
         "prompt": "0.000000195"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1902,
@@ -2180,7 +2766,7 @@
         "prompt": "0.000000032878"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1901,
@@ -2226,7 +2812,7 @@
         "prompt": "0.00000032"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1900,
@@ -2322,7 +2908,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1899,
@@ -2347,7 +2933,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1898,
@@ -2372,7 +2958,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1897,
@@ -2397,7 +2983,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1896,
@@ -2422,7 +3008,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1895,
@@ -2447,7 +3033,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:03+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1894,
@@ -2692,7 +3278,7 @@
         "prompt": "0.00000005"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1778,
@@ -2740,7 +3326,7 @@
         "prompt": "0.000000079"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1776,
@@ -2788,7 +3374,7 @@
         "prompt": "0.0000014"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1775,
@@ -2884,7 +3470,7 @@
         "prompt": "0.000000075"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1774,
@@ -2930,7 +3516,7 @@
         "prompt": "0.00000044"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1773,
@@ -2970,7 +3556,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T19:51:02+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1772,
@@ -2995,7 +3581,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T12:15:01+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1769,
@@ -3257,7 +3843,7 @@
         "output": "0.000002501"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1654,
@@ -3300,7 +3886,7 @@
         "output": "0"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1653,
@@ -3508,7 +4094,7 @@
         ]
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1652,
@@ -3556,7 +4142,7 @@
         "prompt": "0.000000059"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1651,
@@ -3604,7 +4190,7 @@
         "prompt": "0.0000000455"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1650,
@@ -3894,7 +4480,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1649,
@@ -3940,7 +4526,7 @@
         "prompt": "0.00000026"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1648,
@@ -3986,7 +4572,7 @@
         "prompt": "0.000000468"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1647,
@@ -4032,7 +4618,7 @@
         "prompt": "0.00000002"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1646,
@@ -4322,7 +4908,7 @@
         "prompt": "0.00000015"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1645,
@@ -4347,7 +4933,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T03:41:21+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1644,
@@ -4372,7 +4958,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T03:41:21+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1643,
@@ -4397,7 +4983,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T03:41:21+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1642,
@@ -4422,7 +5008,7 @@
       "before": null,
       "after": null,
       "first_seen": "2026-12-31T03:41:21+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1640,
@@ -4548,7 +5134,7 @@
         "prompt": "0.00000004"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1530,
@@ -4593,7 +5179,7 @@
         "prompt": "0.000000024"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1529,
@@ -4638,7 +5224,7 @@
         "prompt": "0.0000000296"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1528,
@@ -4686,7 +5272,7 @@
         "prompt": "0.000000107"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1527,
@@ -4734,7 +5320,7 @@
         "prompt": "0.000000032878"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     },
     {
       "id": 1526,
@@ -4780,1130 +5366,7 @@
         "prompt": "0.0000013"
       },
       "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1525,
-      "run": 16,
-      "source": "openrouter",
-      "raw_id": "qwen/qwen3.8-27b:batch",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-31T03:41:21+00:00",
-      "record": {
-        "canonical_slug": "qwen/qwen3.8-27b-20260814",
-        "context": 262144,
-        "event_time": "2026-08-14T15:55:10+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000015",
-          "input_cache_read": "0.00000003",
-          "prompt": "0.00000012"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Qwen: Qwen3.8 27B (batch)",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.000002",
-        "input_cache_read": "0.00000004",
-        "prompt": "0.00000016"
-      },
-      "after": {
-        "completion": "0.0000015",
-        "input_cache_read": "0.00000003",
-        "prompt": "0.00000012"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1524,
-      "run": 16,
-      "source": "openrouter",
-      "raw_id": "deepseek/deepseek-v4.1-flash",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-31T03:41:21+00:00",
-      "record": {
-        "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
-        "context": 1048576,
-        "event_time": "2026-09-10T06:21:25+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.00000024",
-          "input_cache_read": "0.000000024",
-          "prompt": "0.00000005"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "DeepSeek: DeepSeek V4.1 Flash",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000018",
-        "prompt": "0.00000005"
-      },
-      "after": {
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000024",
-        "prompt": "0.00000005"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1523,
-      "run": 16,
-      "source": "openrouter",
-      "raw_id": "~deepseek/deepseek-flash-latest",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-31T03:41:21+00:00",
-      "record": {
-        "canonical_slug": "~deepseek/deepseek-flash-latest",
-        "context": 1048576,
-        "event_time": "2026-09-14T15:19:10+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": false,
-        "pricing": {
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006",
-          "overrides": [
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "saturday",
-                "sunday"
-              ]
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 100,
-              "utc_start": 0
-            },
-            {
-              "completion": "0.0000012",
-              "input_cache_read": "0.000000006",
-              "prompt": "0.0000003",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 400,
-              "utc_start": 100
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 600,
-              "utc_start": 400
-            },
-            {
-              "completion": "0.0000012",
-              "input_cache_read": "0.000000006",
-              "prompt": "0.0000003",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 1000,
-              "utc_start": 600
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 0,
-              "utc_start": 1000
-            }
-          ],
-          "prompt": "0.0000003"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "DeepSeek: DeepSeek Flash Latest",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
-        "overrides": [
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ]
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 100,
-            "utc_start": 0
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 400,
-            "utc_start": 100
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 600,
-            "utc_start": 400
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 1000,
-            "utc_start": 600
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 0,
-            "utc_start": 1000
-          }
-        ],
-        "prompt": "0.00000015"
-      },
-      "after": {
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006",
-        "overrides": [
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ]
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 100,
-            "utc_start": 0
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 400,
-            "utc_start": 100
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 600,
-            "utc_start": 400
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 1000,
-            "utc_start": 600
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 0,
-            "utc_start": 1000
-          }
-        ],
-        "prompt": "0.0000003"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1522,
-      "run": 16,
-      "source": "openrouter",
-      "raw_id": "minimax/minimax-m3.1-flash",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-31T03:41:21+00:00",
-      "record": {
-        "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
-        "context": 1048576,
-        "event_time": "2026-10-19T03:12:49+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000015",
-          "overrides": [
-            {
-              "completion": "0.0000003",
-              "input_cache_read": "0.0000000075",
-              "prompt": "0.000000075",
-              "utc_end": 100,
-              "utc_start": 1500
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000015",
-              "prompt": "0.00000015",
-              "utc_end": 1500,
-              "utc_start": 100
-            }
-          ],
-          "prompt": "0.00000015"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "MiniMax: MiniMax M3.1 Flash",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
-        "overrides": [
-          {
-            "completion": "0.0000003",
-            "input_cache_read": "0.0000000075",
-            "prompt": "0.000000075",
-            "utc_end": 100,
-            "utc_start": 1500
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000015",
-            "prompt": "0.00000015",
-            "utc_end": 1500,
-            "utc_start": 100
-          }
-        ],
-        "prompt": "0.000000075"
-      },
-      "after": {
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
-        "overrides": [
-          {
-            "completion": "0.0000003",
-            "input_cache_read": "0.0000000075",
-            "prompt": "0.000000075",
-            "utc_end": 100,
-            "utc_start": 1500
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000015",
-            "prompt": "0.00000015",
-            "utc_end": 1500,
-            "utc_start": 100
-          }
-        ],
-        "prompt": "0.00000015"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1521,
-      "run": 16,
-      "source": "openrouter",
-      "raw_id": "deepseek/deepseek-v4.1-flash-1214",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-31T03:41:21+00:00",
-      "record": {
-        "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
-        "context": 1048576,
-        "event_time": "2026-12-14T12:23:00+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006",
-          "overrides": [
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "saturday",
-                "sunday"
-              ]
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 100,
-              "utc_start": 0
-            },
-            {
-              "completion": "0.0000012",
-              "input_cache_read": "0.000000006",
-              "prompt": "0.0000003",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 400,
-              "utc_start": 100
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 600,
-              "utc_start": 400
-            },
-            {
-              "completion": "0.0000012",
-              "input_cache_read": "0.000000006",
-              "prompt": "0.0000003",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 1000,
-              "utc_start": 600
-            },
-            {
-              "completion": "0.0000006",
-              "input_cache_read": "0.000000003",
-              "prompt": "0.00000015",
-              "utc_days": [
-                "monday",
-                "tuesday",
-                "wednesday",
-                "thursday",
-                "friday"
-              ],
-              "utc_end": 0,
-              "utc_start": 1000
-            }
-          ],
-          "prompt": "0.0000003"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
-        "overrides": [
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ]
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 100,
-            "utc_start": 0
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 400,
-            "utc_start": 100
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 600,
-            "utc_start": 400
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 1000,
-            "utc_start": 600
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 0,
-            "utc_start": 1000
-          }
-        ],
-        "prompt": "0.00000015"
-      },
-      "after": {
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006",
-        "overrides": [
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ]
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 100,
-            "utc_start": 0
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 400,
-            "utc_start": 100
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 600,
-            "utc_start": 400
-          },
-          {
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006",
-            "prompt": "0.0000003",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 1000,
-            "utc_start": 600
-          },
-          {
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000015",
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_end": 0,
-            "utc_start": 1000
-          }
-        ],
-        "prompt": "0.0000003"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1520,
-      "run": 15,
-      "source": "toolradar-ai",
-      "raw_id": "cmyaior3001o6ugqrvgrdbum1",
-      "kind": "new_observation",
-      "at": "2026-12-30T22:46:05+00:00",
-      "record": {
-        "effective_time": null,
-        "event_time": "2026-12-30T20:30:02.214000+00:00",
-        "event_time_type": "toolradar_observed_not_effective",
-        "index_url": "https://toolradar.com/tools/backoffice-ai",
-        "milestone": "product_or_plan_observation",
-        "pricing_event_type": "corrected",
-        "published_time": "2026-12-30T20:30:02.214000+00:00",
-        "title": "Backoffice AI",
-        "tool_slug": "backoffice-ai",
-        "update_kind": "price",
-        "url": "https://backofficeai.io/pricing"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1519,
-      "run": 15,
-      "source": "toolradar-ai",
-      "raw_id": "cmyaohyjt00b1u840i8httgd3",
-      "kind": "new_observation",
-      "at": "2026-12-30T22:46:05+00:00",
-      "record": {
-        "effective_time": null,
-        "event_time": "2026-12-30T22:30:02.028000+00:00",
-        "event_time_type": "toolradar_observed_not_effective",
-        "index_url": "https://toolradar.com/tools/askontap",
-        "milestone": "product_or_plan_observation",
-        "pricing_event_type": "corrected",
-        "published_time": "2026-12-30T22:30:02.028000+00:00",
-        "title": "AskOnTap",
-        "tool_slug": "askontap",
-        "update_kind": "price",
-        "url": "https://askontap.com/en/pricing"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1517,
-      "run": 15,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13838",
-      "kind": "new_observation",
-      "at": "2026-12-30T22:46:05+00:00",
-      "record": {
-        "content_hash": "3cfec54e462f1b52d724753f06a64089b87514e2dc76febd54245b93bc75befb",
-        "event_time": "2026-12-30T18:36:35+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13838",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13838"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2026-12-31T03:41:21+00:00"
-    },
-    {
-      "id": 1516,
-      "run": 15,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13839",
-      "kind": "new_observation",
-      "at": "2026-12-30T22:46:05+00:00",
-      "record": {
-        "content_hash": "79982741027c779c67207050b31087a401d19dbe8a0adfec090a05e3552036a4",
-        "event_time": "2026-12-30T18:59:30+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13839",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13839"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2026-12-31T03:41:21+00:00"
-    },
-    {
-      "id": 1515,
-      "run": 15,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13840",
-      "kind": "new_observation",
-      "at": "2026-12-30T22:46:05+00:00",
-      "record": {
-        "content_hash": "3e04ea4afd33ff4f520700e4e4c6c6950d088edd8373c7cbba0e0759419faadc",
-        "event_time": "2026-12-30T19:17:28+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13840",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13840"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2026-12-31T03:41:21+00:00"
-    },
-    {
-      "id": 1514,
-      "run": 15,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13841",
-      "kind": "new_observation",
-      "at": "2026-12-30T22:46:05+00:00",
-      "record": {
-        "content_hash": "345b7a0789c63dcde0a7cfd19dba6b4f8590d1c3f54ce86a3aea96fb691358b5",
-        "event_time": "2026-12-30T19:56:13+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13841",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2026-12-31T03:41:21+00:00"
-    },
-    {
-      "id": 1513,
-      "run": 15,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13842",
-      "kind": "new_observation",
-      "at": "2026-12-30T22:46:05+00:00",
-      "record": {
-        "content_hash": "886f8a70df7d560eefdcc1a094eb410c8f4f62b214d8e01512597f4c5a476150",
-        "event_time": "2026-12-30T20:19:08+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13842",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13842"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2026-12-31T03:41:21+00:00"
-    },
-    {
-      "id": 1512,
-      "run": 15,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13843",
-      "kind": "new_observation",
-      "at": "2026-12-30T22:46:05+00:00",
-      "record": {
-        "content_hash": "fc40dbe7e882d17da29785bb8a19d911ba2406c0aa082dd815d1c056582bae86",
-        "event_time": "2026-12-30T22:25:58+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13843",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T22:46:05+00:00",
-      "last_seen": "2026-12-31T03:41:21+00:00"
-    },
-    {
-      "id": 1406,
-      "run": 15,
-      "source": "openrouter",
-      "raw_id": "deepseek/deepseek-v4-pro",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T22:46:04+00:00",
-      "record": {
-        "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
-        "context": 1048576,
-        "event_time": "2026-04-24T03:17:59+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.00000179816",
-          "input_cache_read": "0.00000007448",
-          "prompt": "0.00000089908"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "DeepSeek: DeepSeek V4 Pro 0423",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.0000017",
-        "input_cache_read": "0.00000008",
-        "prompt": "0.0000009"
-      },
-      "after": {
-        "completion": "0.00000179816",
-        "input_cache_read": "0.00000007448",
-        "prompt": "0.00000089908"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1405,
-      "run": 15,
-      "source": "openrouter",
-      "raw_id": "amazon/ergo-1.0:batch",
-      "kind": "pricing_metadata_changed",
-      "at": "2026-12-30T22:46:04+00:00",
-      "record": {
-        "canonical_slug": "amazon/ergo-1.0-20261201",
-        "context": 1048576,
-        "event_time": "2026-12-01T17:50:13+00:00",
-        "event_time_type": "catalog_created",
-        "milestone": "catalog_listing_seen",
-        "modalities": {
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ]
-        },
-        "open_weight_claim": true,
-        "pricing": {
-          "completion": "0.000001338",
-          "input_cache_read": "0.000000015",
-          "prompt": "0.000000458"
-        },
-        "pricing_unit": "provider_raw; verify units before comparison",
-        "title": "Amazon Ergo (batch)",
-        "type": null,
-        "url": "https://openrouter.ai/api/v1/models",
-        "vendor_release_time": null
-      },
-      "before": {
-        "completion": "0.000001451",
-        "input_cache_read": "0.000000015",
-        "prompt": "0.000000496"
-      },
-      "after": {
-        "completion": "0.000001338",
-        "input_cache_read": "0.000000015",
-        "prompt": "0.000000458"
-      },
-      "first_seen": "2026-12-27T12:13:29+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1404,
-      "run": 14,
-      "source": "toolradar-ai",
-      "raw_id": "cmy8nme3v00ii5sjsw3nj3hxf",
-      "kind": "new_observation",
-      "at": "2026-12-30T17:03:41+00:00",
-      "record": {
-        "effective_time": null,
-        "event_time": "2026-12-30T09:30:02.091000+00:00",
-        "event_time_type": "toolradar_observed_not_effective",
-        "index_url": "https://toolradar.com/tools/assemblyai",
-        "milestone": "product_or_plan_observation",
-        "pricing_event_type": "plans",
-        "published_time": "2026-12-30T09:30:02.091000+00:00",
-        "title": "AssemblyAI",
-        "tool_slug": "assemblyai",
-        "update_kind": "price",
-        "url": "https://assemblyai.com/pricing"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T17:03:41+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1403,
-      "run": 14,
-      "source": "toolradar-ai",
-      "raw_id": "cmy8u1z0u00oqteuiuy3wx8o1",
-      "kind": "new_observation",
-      "at": "2026-12-30T17:03:41+00:00",
-      "record": {
-        "effective_time": null,
-        "event_time": "2026-12-30T11:30:02.424000+00:00",
-        "event_time_type": "toolradar_observed_not_effective",
-        "index_url": "https://toolradar.com/tools/drafa",
-        "milestone": "product_or_plan_observation",
-        "pricing_event_type": "plans",
-        "published_time": "2026-12-30T11:30:02.424000+00:00",
-        "title": "Drafa",
-        "tool_slug": "drafa",
-        "update_kind": "price",
-        "url": "https://drafa.ai/pricing"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T17:03:41+00:00",
-      "last_seen": "2027-01-01T09:42:14+00:00"
-    },
-    {
-      "id": 1401,
-      "run": 14,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13815",
-      "kind": "new_observation",
-      "at": "2026-12-30T17:03:41+00:00",
-      "record": {
-        "content_hash": "2612454ed1699d806c9b955efe4fc444545dcf3534e79fb36e4bdd953ac6ff63",
-        "event_time": "2026-12-30T10:45:11+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13815",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T17:03:41+00:00",
-      "last_seen": "2026-12-30T17:03:41+00:00"
-    },
-    {
-      "id": 1400,
-      "run": 14,
-      "source": "llamacpp",
-      "raw_id": "tag:github.com,2008:Repository/612354784/b13816",
-      "kind": "new_observation",
-      "at": "2026-12-30T17:03:41+00:00",
-      "record": {
-        "content_hash": "1cb2aa93501e22f2e219242075ff1af0778ee9c74b6b7df32743cc3ea802fd1c",
-        "event_time": "2026-12-30T14:39:43+00:00",
-        "event_time_type": "entry_updated_not_release_date",
-        "milestone": "repository_release_entry",
-        "title": "b13816",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13816"
-      },
-      "before": null,
-      "after": null,
-      "first_seen": "2026-12-30T17:03:41+00:00",
-      "last_seen": "2026-12-30T22:46:05+00:00"
+      "last_seen": "2027-01-01T18:10:31+00:00"
     }
   ],
   "warning": "Signals only; not releases, GA, significance or verified removals. Coverage is limited; confirm primary sources. No LLM invoked."
